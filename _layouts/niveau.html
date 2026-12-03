@@ -1,0 +1,27 @@
+---
+layout: default
+recherche: true
+---
+{%- assign niv = page.niveau -%}
+<h1>Repères de progressivité · {{ niv }}</h1>
+<p>Les {{ page.nombre }} repères annuels de {{ niv }}, avec le libellé exact du BO. La clé (par ex. <span class="code">{{ niv }}-OST11</span>) sert à relier une séquence ou une évaluation au programme. Les codes suivent la convention de l’académie de Bordeaux.</p>
+<input class="recherche" type="search" placeholder="Filtrer : mot, code (SFC17), sous-thème (T10)…" aria-label="Filtrer les repères">
+{% for th in site.data.referentiel.themes %}
+<section class="theme {{ th.code }}" data-groupe>
+<h2><span class="tag">{{ th.code }}</span> {{ th.libelle }}</h2>
+<p><strong>En classe de {{ niv }}</strong>, {{ th.progressivite[niv] | newline_to_br }}</p>
+{% for c in th.competences %}
+<div data-groupe>
+<h3><span class="tag">{{ c.code }}</span> {{ c.libelle }}</h3>
+<table>
+<thead><tr><th style="width:8.5rem">Clé</th><th>Repère (texte du BO)</th><th style="width:30%">Sous-thème</th></tr></thead>
+<tbody>
+{% for st in c.sous_themes %}{% assign reps = st.reperes[niv] %}
+{% if reps.size == 0 %}<tr data-filtre><td class="vide">—</td><td class="vide">Pas de repère en {{ niv }} dans le BO</td><td><span class="tag">{{ st.code }}</span> <a href="{{ '/programme/' | relative_url }}#{{ st.code }}">{{ st.libelle }}</a></td></tr>{% endif %}
+{% for r in reps %}<tr data-filtre id="{{ r.cle }}"><td class="code">{{ r.cle }}</td><td>{{ r.libelle }}</td><td><span class="tag">{{ st.code }}</span> <a href="{{ '/programme/' | relative_url }}#{{ st.code }}">{{ st.libelle }}</a></td></tr>{% endfor %}
+{% endfor %}
+</tbody></table>
+</div>
+{% endfor %}
+</section>
+{% endfor %}

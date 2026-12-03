@@ -1,0 +1,766 @@
+source:
+  texte: Arrêté du 9 février 2024 (NOR MENE2402802A), BO n° 9 du 29 février 2024
+  url_arrete: https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A
+  url_annexe: https://www.education.gouv.fr/sites/default/files/document/Annexe%20%E2%80%94%20Programme%20de%20technologie%20du%20cycle%204-368016.pdf
+  verifie_le: '2026-12-03'
+themes:
+- code: OST
+  lettre: A
+  libelle: 'Les objets et les systèmes techniques : leurs usages et leurs interactions à découvrir et à analyser'
+  introduction:
+  - 'Les objets et les systèmes techniques peuvent évoluer rapidement et changer notre quotidien. Au travers de ce thème, les élèves étudient les objets et les systèmes techniques qui les entourent en décrivant leur fonctionnement global (mise en service et contexte d''utilisation), les usages raisonnés et détournés ainsi que l''incidence de leurs usages sur notre environnement : consommation d''énergie, disponibilité et consommation de ressources, rejets et déchets, échanges de données (images, textes, etc.). De plus, en s''appuyant sur l''étude de l''évolution des usages en fonction des innovations, des inventions et du contexte socio-économique, les élèves sont en mesure de faire le choix éclairé d''un objet ou d''un système technique au regard de critères identifiés.'
+  - L'étude de cas à partir de manipulations et d'expérimentations est privilégiée. Un travail collaboratif doit conduire les élèves à exprimer et à structurer leur pensée en mobilisant le langage naturel et des outils de représentation (croquis, textes, schémas, diagrammes, algorithmes, etc.).
+  progressivite:
+    5e: il s'agit d'amener les élèves à mieux appréhender les usages d'objets et de systèmes techniques de leur quotidien, par la mise en service, la manipulation, le recours à des expériences d'utilisateurs, des activités de paramétrage, de configuration et de tests, etc. Les élèves commencent ainsi à construire et à conceptualiser les premiers éléments d'une culture des solutions technologiques.
+    4e: dans le prolongement et la continuité des activités pratiques découvertes en 5e, il s'agit d'approfondir ces usages et cette culture technologiques en intégrant les conditions et les contraintes associées aux différents objets et systèmes techniques.
+    3e: toujours dans le cadre d'activités pratiques, il s'agit d'amener les élèves à formuler les liens entre sciences, technologies, innovations et inventions, en tenant compte des besoins, des usages et du cycle de vie de ces objets ou de ces systèmes.
+  competences:
+  - code: OST1
+    libelle: Décrire les liens entre usages et évolutions technologiques des objets et des systèmes techniques
+    description: Au-delà du simple constat, les élèves apprennent à décrire les liens entre l'évolution des besoins et des exigences, et la conception des objets et des systèmes techniques, mais aussi les relations entre les avancées scientifiques, les inventions et les innovations technologiques et les transformations de la société.
+    sous_themes:
+    - code: T1
+      libelle: L'évolution des OST
+      reperes:
+        5e:
+        - code: OST11
+          cle: 5e-OST11
+          libelle: Collecter, trier et analyser des données
+        - code: OST12
+          cle: 5e-OST12
+          libelle: Comparer des principes techniques pour une même fonction technique
+        4e:
+        - code: OST11
+          cle: 4e-OST11
+          libelle: Mettre en relation les OST avec leurs usages
+        - code: OST12
+          cle: 4e-OST12
+          libelle: Identifier les avantages et les inconvénients associés aux évolutions technologiques et informatiques
+        - code: OST13
+          cle: 4e-OST13
+          libelle: Justifier l'évolution d'un OST pour répondre à l'évolution des besoins
+        3e:
+        - code: OST11
+          cle: 3e-OST11
+          libelle: Identifier les innovations de rupture qui sont attachées à l'évolution d'un OST
+        - code: OST12
+          cle: 3e-OST12
+          libelle: Mettre en relation une découverte scientifique avec ses développements technologiques et leurs effets sur la société
+        - code: OST13
+          cle: 3e-OST13
+          libelle: Exprimer dans un argumentaire court l'incidence d'un OST sur la société
+        - code: OST14
+          cle: 3e-OST14
+          libelle: Exprimer dans un argumentaire court l'incidence des contraintes sociétales sur les OST
+      connaissances:
+      - texte: Les éléments qui participent à l'évolution des besoins (invention, innovation, développement durable) ;
+      - texte: La fonction technique, le principe technique ;
+      - texte: La famille et la lignée d'OST ;
+      - texte: Les contraintes sociétales ;
+      - texte: Les grands types d'apprentissage des intelligences artificielles et leurs usages possibles (géolocalisation, identification, calcul, traduction, etc.) ;
+      - texte: Les incidences sociétales, notamment l'étude du biais et de l'effet de l'usage d'une intelligence artificielle (IA).
+    - code: T2
+      libelle: Usages et impacts sociétaux du numérique
+      reperes:
+        5e:
+        - code: OST13
+          cle: 5e-OST13
+          libelle: Décrire le rôle des systèmes d'information dans le partage d'information
+        - code: OST14
+          cle: 5e-OST14
+          libelle: Recenser des données, les identifier, les classer, les représenter, les stocker dans des fichiers, les retrouver dans une arborescence
+        - code: OST15
+          cle: 5e-OST15
+          libelle: Identifier des règles permettant de sécuriser un environnement numérique (bases de la cybersécurité) et des règles de respect de la propriété intellectuelle
+        - code: OST16
+          cle: 5e-OST16
+          libelle: Appréhender la responsabilité de chacun dans les dérives (cyberviolence, atteinte à la vie privée, aux données personnelles, usurpation d'identité)
+        4e:
+        - code: OST14
+          cle: 4e-OST14
+          libelle: Identifier et appliquer les règles pour un usage raisonné des objets communicants et des environnements numériques (propriété intellectuelle, identité numérique, témoins de connexion, géolocalisation)
+        3e:
+        - code: OST15
+          cle: 3e-OST15
+          libelle: Exprimer dans un argumentaire court le rôle du développement stratégique du numérique au sein de la société et des environnements professionnels (ou des métiers)
+      connaissances:
+      - texte: 'Système d''information et stockage des données :'
+        details:
+        - fichiers informatiques (fichier texte, fichier image, fichier de type tableur ou CSV) et dossiers, arborescence ;
+        - extension et format de fichiers, droits d'écriture et de lecture sur les fichiers ;
+        - 'unité de quantité d''information : bit, octet et leurs multiples ;'
+        - ordre de grandeur de la taille d'un fichier image, d'un fichier son, d'une vidéo ;
+        - incidences liées au stockage, au flux des données et aux réseaux d'information ;
+      - texte: 'Cybersécurité : protection des données personnelles, traces numériques (témoins de connexion, géolocalisation), identification, authentification, respect de la propriété intellectuelle ;'
+      - texte: 'Cyberviolence : usurpation d''identité, usage détourné.'
+      crcn:
+      - texte: 'Informations et données : mener une recherche ou une veille d''information ;'
+      - texte: 'Environnement numérique : évoluer dans un environnement numérique ;'
+      - texte: 'Communication et collaboration : s''insérer dans un environnement numérique ;'
+      - texte: 'Communication et collaboration : interagir ;'
+      - texte: 'Protection et sécurité : protéger les données personnelles et la vie privée ;'
+      - texte: 'Protection et sécurité : protéger la santé, le bien-être et l''environnement.'
+      disciplines:
+      - texte: 'Sciences de la vie et de la Terre :'
+        details:
+        - 'la planète Terre, l''environnement et l''activité humaine : identifier les principales incidences de l''activité humaine, les bénéfices et les risques, à la surface de la Terre ;'
+        - 'la planète Terre, l''environnement et l''activité humaine : envisager ou justifier des comportements responsables face à l''environnement et à la préservation des ressources limitées de la planète.'
+  - code: OST2
+    libelle: Décrire les interactions entre un objet ou un système technique, son environnement et les utilisateurs
+    description: Les élèves doivent appréhender des objets et des systèmes techniques de plus en plus complexes, que ce soit par l'augmentation du nombre de leurs fonctions, par la diversité de leurs interactions ou encore par la prise en compte des expériences vécues par les utilisateurs. La mise en service et la manipulation d'objets réels sont à privilégier, afin que les descriptions produites s'inscrivent dans la réalité.
+    sous_themes:
+    - code: T3
+      libelle: L'OST dans son environnement
+      reperes:
+        5e:
+        - code: OST21
+          cle: 5e-OST21
+          libelle: Faire la liste des interacteurs extérieurs d'un OST
+        - code: OST22
+          cle: 5e-OST22
+          libelle: Repérer et expliquer les choix de conception dans les domaines de l'ergonomie et de la sécurité ou en lien avec des objectifs de développement durable
+        4e:
+        - code: OST21
+          cle: 4e-OST21
+          libelle: Décrire l'expérience de l'utilisateur (ressenti et facilité d'usage) d'un OST en partant du langage naturel (texte, croquis) pour aboutir aux schémas, graphiques, algorithmes
+        - code: OST22
+          cle: 4e-OST22
+          libelle: Repérer et expliquer les contraintes, exigences prises en compte (sécurité, incidences environnementales, formes et fonctions, ergonomie, qualité, fiabilité) pour répondre aux attentes des utilisateurs
+        3e:
+        - code: OST21
+          cle: 3e-OST21
+          libelle: Décrire l'expérience de l'utilisateur d'un OST à l'aide de modes de représentation choisis
+      connaissances:
+      - texte: 'Les interacteurs extérieurs : usagers, données, autres objets, éléments de l''environnement ; les modes de représentation : croquis, schéma, graphique, algorithme, modélisation ;'
+      - texte: 'Les contraintes : prise en compte des exigences issues des normes ou d''un cahier des charges, labels et certifications ; l''ergonomie liée à l''usage.'
+      crcn:
+      - texte: 'Création de contenus : développer des documents textuels ;'
+      - texte: 'Création de contenus : développer des documents multimédias.'
+  - code: OST3
+    libelle: Caractériser et choisir un objet ou un système technique selon différents critères
+    description: Les élèves font un choix éclairé en identifiant les critères à prendre en compte pour comparer des objets et des systèmes techniques répondant à un même besoin. Ces critères portent sur les performances des objets ou des systèmes techniques, mais aussi sur leurs incidences environnementales tout au long de leur cycle de vie.
+    sous_themes:
+    - code: T4
+      libelle: Le choix d'un OST dans un contexte de développement durable
+      reperes:
+        5e:
+        - code: OST31
+          cle: 5e-OST31
+          libelle: Repérer pour un OST les matériaux, les sources et les formes d'énergie, le traitement de l'information
+        - code: OST32
+          cle: 5e-OST32
+          libelle: Identifier les étapes du cycle de vie d'un OST influencées par les choix de matériaux et d'énergie
+        - code: OST33
+          cle: 5e-OST33
+          libelle: Choisir un OST parmi plusieurs propositions en vue de répondre à un besoin
+        4e:
+        - code: OST31
+          cle: 4e-OST31
+          libelle: Identifier les caractéristiques à prendre en compte dans le choix d'un OST en vue de répondre à un besoin
+        - code: OST32
+          cle: 4e-OST32
+          libelle: Comparer qualitativement et/ou quantitativement (incidences environnementales, bilan carbone, efficacité énergétique) plusieurs OST répondant au même besoin et arrêter un choix
+        3e:
+        - code: OST31
+          cle: 3e-OST31
+          libelle: Établir une liste d'OST possibles en vue de répondre à un besoin
+        - code: OST32
+          cle: 3e-OST32
+          libelle: Choisir un OST et argumenter ce choix en prenant en compte son cycle de vie et les trois piliers du développement durable
+        - code: OST33
+          cle: 3e-OST33
+          libelle: Évaluer les OST selon des exigences ou des critères identifiés (caractéristiques, performances, coût, indice de réparabilité)
+      connaissances:
+      - texte: Les composantes d'une notice et d'une documentation technique et leur organisation ;
+      - texte: L'indice énergétique et l'indice de réparabilité ;
+      - texte: 'Les impacts environnementaux (indicateurs : air, eau, sol et santé) ;'
+      - texte: Les piliers du développement durable et les différentes étapes du cycle de vie d'un OST ;
+      - texte: 'Les critères de choix : la qualité, l''efficacité énergétique, la durabilité, la recyclabilité.'
+    - code: T5
+      libelle: La performance des OST
+      reperes:
+        5e:
+        - code: OST34
+          cle: 5e-OST34
+          libelle: Mesurer et comparer une performance d'un OST à partir d'un protocole fourni
+        4e:
+        - code: OST33
+          cle: 4e-OST33
+          libelle: Choisir les appareils de mesure à utiliser pour mesurer une performance d'un OST à partir d'un protocole donné
+        3e:
+        - code: OST34
+          cle: 3e-OST34
+          libelle: Définir et mettre en œuvre un protocole pour mesurer une caractéristique, une performance d'un OST
+      connaissances:
+      - texte: 'Les critères de performance d''un OST (grandeurs mesurables : vitesse, autonomie énergétique, etc.).'
+      crcn:
+      - texte: 'Information et données : mener une recherche et une veille d''informations.'
+      disciplines:
+      - texte: 'Physique-chimie :'
+        details:
+        - 'L''énergie, ses transferts et ses conversions : identifier les sources, les transferts, les types de conversions et les formes d''énergie.'
+      - texte: 'Sciences de la vie et de la Terre :'
+        details:
+        - 'La planète Terre, l''environnement et l''activité humaine : identifier les principaux effets de l''activité humaine, bénéfices et risques, à la surface de la Terre.'
+      - texte: 'Mathématiques :'
+        details:
+        - 'Grandeurs et mesures : calculer avec des grandeurs mesurables ; exprimer les résultats dans les unités adaptées.'
+- code: SFC
+  lettre: B
+  libelle: 'Structure, fonctionnement, comportement : des objets et des systèmes techniques à comprendre'
+  introduction:
+  - Ce thème permet d'étudier, au sein d'objets et de systèmes techniques contemporains, les relations internes entre des fonctions techniques ainsi que les relations entre leurs constituants. L'exploration et l'expérimentation technologique des objets et des systèmes techniques disponibles qui servent de supports aux apprentissages de ce thème mobilisent des documentations techniques et des modèles numériques associés pour développer les compétences liées à ce thème. Il est nécessaire de préciser aux élèves le périmètre d'étude des objets et des systèmes techniques.
+  - Tout au long du cycle 4, en mobilisant à la fois leur habileté manuelle, mais aussi leur capacité de programmation, d'usage des logiciels et des ressources informatiques disponibles, les élèves manipulent, réparent, fabriquent et, ce faisant, deviennent capables de comprendre et d'analyser le fonctionnement des objets et des systèmes techniques. L'atelier de fabrication collaboratif offre le cadre idéal pour ces apprentissages. La démarche d'investigation, la démarche technologique et la démarche de résolution de problèmes sont privilégiées.
+  progressivite:
+    5e: à partir d'observations, de manipulations, de réparations, les élèves abordent les objets et les systèmes techniques et identifient leurs entrées et leurs sorties (mouvements, informations). Ils doivent être en mesure de modifier les paramètres d'entrée d'un programme pour en identifier les conséquences sur les fonctionnalités d'un objet ou d'un système technique. Ils doivent également être en mesure d'effectuer une réparation d'une pièce d'un objet ou d'un système technique après avoir repéré visuellement un dysfonctionnement.
+    4e: 'en étudiant la composition interne des objets et des systèmes techniques, les élèves explorent et étudient les composants et les solutions techniques qui constituent les chaînes d''énergie et d''information. Les flux d''information, d''énergie et de matière sont abordés et caractérisés afin de comprendre les éléments qui les constituent. Les élèves analysent les données, complètent et testent un programme pour modifier une fonctionnalité d''un objet ou d''un système technique.
+
+
+      L''étude d''un système et de ses données nécessite d''aborder l''architecture de réseaux locaux. Après avoir identifié un dysfonctionnement, les élèves définissent un protocole de réparation et le mettent en œuvre.'
+    3e: les élèves caractérisent les chaînes d'information et d'énergie en matière de fonctions. Ils utilisent des modèles pour caractériser les objets et les systèmes techniques et intervenir sur eux (nouvelle fonctionnalité, réparation). Ils déterminent les données et conçoivent l'algorithme associé à une nouvelle fonctionnalité d'un objet ou d'un système technique, puis le programment et le testent. Les élèves découvrent la façon dont des données de différentes natures sont numérisées, stockées, mises en forme et transmises par un objet ou un système technique. La circulation de ces données dans le réseau Internet est étudiée. Les élèves fabriquent une pièce sur mesure ou utilisent des composants issus de bibliothèques (réelles ou virtuelles) pour remédier à un dysfonctionnement.
+  competences:
+  - code: SFC1
+    libelle: Décrire et caractériser l'organisation interne d'un objet ou d'un système technique et ses échanges avec son environnement (énergies, données)
+    description: En manipulant un objet ou un système technique, l'élève est capable de décrire son fonctionnement, la chaîne d'énergie et la chaîne d'information. Les sources et les formes d'énergie sont identifiées, tout comme les conversions et les transferts. Les mouvements mécaniques sont analysés en distinguant les transmissions et les transformations au sein des objets et des systèmes techniques. L'étude de la chaîne d'information est abordée au travers du rôle central des données dans le traitement informatique, en particulier au niveau des entrées et des sorties du programme associé à l'objet ou au système technique. Les élèves doivent savoir décrire un objet à l'aide de données, puis les structurer pour en extraire de l'information et les analyser avec des outils de mise en forme et de traitement figurant dans un tableur. Après l'étude du stockage de ces données dans des fichiers, celle des composants du réseau permet de comprendre comment ces données circulent dans l'Internet.
+    sous_themes:
+    - code: T6
+      libelle: Fonctions, solutions, constituants de la chaine d'énergie
+      reperes:
+        5e:
+        - code: SFC11
+          cle: 5e-SFC11
+          libelle: Associer des solutions techniques à une ou des fonctions techniques
+        - code: SFC12
+          cle: 5e-SFC12
+          libelle: Identifier des constituants de la chaîne d'énergie d'un objet technique (l'organisation de la chaîne d'énergie étant fournie)
+        - code: SFC13
+          cle: 5e-SFC13
+          libelle: Indiquer la nature des énergies en entrée et en sortie des constituants de la chaîne d'énergie
+        4e:
+        - code: SFC11
+          cle: 4e-SFC11
+          libelle: Identifier les constituants d'une chaîne d'énergie et les associer à leurs fonctions
+        - code: SFC12
+          cle: 4e-SFC12
+          libelle: Repérer les transformations d'énergie et les flux d'énergie au sein de l'OST
+        3e:
+        - code: SFC11
+          cle: 3e-SFC11
+          libelle: Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST
+      connaissances:
+      - texte: 'Les différentes formes d''énergie : électrique, cinétique, potentielle, thermique, lumineuse ;'
+      - texte: 'Les conversions d''énergie des constituants suivants : moteur électrique, lampe, radiateur, génératrice, vérin ;'
+      - texte: 'Les fonctions des constituants suivants : batterie, relais/interrupteur ;'
+      - texte: Les mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes).
+    - code: T7
+      libelle: Matériaux et procédés
+      reperes:
+        5e:
+        - code: SFC14
+          cle: 5e-SFC14
+          libelle: Identifier les principaux matériaux constitutifs d'un OST
+        4e:
+        - code: SFC13
+          cle: 4e-SFC13
+          libelle: Mettre en relation la forme d'une pièce avec le procédé de réalisation
+        3e:
+        - code: SFC12
+          cle: 3e-SFC12
+          libelle: Justifier le choix d'un matériau et de son procédé de mise en forme au regard des contraintes techniques et environnementales
+      connaissances:
+      - texte: Les caractéristiques et les propriétés des principaux matériaux ;
+      - texte: Les caractéristiques des procédés de mise en forme disponibles dans le laboratoire ;
+      - texte: 'Les étapes du cycle de vie d''un OST : extraction, traitement, fabrication, assemblage, utilisation, fin de vie, transport ; l''incidence environnementale.'
+    - code: T8
+      libelle: Fonctions, solutions, constituants de la chaîne d'information
+      reperes:
+        5e:
+        - code: SFC15
+          cle: 5e-SFC15
+          libelle: Identifier des constituants de la chaîne d'information d'un OST (l'organisation de la chaîne d'information étant fournie)
+        4e:
+        - code: SFC14
+          cle: 4e-SFC14
+          libelle: Identifier les constituants de la chaîne d'information d'un objet réel et les associer à leur fonction
+        3e:
+        - code: SFC13
+          cle: 3e-SFC13
+          libelle: Décrire un OST en caractérisant sa chaîne d'information
+        - code: SFC14
+          cle: 3e-SFC14
+          libelle: Associer des grandeurs analogiques issues d'un OST à des données exploitables
+      connaissances:
+      - texte: 'Les fonctions des constituants suivants : capteurs (température, présence, distance, etc.), microcontrôleur, composants d''une interface entre l''humain et la machine (IHM) : boutons, afficheurs, etc.'
+    - code: T9
+      libelle: Structuration et traitement des données
+      reperes:
+        5e:
+        - code: SFC16
+          cle: 5e-SFC16
+          libelle: Déterminer des descripteurs permettant de décrire des objets sous forme de données en précisant leurs types et leurs formats
+        4e:
+        - code: SFC15
+          cle: 4e-SFC15
+          libelle: Décrire et analyser la transformation des données téléversées ou issues d'un OST
+        - code: SFC16
+          cle: 4e-SFC16
+          libelle: Décrire et analyser la structuration d'une table de données qui permet une exploitation et une interprétation du comportement d'un OST
+        3e:
+        - code: SFC15
+          cle: 3e-SFC15
+          libelle: Représenter sous forme de données les informations de diverses natures utilisées par un OST
+        - code: SFC16
+          cle: 3e-SFC16
+          libelle: Identifier, selon les cas, leur mise en forme, leur transmission, ou leur stockage dans des fichiers (texte, image, nombre) afin de comprendre le fonctionnement de l'OST
+      connaissances:
+      - texte: 'Vocabulaire des données : objet / descripteur / collection (liste) / type (mot/chaîne de caractères, nombre et booléen) / données structurées ;'
+      - texte: 'Représentation des données :'
+        details:
+        - 'le bit : élément minimum d''information, représentation par les symboles 0 et 1 ;'
+        - représentation des booléens, des mots (code ASCII étendu), des nombres entiers naturels ;
+      - texte: 'Traitement des données : mise en forme et traitement de données (calculs, filtre, tri) dans un logiciel (tableur).'
+    - code: T10
+      libelle: La circulation de l'information dans un réseau informatique
+      reperes:
+        5e:
+        - code: SFC17
+          cle: 5e-SFC17
+          libelle: Identifier les composants qui constituent un réseau local (terminaux, commutateurs, liaisons filaires et sans fil (WiFi)) et sa topologie
+        - code: SFC18
+          cle: 5e-SFC18
+          libelle: Justifier la nécessité d'identifier les terminaux pour communiquer sur un réseau local (activité débranchée et vérification par un outil de simulation)
+        4e:
+        - code: SFC17
+          cle: 4e-SFC17
+          libelle: Paramétrer une adresse IP fixe pour ajouter un objet connecté à un réseau local.
+        - code: SFC18
+          cle: 4e-SFC18
+          libelle: Résoudre des problèmes pour assurer la communication entre les différents terminaux dans un réseau informatique (simulation ou réseau local déconnecté du réseau pédagogique)
+        - code: SFC19
+          cle: 4e-SFC19
+          libelle: Compléter une simulation fournie pour valider le comportement d'un réseau informatique
+        3e:
+        - code: SFC17
+          cle: 3e-SFC17
+          libelle: Identifier et représenter la circulation d'une information dans le réseau Internet
+        - code: SFC18
+          cle: 3e-SFC18
+          libelle: Justifier la nécessité d'un protocole de routage pour faire communiquer plusieurs réseaux (activité débranchée, table de routage donnée)
+      connaissances:
+      - texte: Un réseau local, le réseau mondial (Internet) ;
+      - texte: Le rôle d'un terminal, d'une carte réseau, des liaisons (filaires ou non filaires), d'un commutateur, d'un routeur, d'un serveur ;
+      - texte: Le rôle et la structure d'une adresse IP, le rôle des tables de routage ;
+      - texte: Le débit et les ordres de grandeur associés.
+      crcn:
+      - texte: 'Information et données : mener une recherche ou une veille d''information ;'
+      - texte: 'Communication et collaboration : partager et publier ;'
+      - texte: 'Communication et collaboration : collaborer ;'
+      - texte: 'Environnement numérique : évoluer dans un environnement numérique.'
+      disciplines:
+      - texte: 'Mathématiques :'
+        details:
+        - 'organisation et gestion des données, fonctions : interpréter, représenter et traiter des données.'
+      - texte: 'Physique-chimie :'
+        details:
+        - 'l''énergie, ses transferts et ses conversions : identifier les sources, les transferts, les types de conversions et les formes d''énergie ;'
+        - 'mouvements et interactions : caractériser un mouvement ; des signaux pour observer et communiquer : caractériser différents types de signaux.'
+      note: dans le BO, ces liens CRCN et disciplinaires sont placés après T10 et clôturent la compétence SFC1 (T6 à T10).
+  - code: SFC2
+    libelle: Identifier un dysfonctionnement d'un objet technique et y remédier
+    description: L'initiation des élèves au dépannage et à la réparation d'objets s'appuie sur des problèmes techniques réels. Leur résolution mobilise notamment des compétences manuelles. Ces interventions encouragent le développement de la curiosité et de l'ingéniosité des élèves. Détecter un dysfonctionnement, l'analyser, proposer une solution, réparer puis tester et valider des améliorations sont des activités à proposer aux élèves pour les aider à comprendre la structure d'un objet technique, le rôle des matériaux, l'agencement des solutions constructives. L'étude des propriétés et des caractéristiques des matériaux mobilisés permet aux élèves de comprendre le comportement mécanique des structures et les mécanismes de transformation de mouvements.
+    sous_themes:
+    - code: T11
+      libelle: Le dépannage et la réparation
+      reperes:
+        5e:
+        - code: SFC21
+          cle: 5e-SFC21
+          libelle: Repérer visuellement une pièce défectueuse
+        - code: SFC22
+          cle: 5e-SFC22
+          libelle: Réaliser une réparation en suivant un protocole fourni
+        - code: SFC23
+          cle: 5e-SFC23
+          libelle: Découvrir les procédés de réalisation présents dans un atelier de fabrication collaboratif
+        4e:
+        - code: SFC21
+          cle: 4e-SFC21
+          libelle: Proposer un protocole permettant de vérifier l'origine d'un dysfonctionnement
+        - code: SFC22
+          cle: 4e-SFC22
+          libelle: Remplacer une pièce défectueuse sans protocole fourni (la pièce de remplacement étant fournie)
+        - code: SFC23
+          cle: 4e-SFC23
+          libelle: Choisir les procédés de réalisation et les mettre en œuvre
+        3e:
+        - code: SFC21
+          cle: 3e-SFC21
+          libelle: Formuler des hypothèses expliquant le dysfonctionnement d'un objet technique
+        - code: SFC22
+          cle: 3e-SFC22
+          libelle: Proposer un protocole de dépannage puis de réparation
+        - code: SFC23
+          cle: 3e-SFC23
+          libelle: Réaliser le dépannage ou la réparation d'un système défectueux
+        - code: SFC24
+          cle: 3e-SFC24
+          libelle: Réaliser une pièce sur mesure pour réparer un objet technique
+      connaissances:
+      - texte: La fiabilité, la durabilité, l'indice de réparabilité ;
+      - texte: Les règles usuelles de sécurité et de mise en œuvre des moyens de réalisation au sein d'un atelier de fabrication collaboratif ;
+        details:
+        - les équipements de protection individuelle ;
+        - l'outillage manuel ;
+        - l'appareillage de prototypage, de réalisation, de fabrication.
+      - texte: 'La technologie et les caractéristiques des composants à remplacer : capteurs, actionneurs, composants, microcontrôleurs, générateurs ;'
+      - texte: Les procédés d'obtention de pièce (ajout et enlèvement de matière), de mise en forme (pliage, thermoformage) et d'assemblage (fixe et démontable) ;
+      - texte: 'Les moyens de production : découpe au laser, centre d''usinage, fabrication additive (imprimante 3D) ;'
+      - texte: 'Les moyens de prototypage électronique : plaque d''essai, fils, composants électroniques, générateurs ;'
+      - texte: Les modes de sollicitation des matériaux (flexion, torsion) ;
+      - texte: Les conductibilités électrique et thermique ; la disponibilité, la valorisation, le recyclage des matériaux.
+      crcn:
+      - texte: 'Information et données : mener une recherche ou une veille d''information.'
+      disciplines:
+      - texte: 'Physique-chimie :'
+        details:
+        - 'l''énergie, ses transferts et ses conversions : identifier les sources, les transferts, les types de conversions et les formes d''énergie ;'
+        - 'mouvements et interactions : caractériser un mouvement.'
+  - code: SFC3
+    libelle: Comprendre et modifier un programme associé à une fonctionnalité d'un objet ou d'un système technique
+    description: L'étude du programme réalisant une ou plusieurs fonctionnalités d'un objet ou d'un système technique permet aux élèves d'explorer son comportement. En produisant un algorithme en langage naturel, les élèves identifient les données utilisées ou produites, les interprètent et les traitent si besoin est. Des modifications peuvent être apportées à ce programme, pour répondre à une nouvelle fonctionnalité. L'acquisition des concepts fondamentaux de la programmation s'effectue tout au long du cycle 4, en lien avec le professeur de mathématiques de la classe.
+    sous_themes:
+    - code: T12
+      libelle: La programmation d'une nouvelle fonctionnalité
+      reperes:
+        5e:
+        - code: SFC31
+          cle: 5e-SFC31
+          libelle: Identifier les données utilisées et produites par le programme associé à une fonctionnalité d'un OST (à partir d'un programme existant)
+        - code: SFC32
+          cle: 5e-SFC32
+          libelle: Comprendre et traduire en un algorithme en langage naturel le programme associé à une fonctionnalité d'un OST
+        - code: SFC33
+          cle: 5e-SFC33
+          libelle: Modifier les paramètres d'un programme et identifier ou évaluer ses effets en termes de fonctionnalité
+        4e:
+        - code: SFC31
+          cle: 4e-SFC31
+          libelle: Analyser les données et en déduire des modifications à apporter au programme
+        - code: SFC32
+          cle: 4e-SFC32
+          libelle: Compléter un programme pour répondre à une fonctionnalité d'un OST
+        - code: SFC33
+          cle: 4e-SFC33
+          libelle: Tester et valider, dans un environnement simulé ou réel, une modification du programme
+        3e:
+        - code: SFC31
+          cle: 3e-SFC31
+          libelle: Déterminer les données utilisées et produites par un programme associé à une fonctionnalité en vue de le modifier.
+        - code: SFC32
+          cle: 3e-SFC32
+          libelle: Programmer un algorithme lié à une nouvelle fonctionnalité
+        - code: SFC33
+          cle: 3e-SFC33
+          libelle: Modifier et tester le programme associé à une nouvelle fonctionnalité d'un OST
+      connaissances:
+      - texte: 'Algorithmique et programmation :'
+        details:
+        - instruction d'affectation, variable (type mot, nombre et booléen) ;
+        - opérateurs arithmétiques et logiques (ET, OU, NON) ;
+        - instruction conditionnelle ;
+        - instructions itératives ;
+        - structure de données « listes » afin de stocker des données issues du programme pour les parcourir et les traiter ;
+        - séquences (bloc) d'instructions ;
+        - événement ;
+        - déclenchement d'une séquence d'instructions par un événement ;
+        - entrées ou sorties d'un programme (données issues par exemple de capteurs IHM et sorties pouvant être en lien avec un actionneur, fichiers) ;
+      - texte: Programmation graphique par blocs ;
+      - texte: Lien entre la programmation graphique par bloc et la programmation textuelle (fin de 3e).
+      crcn:
+      - texte: 'Création de contenus : programmer.'
+      disciplines:
+      - texte: 'Mathématiques :'
+        details:
+        - 'algorithmique et programmation : écrire, mettre au point, exécuter un programme.'
+- code: CCRI
+  lettre: C
+  libelle: 'Création, conception, réalisation, innovations : des objets à concevoir et à réaliser'
+  introduction:
+  - À travers ce thème, de manière collaborative, les élèves analysent un problème, conçoivent et matérialisent des solutions. Ils développent des habiletés manuelles (créer, réaliser, construire, installer, assembler, produire, mettre en œuvre, mesurer vérifier, exécuter) et des compétences de programmation et de communication au travers de revues de projets (suivi, validation, argumentation, explications, etc.).
+  - Les démarches de projet et les phases de créativité mises en œuvre conduisent les élèves à mobiliser leurs connaissances et leurs compétences, notamment celles développées et décrites dans les deux thèmes précédents. Ils sont invités à développer leur esprit critique en réponse à un besoin lié à un enjeu sociétal, en s'appuyant sur des données fiables. Ils exercent leur esprit critique en identifiant les leviers d'action et en se centrant sur les besoins de l'utilisateur. Ils débattent, argumentent et portent un regard critique sur les solutions proposées au regard de leur efficacité et de leurs incidences environnementales et sociétales. Ils imaginent ainsi les solutions les plus appropriées, en alternant les phases de créativité individuelle et collective, et pouvant intégrer une dimension design.
+  - Les démarches de projet et les phases de créativité sont menées dans un environnement de type classe modulaire ou flexible, au sein de l'atelier de fabrication collaboratif, tout en ayant recours à un environnement informatique maîtrisé (ENT, réseau, identité numérique, etc.).
+  progressivite:
+    5e: dans le cadre de mini-projets, les élèves identifient des problématiques afin de répondre à des besoins en lien avec des enjeux. Ils choisissent ou proposent des solutions à partir d'éléments donnés en suivant une planification établie et arrêtée. L'organisation ainsi mise en place aboutit, après conception et réalisation d'un ou plusieurs éléments répondant à une fonction technique précise, à l'élaboration d'un prototype (constituants, assemblage, programme). L'objectif est de développer et d'acquérir les savoirs et les savoir-faire leur permettant de mener une démarche de projet globale durant l'année.
+    4e: l'accent est mis sur la relation entre les besoins, les fonctions, les solutions dans la continuité de la démarche engagée en 5e en réinvestissant les compétences et les connaissances des élèves. Dans cette partie du cycle, ils identifient et résolvent un problème portant sur un objet ou un système technique existant. Ils doivent être en mesure d'ajouter une fonctionnalité en respectant les spécifications attendues par une approche Matériaux, Énergies, Information en prenant conscience de ses effets sur l'environnement.
+    3e: en traitant de thématiques choisies, par exemple en lien avec les objectifs du développement durable, les élèves s'investissent dans un projet mené en groupe, leur permettant de mettre en œuvre les compétences développées lors des niveaux précédents.
+  competences:
+  - code: CCRI1
+    libelle: Imaginer, concevoir et réaliser une ou des solutions en réponse à un besoin, à des exigences (de développement durable, par exemple) ou à la nécessité d'améliorations dans une démarche de créativité
+    description: En comparant des solutions existantes ou des familles de produits, les élèves imaginent et formulent une solution associée à une fonction technique répondant à un besoin. Ainsi sont-ils amenés à conceptualiser progressivement les démarches d'investigation, de créativité et de projet.
+    sous_themes:
+    - code: T13
+      libelle: La gestion de projet technique
+      reperes:
+        5e:
+        - code: CCRI11
+          cle: 5e-CCRI11
+          libelle: Suivre un processus de conception et de réalisation dans une durée, avec des tâches identifiées
+        4e:
+        - code: CCRI11
+          cle: 4e-CCRI11
+          libelle: Organiser un processus de conception et de réalisation dans une durée, avec des tâches identifiées
+        3e:
+        - code: CCRI11
+          cle: 3e-CCRI11
+          libelle: Élaborer un processus de conception et de réalisation dans une durée, avec des tâches identifiées
+      connaissances:
+      - texte: 'Le diagramme de planification des tâches : notion de tâches, durée et contraintes entre tâches ;'
+      - texte: Les étapes d'un projet, le rôle d'une revue de projet ;
+      - texte: L'écoconception.
+      connaissances_remobiliser:
+      - texte: Les différentes étapes du cycle de vie d'un OST ;
+      - texte: Les contraintes sociétales ;
+      - texte: L'incidence environnementale ;
+      - texte: Les piliers du développement durable.
+    - code: T14
+      libelle: Le prototypage de solutions
+      reperes:
+        5e:
+        - code: CCRI12
+          cle: 5e-CCRI12
+          libelle: Fabriquer une solution pour améliorer un OST existant
+        4e:
+        - code: CCRI12
+          cle: 4e-CCRI12
+          libelle: Proposer et fabriquer une solution pour ajouter une nouvelle fonction à un OST (croquis, schéma, graphique, algorithme, modélisation)
+        3e:
+        - code: CCRI12
+          cle: 3e-CCRI12
+          libelle: Proposer et fabriquer un ensemble de solutions pour produire un nouvel OST (croquis, schéma, graphique, algorithme, modélisation)
+      connaissances_remobiliser:
+      - texte: Les modes de représentation (croquis, schéma, graphique, algorithme, modélisation) ;
+      - texte: Les mécanismes de transmission et de transformation de mouvements ;
+      - texte: Les procédés d'obtention de pièce (ajout et enlèvement de matière), de mise en forme (pliage, thermoformage) et d'assemblage (fixe et démontable) ;
+      - texte: L'ergonomie liée à l'usage ;
+      - texte: Les règles usuelles de sécurité et de mise en œuvre des moyens de réalisation dans un atelier de fabrication collaboratif ; les exigences, les interacteurs, les critères.
+    - code: T15
+      libelle: Le choix des matériaux
+      reperes:
+        5e:
+        - code: CCRI13
+          cle: 5e-CCRI13
+          libelle: Choisir un matériau parmi plusieurs proposés en fonction de leurs caractéristiques
+        4e:
+        - code: CCRI13
+          cle: 4e-CCRI13
+          libelle: Comparer différents matériaux pour choisir le plus adapté
+        3e:
+        - code: CCRI13
+          cle: 3e-CCRI13
+          libelle: Choisir un matériau constitutif d'un objet et/ou système technique
+      connaissances_remobiliser:
+      - texte: Les modes de sollicitation des matériaux (flexion, torsion) ;
+      - texte: Les conductibilités électrique et thermique ;
+      - texte: La disponibilité, la valorisation, le recyclage des matériaux ;
+      - texte: Les différentes étapes du cycle de vie d'un OST ;
+      - texte: L'empreinte carbone.
+    - code: T16
+      libelle: Le choix d'une source d'énergie
+      reperes:
+        5e:
+        - code: CCRI14
+          cle: 5e-CCRI14
+          libelle: Choisir une source d'énergie parmi plusieurs proposées et une forme d'énergie possible
+        4e:
+        - code: CCRI14
+          cle: 4e-CCRI14
+          libelle: Comparer différentes sources d'énergie pour choisir la plus adaptée
+        3e:
+        - code: CCRI14
+          cle: 3e-CCRI14
+          libelle: Choisir une source d'énergie pour un OST
+      connaissances_remobiliser:
+      - texte: 'Les différentes formes d''énergie : électrique, cinétique, thermique, lumineuse ;'
+      - texte: 'Les conversions d''énergie des constituants suivants : moteur électrique, lampe, radiateur, génératrice, vérin.'
+    - code: T17
+      libelle: L'assemblage de constituants
+      reperes:
+        5e:
+        - code: CCRI15
+          cle: 5e-CCRI15
+          libelle: Assembler les constituants fournis pour réaliser un prototype
+        4e:
+        - code: CCRI15
+          cle: 4e-CCRI15
+          libelle: Identifier les constituants manquants dans un prototype et le compléter
+        3e:
+        - code: CCRI15
+          cle: 3e-CCRI15
+          libelle: Choisir les constituants et assembler un prototype
+      connaissances_remobiliser:
+      - texte: 'Les fonctions des constituants de la chaîne d''énergie : batterie, relais/interrupteur ;'
+      - texte: Les mécanismes de transmission de mouvements (engrenages, courroies, chaînes) ;
+      - texte: 'Les fonctions des constituants suivants : capteurs (température, présence, distance, etc.), microcontrôleur, composants d''une interface humain-machine (boutons, afficheurs, etc.).'
+    - code: T18
+      libelle: La modélisation et la fabrication
+      reperes:
+        5e:
+        - code: CCRI16
+          cle: 5e-CCRI16
+          libelle: Mettre en œuvre les moyens pour réaliser une forme selon une procédure fournie
+        4e:
+        - code: CCRI16
+          cle: 4e-CCRI16
+          libelle: Modifier une forme à l'aide d'une modélisation
+        - code: CCRI17
+          cle: 4e-CCRI17
+          libelle: Choisir les moyens et produire la forme voulue
+        3e:
+        - code: CCRI16
+          cle: 3e-CCRI16
+          libelle: Modéliser une forme voulue
+        - code: CCRI17
+          cle: 3e-CCRI17
+          libelle: Choisir les moyens et produire la forme voulue
+      connaissances:
+      - texte: Les instruments de mesure.
+      connaissances_remobiliser:
+      - texte: Les règles usuelles de sécurité et de mise en œuvre des moyens de réalisation au sein d'un atelier de fabrication collaboratif ;
+      - texte: 'Les moyens de production : découpe au laser, centre d''usinage, fabrication additive (imprimante 3D).'
+    - code: T19
+      libelle: Les objets communicants
+      reperes:
+        5e: []
+        4e:
+        - code: CCRI18
+          cle: 4e-CCRI18
+          libelle: Interfacer un objet technique avec un réseau
+        3e:
+        - code: CCRI18
+          cle: 3e-CCRI18
+          libelle: Interfacer deux objets techniques communicants
+      connaissances_remobiliser:
+      - texte: Le rôle d'un terminal, d'une carte réseau, des liaisons (filaires ou non filaires), d'un commutateur, d'un routeur, d'un serveur ;
+      - texte: 'Les composants d''une interface entre l''humain et la machine (IHM) : boutons, afficheurs, etc.'
+      crcn:
+      - texte: 'Communication et collaboration : interagir ;'
+      - texte: 'Communication et collaboration : collaborer ;'
+      - texte: 'Création de contenus : développer des documents textuels dans le cadre des revues de projet ;'
+      - texte: 'Création de contenus : développer des documents multimédias.'
+      disciplines:
+      - texte: 'Sciences de la vie et de la Terre :'
+        details:
+        - 'la planète Terre, l''environnement et l''activité humaine : envisager ou justifier des comportements responsables face à l''environnement et à la préservation des ressources limitées de la planète.'
+      note: ces liens CRCN et disciplinaires sont placés après T19 dans le BO et clôturent la compétence CCRI1 (T13 à T19).
+  - code: CCRI2
+    libelle: Valider les solutions techniques par des simulations ou par des protocoles de tests
+    description: Après avoir concrétisé leurs choix de solutions lors de la phase de réalisation, les élèves s'attachent à la vérification, au contrôle et à la validation de solutions. Cette phase essentielle, menée par l'intermédiaire de simulations ou l'utilisation d'appareils de mesure, permet de comparer les résultats obtenus ou simulés avec des résultats attendus ou des exigences issues d'un cahier des charges. Les élèves identifient les écarts, la précision, les erreurs de mesure. Ils s'appuient sur les documentations techniques mises à leur disposition (documents des constructeurs, données des fabricants, etc.). Les élèves proposent et réalisent un protocole de tests (ce terme englobe l'ensemble des expérimentations, des essais et des mesures que les élèves sont amenés à mettre en œuvre pour valider leurs solutions).
+    sous_themes:
+    - code: T20
+      libelle: La validation du comportement mécanique d'un matériau
+      reperes:
+        5e:
+        - code: CCRI21
+          cle: 5e-CCRI21
+          libelle: Utiliser une simulation fournie pour valider la tenue mécanique d'un matériau
+        - code: CCRI22
+          cle: 5e-CCRI22
+          libelle: Mettre en œuvre un protocole de test fourni pour valider la tenue mécanique d'un matériau
+        4e:
+        - code: CCRI21
+          cle: 4e-CCRI21
+          libelle: Paramétrer une simulation fournie pour valider la tenue mécanique d'un matériau
+        - code: CCRI22
+          cle: 4e-CCRI22
+          libelle: Proposer un protocole de test pour valider la tenue mécanique d'un matériau
+        3e:
+        - code: CCRI21
+          cle: 3e-CCRI21
+          libelle: Mettre en œuvre une simulation pour valider la tenue mécanique d'un matériau
+        - code: CCRI22
+          cle: 3e-CCRI22
+          libelle: Proposer un protocole de test pour valider la tenue mécanique d'un matériau
+      connaissances_remobiliser:
+      - texte: Les modes de sollicitation des matériaux (flexion, torsion) ;
+      - texte: L'indice énergétique et l'indice de réparabilité.
+    - code: T21
+      libelle: La validation des performances d'un OST
+      reperes:
+        5e:
+        - code: CCRI23
+          cle: 5e-CCRI23
+          libelle: Vérifier le comportement et les performances d'un objet technique en suivant un protocole fourni
+        4e:
+        - code: CCRI23
+          cle: 4e-CCRI23
+          libelle: Proposer un protocole de test pour valider le comportement et les performances d'un objet technique
+        3e:
+        - code: CCRI23
+          cle: 3e-CCRI23
+          libelle: Proposer un protocole de test pour valider le comportement et les performances d'un objet technique
+      connaissances_remobiliser:
+      - texte: Les paramètres et les grandeurs mesurées, associés à un protocole ;
+      - texte: Les exigences, les contraintes issues des normes ou d'un cahier des charges.
+      crcn:
+      - texte: 'Information et données : gérer et traiter des données ;'
+      - texte: 'Communication et collaboration : partager et publier ;'
+      - texte: 'Communication et collaboration : collaborer ;'
+      - texte: 'Création de contenus : développer des documents à contenu majoritairement textuel ;'
+      - texte: 'Création de contenus : concevoir des documents visuels et sonores ;'
+      - texte: 'Environnement numérique : résoudre des problèmes techniques.'
+      disciplines:
+      - texte: 'Physique-chimie :'
+        details:
+        - 'l''énergie, ses transferts et ses conversions : réaliser des circuits électriques simples et exploiter les lois de l''électricité ;'
+        - 'mouvements et interactions : modéliser une action exercée sur un objet par une force caractérisée par une direction, un sens et une valeur.'
+      note: en T20 (protocole de test) et en T21, le BO donne le même libellé en 4e et en 3e. Le tableau n'écrit pas la différence de niveau ; elle relève de la progressivité générale du thème C (projet de groupe en 3e).
+  - code: CCRI3
+    libelle: Concevoir, écrire, tester et mettre au point un programme
+    description: Face à un problème donné, dans le cadre d'un projet nécessitant de la programmation, une phase d'analyse permet aux élèves d'expliciter les fonctionnalités du programme à réaliser puis de concevoir un algorithme en langage naturel répondant au problème posé. Celui-ci est ensuite traduit dans un langage informatique en le structurant avec des sous-programmes ou des fonctions pour en assurer la lisibilité. Une phase de tests et de mise au point permet d'aboutir à un programme répondant aux besoins spécifiés. Le travail en équipe est privilégié pour l'élaboration de projets. Un partage des fonctionnalités à programmer est planifié et piloté par l'enseignant en interaction avec l'équipe d'élèves chargée du projet.
+    sous_themes:
+    - code: T22
+      libelle: La programmation des OST
+      reperes:
+        5e:
+        - code: CCRI31
+          cle: 5e-CCRI31
+          libelle: Analyser un programme simple fourni et tester s'il répond au besoin ou au problème posé
+        - code: CCRI32
+          cle: 5e-CCRI32
+          libelle: Modifier un programme fourni pour répondre au besoin ou à un problème posé
+        - code: CCRI33
+          cle: 5e-CCRI33
+          libelle: Réaliser et mettre au point un programme simple commandant un OST
+        4e:
+        - code: CCRI31
+          cle: 4e-CCRI31
+          libelle: Modifier un algorithme permettant de répondre au besoin ou au problème posé
+        - code: CCRI32
+          cle: 4e-CCRI32
+          libelle: Traduire un algorithme permettant de répondre à un besoin ou à un problème simple en un programme.
+        - code: CCRI33
+          cle: 4e-CCRI33
+          libelle: Réaliser et mettre au point un programme commandant un système réel incluant éventuellement une interaction entre un humain et une machine
+        3e:
+        - code: CCRI31
+          cle: 3e-CCRI31
+          libelle: Élaborer ou concevoir un algorithme permettant de répondre au besoin visé, puis le traduire en un programme structuré (appel de sous-programmes ou de fonctions), le tester et le mettre au point
+        - code: CCRI32
+          cle: 3e-CCRI32
+          libelle: Réaliser et mettre au point un programme commandant un système réel incluant une interaction entre un humain et une machine
+      connaissances:
+      - texte: 'La modularité : sous-programme, fonction ;'
+      - texte: La structuration d'un programme (organisation, modularité, commentaires).
+      connaissances_remobiliser_texte: On retrouve ici les connaissances de la compétence « Comprendre et modifier le programme associé à une fonction d'un objet ou système technique » du second thème.
+      crcn:
+      - texte: 'Informations et données : gérer et traiter des données ;'
+      - texte: 'Communication et collaboration : partager et publier ;'
+      - texte: 'Communication et collaboration : collaborer ;'
+      - texte: 'Création de contenus : développer des documents visuels et sonores ;'
+      - texte: 'Création de contenus : programmer ;'
+      - texte: 'Environnement numérique : résoudre des problèmes techniques.'
+      disciplines:
+      - texte: 'Mathématiques :'
+        details:
+        - 'organisation et gestion de données, fonctions : interpréter, représenter et traiter des données ;'
+        - 'algorithmique et programmation : écrire, mettre au point et exécuter un programme simple.'
