@@ -1,0 +1,40 @@
+---
+layout: default
+recherche: true
+---
+{%- assign ens = page.enseignement -%}
+{%- assign d = site.data.lycee.sti2d -%}
+<h1>{{ page.libelle }} · 1re STI2D</h1>
+<p>Les compétences et les connaissances que le programme associe à l’enseignement <strong>{{ ens }}</strong>. La clé (par ex. <span class="code">STI2D-CO3.1</span> ou <span class="code">2.4.3-2</span>) sert à relier une séquence ou une évaluation au programme.</p>
+{% include lycee-statut.html %}
+<input class="recherche" type="search" placeholder="Filtrer : mot, code (CO5.5), connaissance (2.4)…" aria-label="Filtrer">
+
+<h2>Compétences</h2>
+<p class="note">Intensité : <strong>X</strong> compétence abordée, <strong>XX</strong> compétence approfondie (colonnes du tableau des compétences).</p>
+{% for o in d.objectifs %}
+<section class="theme lycee" data-groupe>
+<h3><span class="tag">{{ o.code }}</span> {{ o.libelle }}</h3>
+<table>
+<thead><tr><th style="width:8.5rem">Clé</th><th>Compétence</th><th style="width:4rem">{{ ens }}</th><th style="width:22%">Connaissances associées</th></tr></thead>
+<tbody>
+{% for c in o.competences %}{% if c.intensite[ens] %}
+<tr data-filtre id="{{ c.cle }}"><td class="code">{{ c.cle }}</td><td>{{ c.libelle }}</td><td><span class="niv">{{ c.intensite[ens] }}</span></td>
+<td>{% for k in c.connaissances %}<a class="code" href="{{ '/lycee/programme/' | relative_url }}#k-{{ k }}">{{ k }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
+{% endif %}{% endfor %}
+</tbody></table>
+</section>
+{% endfor %}
+
+<h2>Connaissances</h2>
+{% for dom in d.connaissances %}
+<section class="theme lycee" data-groupe>
+<h3><span class="tag">{{ dom.code }}</span> {{ dom.libelle }}</h3>
+<table>
+<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th style="width:9rem">Niveau taxonomique {{ ens }}</th></tr></thead>
+<tbody>
+{% for ch in dom.chapitres %}{% for s in ch.sections %}{% for i in s.items %}{% if i.niveaux[ens] %}
+<tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td><span class="tag">{{ s.code }}</span> {% if s.libelle %}<em>{{ s.libelle }}</em> · {% endif %}{{ i.libelle }}</td><td><span class="niv">{{ i.niveaux[ens] }}</span></td></tr>
+{% endif %}{% endfor %}{% endfor %}{% endfor %}
+</tbody></table>
+</section>
+{% endfor %}
