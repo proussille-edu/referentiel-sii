@@ -1,6 +1,7 @@
 # Référentiel Technologie cycle 4
 
 Site de consultation du programme de technologie du cycle 4 (BO n° 9 du 29 février 2024), publié avec GitHub Pages.
+https://proussille-edu.github.io/referentiel-technologie/
 
 ## Contenu
 
