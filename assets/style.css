@@ -44,3 +44,5 @@ header.site nav.sous{flex-basis:100%;border-top:1px solid var(--line);padding-to
 .niv{font-family:ui-monospace,Consolas,monospace;font-weight:700}
 .note.alerte{border-left-color:var(--ccri);color:var(--fg)}
 h4{font-size:1rem;margin:1.2rem 0 .3rem}
+th.nc,td.nc{width:3.2rem;text-align:center}
+tr.declinaison td{background:color-mix(in srgb,var(--line) 20%,var(--card))}
