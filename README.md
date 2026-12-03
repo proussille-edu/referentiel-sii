@@ -7,6 +7,7 @@ https://proussille-edu.github.io/referentiel-sii/
 |---|---|---|
 | Collège, technologie cycle 4 (5e, 4e, 3e) | En ligne | `/college/` |
 | Lycée, STI2D 1re (IT, I2D) et terminale (2I2D : AC, EE, ITEC, SIN) | En ligne | `/lycee/` |
+| Lycée, sciences de l’ingénieur 1re et terminale (voie générale) | En ligne | `/lycee/si/` |
 
 ## Organisation du dépôt
 
@@ -23,6 +24,9 @@ Chaque partie a ses propres dossiers, pour que collège et lycée puissent évol
 | `lycee/` | Pages du lycée : `it/`, `i2d/`, `ac/`, `ee/`, `itec/`, `sin/`, `programme/`, `referentiel.json`. |
 | `_data/lycee/sti2d.yml` | **Source unique** STI2D : objectifs O1-O7, compétences (intensité X / XX en IT, I2D, 2I2D, connaissances associées), déclinaisons par enseignement spécifique, connaissances (niveau taxonomique en IT, I2D, commun 2I2D, AC, ITEC, EE, SIN ; commentaires, liens sciences), taxonomie. |
 | `sources/lycee/` | Statut réglementaire et texte extrait de l'annexe du BO. |
+| `lycee/si/` | Pages de sciences de l’ingénieur (voie générale) : `1re/`, `terminale/`, `programme/`, `referentiel.json`. |
+| `_data/lycee/si.yml` | **Source unique** SI : 5 parties (présentation, attendus de fin de cycle, tableau, contexte), 62 compétences et leurs connaissances, classe 1e / Tale, thématiques. |
+| `sources/lycee/si/` | Statut réglementaire et texte extrait des annexes SI et du complément de sciences physiques. |
 
 ## Conventions (collège)
 
@@ -40,6 +44,12 @@ Chaque partie a ses propres dossiers, pour que collège et lycée puissent évol
 - Références de connaissances des compétences : notation du BO (`1-3` = rubrique 1.3, `2` = partie 2 complète).
 - O7 : le tableau du BO numérote CO7.4, CO7.5, CO7.6 (ses indications de lecture disent CO7.1, CO7.2) ; le code du tableau est gardé, l'autre est dans `alias`.
 - Terminale : une cellule fusionnée sur AC, ITEC, EE, SIN dans le BO (niveau commun) est notée `2I2D` dans `niveaux`. Les déclinaisons de CO5.8, CO6.5 et CO7.6 sont dans `declinaisons` (clé `STI2D-CO5.8-AC1`).
+
+## Conventions (sciences de l’ingénieur)
+
+- Source : arrêté du 17 janvier 2019 (NOR MENE1901640A), BO spécial n° 1 du 22 janvier 2019, annexe (1re et terminale). Complément de sciences physiques de terminale : BO spécial n° 8 du 25 juillet 2019 (texte dans `sources/lycee/si/`, pas encore structuré).
+- Le BO indique la classe par ligne de tableau : « 1e » (acquis et évalué en fin de première) ou « Tale » (développé sur le cycle, acquis en fin de cycle). La page 1re reprend les lignes « 1e », la page terminale les lignes « Tale ».
+- Clés : `SI-<partie>-<rang>` pour une compétence (`SI-ANA-3`), `SI-<partie>-L<rang>` pour une ligne de tableau. Parties : INN (innover), ANA (analyser), MOD (modéliser et résoudre), EXP (expérimenter et simuler), COM (communiquer). Ces clés n’existent pas dans le BO.
 
 ## Publication
 

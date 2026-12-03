@@ -1,0 +1,23 @@
+---
+layout: default
+recherche: true
+---
+{%- assign d = site.data.lycee.si -%}
+{%- assign cl = page.classe -%}
+<h1>{{ page.titre_page }}</h1>
+{{ content }}
+<input class="recherche" type="search" placeholder="Filtrer : mot, clé (SI-ANA-3), connaissance…" aria-label="Filtrer">
+{% for p in d.parties %}
+<section class="theme lycee" data-groupe id="{{ p.code }}">
+<h2><span class="tag">{{ p.tableau }}</span> {{ p.titre }}</h2>
+{% if page.complet %}
+{% for t in p.presentation %}<p>{{ t }}</p>{% endfor %}
+{% endif %}
+<details{% if page.complet %} open{% endif %}><summary>Attendus de fin de cycle (BO)</summary>
+<p>{{ p.attendus_intro }}</p><ul>{% for a in p.attendus %}<li>{{ a }}</li>{% endfor %}</ul></details>
+{% include si-tableau.html p=p classe=cl %}
+<details{% if page.complet %} open{% endif %}><summary>Contexte (BO)</summary>
+{% for t in p.contexte %}{% if t.titre %}<p>{{ t.titre }}</p><ul>{% for e in t.liste %}<li>{{ e }}</li>{% endfor %}</ul>{% else %}<p>{{ t }}</p>{% endif %}{% endfor %}
+</details>
+</section>
+{% endfor %}

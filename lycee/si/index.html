@@ -1,0 +1,43 @@
+---
+layout: default
+title: Lycée, sciences de l’ingénieur
+permalink: /lycee/si/
+---
+{%- assign d = site.data.lycee.si -%}
+<h1>Lycée · Sciences de l’ingénieur (voie générale)</h1>
+<p>Le programme de l’enseignement de spécialité de sciences de l’ingénieur, en première et en terminale générales, organisé pour construire des séquences et des critères d’évaluation.</p>
+
+<div class="cartes">
+  <a class="carte" href="{{ '/lycee/si/1re/' | relative_url }}"><strong>1re</strong>Contenus marqués « 1<sup>e</sup> »</a>
+  <a class="carte" href="{{ '/lycee/si/terminale/' | relative_url }}"><strong>Terminale</strong>Contenus marqués « T<sup>ale</sup> »</a>
+  <a class="carte" href="{{ '/lycee/si/programme/' | relative_url }}"><strong>Programme</strong>Cycle terminal complet</a>
+</div>
+
+<h2>Statut du texte</h2>
+<ul>
+<li>Programme : {{ d.source.texte }} (<a href="{{ d.source.url_arrete }}">arrêté</a>, <a href="{{ d.source.url_annexe }}">annexe PDF</a>). Un seul arrêté fixe le programme de première et de terminale ; il est en vigueur en première depuis la rentrée 2019 et en terminale depuis la rentrée 2020.</li>
+<li>Complément de sciences physiques en terminale : {{ d.complement_physique.texte }} (<a href="{{ d.complement_physique.url_arrete }}">arrêté</a>, <a href="{{ d.complement_physique.url_annexe }}">annexe PDF</a>). Il n’est pas encore structuré sur ce site ; son texte intégral est dans le dépôt (<code>sources/lycee/si/</code>).</li>
+<li>Libellés, classes (1<sup>e</sup> / T<sup>ale</sup>), attendus et contextes repris de l’annexe, vérifiés le {{ d.source.verifie_le }}.</li>
+</ul>
+
+<h2>Lire le programme</h2>
+<ul>{% for c in d.classes %}<li>{{ c.libelle }}</li>{% endfor %}<li>{{ d.evaluation }}</li></ul>
+<table>
+<thead><tr><th>Partie</th><th>Compétences</th><th>Lignes 1<sup>e</sup></th><th>Lignes T<sup>ale</sup></th></tr></thead>
+<tbody>
+{% for p in d.parties %}{% assign n = 0 %}{% assign n1 = 0 %}{% assign nt = 0 %}
+{% for l in p.lignes %}{% assign n = n | plus: l.competences.size %}{% if l.classes contains '1e' %}{% assign n1 = n1 | plus: 1 %}{% endif %}{% if l.classes contains 'Tale' %}{% assign nt = nt | plus: 1 %}{% endif %}{% endfor %}
+<tr><td><span class="tag">{{ p.tableau }}</span> <a href="{{ '/lycee/si/programme/' | relative_url }}#{{ p.code }}">{{ p.titre }}</a></td><td>{{ n }}</td><td>{{ n1 }}</td><td>{{ nt }}</td></tr>
+{% endfor %}
+</tbody></table>
+<p class="note">Clés : <span class="code">SI-ANA-3</span> pour une compétence (partie, puis rang de la compétence dans le tableau de la partie). Ces clés n’existent pas dans le BO. Deux lignes du BO donnent une classe différente selon l’élément (<a href="{{ '/lycee/si/programme/' | relative_url }}#SI-MOD-L9">SI-MOD-L9</a>, <a href="{{ '/lycee/si/programme/' | relative_url }}#SI-EXP-L2">SI-EXP-L2</a>) : la classe est alors indiquée à côté de chaque élément.</p>
+
+<h2>Projets</h2>
+{% for t in d.projets %}<p>{{ t }}</p>{% endfor %}
+
+<h2>Thématiques</h2>
+<p>{{ d.thematiques_intro }}</p>
+<ul>{% for t in d.thematiques %}<li>{{ t.libelle }}<ul>{% for e in t.elements %}<li>{{ e }}</li>{% endfor %}</ul></li>{% endfor %}</ul>
+
+<h2>Réutiliser les données</h2>
+<p>Toutes les données sont dans <a href="{{ '/lycee/si/referentiel.json' | relative_url }}">referentiel.json</a> (généré depuis <code>_data/lycee/si.yml</code> dans le dépôt).</p>

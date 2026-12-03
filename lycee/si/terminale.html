@@ -1,0 +1,10 @@
+---
+layout: lycee_si
+title: Sciences de l’ingénieur, terminale
+titre_page: Sciences de l’ingénieur · terminale générale
+classe: "Tale"
+permalink: /lycee/si/terminale/
+---
+{%- assign d = site.data.lycee.si -%}
+<p>Les lignes du programme marquées « T<sup>ale</sup> » dans le BO. {{ d.classes[1].libelle }}</p>
+<p class="note">{{ d.evaluation }} Les contenus « 1<sup>e</sup> » peuvent être remobilisés en terminale : voir la page <a href="{{ '/lycee/si/1re/' | relative_url }}">1re</a> ou le <a href="{{ '/lycee/si/programme/' | relative_url }}">programme complet</a>. En terminale s’ajoutent le projet de 48 heures et deux heures de sciences physiques (<a href="{{ d.complement_physique.url_annexe }}">programme du complément, PDF</a>).</p>

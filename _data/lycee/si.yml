@@ -1,0 +1,704 @@
+# Programme de sciences de l’ingénieur, voie générale (1re et terminale).
+# Libellés repris mot pour mot de l’annexe du BO spécial n° 1 du 22 janvier 2019.
+# Les champs cle, ligne et classes sont des additions (absentes du BO).
+source:
+  texte: Arrêté du 17 janvier 2019 (NOR MENE1901640A), BO spécial n° 1 du 22 janvier 2019, annexe
+  titre_annexe: Programme de sciences de l’ingénieur de première et terminale générales
+  url_arrete: https://www.education.gouv.fr/bo/19/Special1/MENE1901640A.htm
+  url_annexe: https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/43/6/spe640_annexe_1063436.pdf
+  verifie_le: '2026-12-03'
+complement_physique:
+  texte: Arrêté du 19 juillet 2019 (NOR MENE1921269A), BO spécial n° 8 du 25 juillet 2019, annexe
+  titre_annexe: Programme de sciences physiques, complément des sciences de l’ingénieur de terminale générale
+  url_arrete: https://www.education.gouv.fr/bo/19/Special8/MENE1921269A.htm
+  url_annexe: https://cache.media.education.gouv.fr/file/SPE8_MENJ_25_7_2019/03/6/spe269_annexe_1159036.pdf
+  note: Deux heures en terminale, enseignées par un professeur de physique-chimie. Texte intégral dans sources/lycee/si/ ; pas encore structuré dans ces données.
+classes:
+- code: 1e
+  libelle: L’indication « 1e » signifie que les contenus doivent être acquis et sont évalués à la fin de la classe de première, mais qu’ils peuvent être remobilisés en classe terminale.
+- code: Tale
+  libelle: L’indication « Tale » signifie que les contenus peuvent être développés sur l’ensemble du cycle et être acquis en fin de cycle.
+evaluation: L’évaluation de fin de cycle porte sur l’ensemble du programme des deux années.
+projets:
+- Au cours de la classe de première, un projet de 12 heures mené en équipe permet aux élèves d’imaginer et de matérialiser tout ou partie d’une solution originale. Ce projet peut être commun à toutes les équipes d’une même classe ou d’un établissement sous la forme d’un défi.
+- En classe terminale, un projet de 48 heures conduit en équipe est proposé à tous les élèves.
+thematiques_intro: 'Les thématiques proposées ne sont pas exhaustives. Elles sont représentatives de problématiques actuelles et permettent d’illustrer les enseignements dans toutes leurs modalités pédagogiques : cours, activités dirigées, activités pratiques et projets.'
+thematiques:
+- libelle: 'Les territoires et les produits intelligents, la mobilité des personnes et des biens :'
+  elements:
+  - les structures et les enveloppes ;
+  - les réseaux de communication et d’énergie ;
+  - les objets connectés, l’internet des objets ;
+  - les mobilités des personnes et des biens.
+- libelle: 'L’homme assisté, réparé, augmenté :'
+  elements:
+  - les produits d’assistance pour la santé et la sécurité ;
+  - l’aide et la compensation du handicap ;
+  - l’augmentation des performances du corps humain.
+- libelle: 'Le design responsable et le prototypage de produits innovants :'
+  elements:
+  - l’ingénierie design de produits innovants ;
+  - le prototypage d’une solution imaginée en réalité matérielle ou virtuelle ;
+  - les applications numériques nomades.
+parties:
+- code: INN
+  tableau: INNOVER
+  titre: Créer des produits innovants
+  presentation:
+  - Au XXIe siècle, dans des contextes fortement évolutifs, la compétitivité des entreprises et l’efficience des administrations sont liées à leur capacité à innover de façon permanente. La formation des futurs ingénieurs doit stimuler leur créativité, les préparer à une disposition d’esprit propice à l’innovation et aborder des méthodes de recherche créative et d’organisation de projet.
+  - Créer des produits innovants mobilise l’ensemble des compétences du cycle terminal de sciences de l’ingénieur.
+  - Au cycle terminal, les élèves sont invités à proposer des solutions nouvelles sur des problématiques simples mais aussi des évolutions de solutions existantes pour prendre en compte une rupture technologique ou une évolution des attentes des clients.
+  - Les solutions s’attachent à définir les aspects fonctionnel et esthétique en vue d’élaborer un prototype. La viabilité économique ainsi que l’industrialisation du produit seront abordées au cours des études supérieures.
+  - Au terme de la formation du cycle terminal, les élèves ont acquis de bonnes pratiques en termes de veille technologique et de questionnement permanent. Ils proposent des solutions nouvelles, fruits d’une démarche organisée et collective. Ils sont capables de l’expliquer, de la décrire par des schémas et de convaincre un auditoire de sa pertinence.
+  - La compétence « innover » est essentiellement développée dans les activités de projet.
+  attendus_intro: 'Ainsi, à l’issue du cycle terminal, les élèves sont évalués sur leurs compétences à :'
+  attendus:
+  - proposer tout ou partie d’une nouvelle solution sous forme virtuelle ou matérielle à partir d’un nouveau concept de produit ou d’un produit existant et susceptible d’évoluer ;
+  - matérialiser la solution réalisable avec des outils de prototypage intégrés dans une chaîne numérique.
+  lignes:
+  - ligne: SI-INN-L1
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-INN-1
+      libelle: Rompre avec l’existant
+    - cle: SI-INN-2
+      libelle: Améliorer l’existant
+    connaissances:
+    - libelle: Éléments d’histoire des innovations et des produits
+  - ligne: SI-INN-L2
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-INN-3
+      libelle: Élaborer une démarche globale d'innovation
+    connaissances:
+    - libelle: Méthodes agiles
+    - libelle: Approche design, apports et limites
+    - libelle: Veille technologique
+  - ligne: SI-INN-L3
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-INN-4
+      libelle: Imaginer une solution originale, appropriée et esthétique
+    connaissances:
+    - libelle: Cartes heuristiques
+    - libelle: Méthodes de brainstorming, d’analogies, de détournement d’usage
+    - libelle: Scénarios d’usage et expériences utilisateurs
+    - libelle: Design d’interface et d’interaction
+    - libelle: Éléments d’ergonomie
+  - ligne: SI-INN-L4
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-INN-5
+      libelle: Représenter une solution originale
+    connaissances:
+    - libelle: Outil numérique graphique
+    - libelle: Modeleur volumique
+  - ligne: SI-INN-L5
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-INN-6
+      libelle: Matérialiser une solution virtuelle
+    connaissances:
+    - libelle: Mise en œuvre d’outils de prototypage rapide
+    - libelle: Prototypage de la commande
+  - ligne: SI-INN-L6
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-INN-7
+      libelle: Évaluer une solution
+    connaissances:
+    - libelle: Mesures et tests des performances de tout ou partie de la solution innovante
+    - libelle: Amélioration continue
+  contexte:
+  - Les éléments d’histoire sont contextualisés par un exemple circonscrit à l’un des éléments d’une thématique. Cela permet d’illustrer des processus d’innovation de rupture ou d’innovation incrémentale.
+  - La compétence « Innover » se développe de façon privilégiée dans la démarche de projet.
+  - Les connaissances associées aux « méthodes agiles » et à l’« approche design » se limitent à quelques éléments méthodologiques.
+  - Les méthodes mises en œuvre pour imaginer des solutions originales conduisent à l’élaboration de croquis et de schémas.
+  - Les élèves ont à disposition des équipements matériels et numériques disponibles dans un espace de type « FabLab ».
+- code: ANA
+  tableau: ANALYSER
+  titre: Analyser les produits existants pour appréhender leur complexité
+  presentation:
+  - La société attend des ingénieurs qu’ils lui proposent des solutions nouvelles pour répondre aux besoins émergents. La capacité à proposer des solutions innovantes repose en partie sur une analyse des solutions existantes et des enjeux de société associés. Ainsi, les ingénieurs sont capables de mener une analyse structurée des produits et d’utiliser une base de connaissances scientifiques et technologiques.
+  - À partir des prérequis installés au collège et des enseignements scientifiques communs en classe de seconde, le cycle terminal approfondit de façon qualitative l’analyse des produits d’une complexité croissante et quantifie les performances attendues. Il permet de constituer une large base de connaissances scientifiques et technologiques.
+  attendus_intro: 'Ainsi, à l’issue du cycle terminal, les élèves sont évalués sur leurs compétences à analyser :'
+  attendus:
+  - l’organisation fonctionnelle et matérielle d’un produit ;
+  - les échanges d’énergie, les transmissions de puissance, les échanges et le traitement des informations ;
+  - les écarts entre les performances attendues, simulées ou mesurées.
+  lignes:
+  - ligne: SI-ANA-L1
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-ANA-1
+      libelle: Analyser le besoin, l’organisation matérielle et fonctionnelle d’un produit par une démarche d’ingénierie système
+    connaissances:
+    - libelle: 'Outils d’ingénierie-système : diagrammes fonctionnels, définition des exigences et des critères associés, cas d’utilisations, analyse structurelle'
+  - ligne: SI-ANA-L2
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-ANA-2
+      libelle: Caractériser la puissance et l’énergie nécessaire au fonctionnement d’un produit ou d’un système
+    - cle: SI-ANA-3
+      libelle: Repérer les échanges d’énergie sur un diagramme structurel
+    connaissances:
+    - libelle: Grandeurs physiques (mécanique, électrique, thermique, etc.) mobilisées par le fonctionnement d’un produit
+    - libelle: Grandeurs d’effort et de flux liées à la nature des procédés
+    - libelle: Rendements et pertes
+  - ligne: SI-ANA-L3
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-4
+      libelle: Analyser la réversibilité d’un élément de la chaîne de puissance
+    connaissances:
+    - libelle: Sens des transmissions de puissance
+    - libelle: Stockage de l’énergie
+    - libelle: Réversibilité/irréversibilité des constituants d’une chaîne de puissance
+  - ligne: SI-ANA-L4
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-5
+      libelle: Analyser le traitement de l’information
+    connaissances:
+    - libelle: Algorithme, programme
+    - libelle: Langage informatique
+    - libelle: Notions sur l’intelligence artificielle
+  - ligne: SI-ANA-L5
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-6
+      libelle: Analyser le comportement d’un objet à partir d’une description à événements discrets
+    connaissances:
+    - libelle: Diagramme états-transitions
+    - libelle: Algorithme
+  - ligne: SI-ANA-L6
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-7
+      libelle: Analyser et caractériser les échanges d’information d’un système avec un réseau de communication
+    connaissances:
+    - libelle: Architecture Client/Serveur, cloud
+    - libelle: Architecture des réseaux de communication
+    - libelle: Débit/vitesse de transmission
+  - ligne: SI-ANA-L7
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-8
+      libelle: Analyser les principes de modulation et démodulation numériques
+    connaissances:
+    - libelle: Internet des objets
+    - libelle: Notions de modulation-démodulation de signaux numériques en amplitude, en fréquence
+  - ligne: SI-ANA-L8
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-ANA-9
+      libelle: Analyser les principaux protocoles pour un réseau de communication et les supports matériels
+    connaissances:
+    - libelle: Protocoles, trames, encapsulation
+    - libelle: Support filaire et sans fil
+  - ligne: SI-ANA-L9
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-10
+      libelle: Analyser le comportement d’un système asservi
+    connaissances:
+    - libelle: 'Systèmes asservis linéaires en régime permanent : structures par chaîne directe ou bouclée, perturbation, comparateur, correcteur proportionnel, précision (erreur statique)'
+  - ligne: SI-ANA-L10
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-11
+      libelle: Analyser les charges appliquées à un ouvrage ou une structure
+    connaissances:
+    - libelle: Charge permanente, charge d’exploitation
+  - ligne: SI-ANA-L11
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-12
+      libelle: Analyser des résultats d’expérimentation et de simulation
+    connaissances:
+    - libelle: Lois physiques associées au fonctionnement d’un produit
+    - libelle: Description qualitative et quantitative des grandeurs physiques caractéristiques du fonctionnement d’un produit
+    - libelle: Critères de performances
+  - ligne: SI-ANA-L12
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-ANA-13
+      libelle: Quantifier les écarts de performances entre les valeurs attendues, les valeurs mesurées et les valeurs obtenues par simulation
+    connaissances:
+    - libelle: Écarts de performance absolu ou relatif, et interprétations possibles
+    - libelle: Erreurs et précision des mesures expérimentales ou simulées
+    - libelle: 'Traitement des données : tableaux, graphiques, valeurs moyennes, écarts types, incertitude de mesure'
+    - libelle: Choix pertinent d’un ou plusieurs critères de comparaison
+  - ligne: SI-ANA-L13
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-ANA-14
+      libelle: Rechercher et proposer des causes aux écarts de performances constatés
+    - cle: SI-ANA-15
+      libelle: Valider les modèles établis pour décrire le comportement d’un objet
+    connaissances:
+    - libelle: Analyse des écarts de performances
+  contexte:
+  - L’outil d’ingénierie système actuellement proposé est le SysML. L’enseignement des outils de description de type SysML n’est pas une finalité et doit se limiter aux bases strictement nécessaires.
+  - Les supports d’étude sont pluri-technologiques et multi-physiques, ils peuvent aussi être une structure, une enveloppe ou un ouvrage.
+  - La puissance instantanée est caractérisée par le produit d’une grandeur d’effort (force, couple, pression, tension, etc.) par une grandeur de flux (vitesse, vitesse angulaire, débit, intensité du courant, etc.).
+  - L’intelligence artificielle est présentée dans une approche simplifiée (machine learning, moteur d’inférence), du type de relation entrées/sorties. Celle-ci est purement applicative sans entrer dans les détails des outils mathématiques. Elle est abordée sous la forme d’activités dirigées de simulation.
+  - Les flux d’information liés aux échanges entre un produit et son environnement numérique sont caractérisés en termes de quantité de données et de vitesse de transmission. Les objets communicants connectés et « l’internet des objets » sont propices à ce type d’étude.
+  - Le langage informatique actuellement proposé est Python. De façon complémentaire, d’autres langages peuvent être présentés afin de sensibiliser les élèves à la diversité des langages informatiques.
+  - L’analyse des modulations-démodulations numériques est abordée de façon qualitative. Elle est fondée sur les résultats issus de simulations multi-physiques.
+- code: MOD
+  tableau: MODÉLISER ET RÉSOUDRE
+  titre: Modéliser les produits pour prévoir leurs performances
+  presentation:
+  - La création de produits technologiques a pour objectif de répondre à des besoins et d’obtenir des performances préalablement définies. Les ingénieurs, pour prévoir les performances des solutions développées, construisent des modèles. Ils disposent pour cela des outils numériques, logiciels multi-physiques associés à des modeleurs volumiques. Cela permet de construire des modèles à partir d’une organisation fonctionnelle et matérielle existantes ou imaginées.
+  - Ils disposent aussi d’outils théoriques leur permettant d’établir des équations de comportement de tout ou partie du produit.
+  - Pour les élèves du cycle terminal, la résolution des équations issues de la modélisation est conduite à l’aide d’outils numériques. Dans les cas les plus simples, une résolution analytique peut être menée. Elle ne sera réalisée que si elle présente un intérêt pédagogique à l’acquisition et à la compréhension de la démarche scientifique, des lois et concepts associés.
+  - La résolution des équations de comportement et la simulation numérique des modèles multi-physiques permettent de prévoir les grandeurs associées aux performances attendues.
+  attendus_intro: 'Ainsi, à l’issue du cycle terminal, les élèves sont évalués sur leurs compétences à :'
+  attendus:
+  - construire un modèle multi-physique d’un objet par association de composants numériques issus d’une bibliothèque, en connaissant la constitution de l’objet matériel ou de sa maquette numérique ;
+  - construire un modèle de composant ou d’une association de composants à partir des lois physiques, en établissant les équations analytiques du comportement ;
+  - résoudre les équations issues de la modélisation en vue de caractériser les performances d’un objet.
+  lignes:
+  - ligne: SI-MOD-L1
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-1
+      libelle: Proposer et justifier des hypothèses ou simplification en vue d’une modélisation
+    connaissances:
+    - libelle: Hypothèses simplificatrices
+    - libelle: Modélisation plane
+  - ligne: SI-MOD-L2
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-2
+      libelle: Caractériser les grandeurs physiques en entrées/sorties d’un modèle multi-physique traduisant la transmission de puissance
+    connaissances:
+    - libelle: Grandeur effort, grandeur flux
+    - libelle: Énergie
+    - libelle: Puissance instantanée, moyenne
+    - libelle: Réversibilité de la chaîne de puissance
+  - ligne: SI-MOD-L3
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-3
+      libelle: Associer un modèle aux composants d’une chaîne de puissance
+    connaissances:
+    - libelle: Sources parfaites de flux et d’effort
+    - libelle: Interrupteur parfait
+    - libelle: Modèle associé aux composants élémentaires de transformation, de modulation, de conversion ou de stockage de l’énergie
+  - ligne: SI-MOD-L4
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-4
+      libelle: Traduire le comportement attendu ou observé d’un objet
+    connaissances:
+    - libelle: Comportement séquentiel
+    - libelle: Structures algorithmiques (variables, fonctions, structures séquentielles, itératives, répétitives, conditionnelles)
+    - libelle: Diagramme d’états-transitions
+  - ligne: SI-MOD-L5
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-MOD-5
+      libelle: Traduire un algorithme en un programme exécutable
+    connaissances:
+    - libelle: Langage de programmation
+  - ligne: SI-MOD-L6
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-6
+      libelle: Modéliser sous une forme graphique une structure, un mécanisme ou un circuit
+    connaissances:
+    - libelle: Circuit électrique
+    - libelle: Schéma cinématique
+    - libelle: Graphe de liaisons et des actions mécaniques
+  - ligne: SI-MOD-L7
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-7
+      libelle: Modéliser les mouvements
+    - cle: SI-MOD-8
+      libelle: Modéliser les actions mécaniques
+    connaissances:
+    - libelle: Trajectoires et mouvement
+    - libelle: Liaisons
+    - libelle: Torseurs cinématiques et d’actions mécaniques transmissibles, de contact ou à distance
+    - libelle: Réciprocité mouvement relatif/actions mécaniques associées
+  - ligne: SI-MOD-L8
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-9
+      libelle: Caractériser les échanges d’informations
+    connaissances:
+    - libelle: Natures et caractéristiques des signaux, des données, des supports de communication
+    - libelle: Protocole, trame
+    - libelle: Débit maximal, débit utile
+  - ligne: SI-MOD-L9
+    classe: null
+    classes:
+    - 1e
+    - Tale
+    competences:
+    - cle: SI-MOD-10
+      libelle: Associer un modèle à un système asservi
+    connaissances:
+    - libelle: Capteurs
+      classe: 1e
+    - libelle: 'Notion de système asservi : consigne d’entrée, grandeur de sortie, perturbation, erreur, correcteur proportionnel'
+      classe: Tale
+    note: Dans le BO, l’indication de classe est donnée séparément pour chaque élément de cette ligne.
+  - ligne: SI-MOD-L10
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-MOD-11
+      libelle: Utiliser les lois et relations entre les grandeurs effort et flux pour élaborer un modèle de connaissance
+    connaissances:
+    - libelle: 'Modèle de connaissance sur des systèmes d’ordre 0, 1 ou 2 : gain pur, intégrateur, dérivateur'
+  - ligne: SI-MOD-L11
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-12
+      libelle: Déterminer les grandeurs flux (courant) et effort (tension) dans un circuit électrique
+    connaissances:
+    - libelle: Lois de Kirchhoff
+    - libelle: Lois de comportement
+  - ligne: SI-MOD-L12
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-MOD-13
+      libelle: Déterminer les actions mécaniques (inconnues statiques de liaisons ou action mécanique extérieure) menant à l’équilibre statique d’un mécanisme, d’un ouvrage ou d’une structure
+    connaissances:
+    - libelle: Principe fondamental de la statique
+    - libelle: Modèle de frottement – Loi de Coulomb
+  - ligne: SI-MOD-L13
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-MOD-14
+      libelle: Déterminer les grandeurs géométriques et cinématiques d’un mécanisme
+    connaissances:
+    - libelle: Positions, vitesses et accélérations linéaire et angulaire sous forme vectorielle
+    - libelle: Champ des vitesses
+    - libelle: Composition des vitesses dans le cas d’une chaîne ouverte
+    - libelle: Loi d’entrée/sortie d’un mécanisme dans le cas d’une chaîne fermée (fermeture géométrique)
+  - ligne: SI-MOD-L14
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-MOD-15
+      libelle: Déterminer la grandeur flux (vitesse linéaire ou angulaire) lorsque les actions mécaniques sont imposées
+    - cle: SI-MOD-16
+      libelle: Déterminer la grandeur effort (force ou couple) lorsque le mouvement souhaité est imposé
+    connaissances:
+    - libelle: Principe fondamental de la dynamique
+    - libelle: Solide en rotation autour d’un axe fixe dont le centre de gravité est sur l’axe de rotation
+    - libelle: Notion d’inertie et d’inertie équivalente
+    - libelle: Solide en translation rectiligne
+  - ligne: SI-MOD-L15
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-MOD-17
+      libelle: Quantifier les performances d’un objet réel ou imaginé en résolvant les équations qui décrivent le fonctionnement théorique
+    connaissances:
+    - libelle: Méthodes de résolution analytique et numérique
+  contexte:
+  - Les connaissances associées dans les différents champs disciplinaires visent à apporter les bases nécessaires à la poursuite d’études supérieures scientifiques. Sont précisés de manière indicative les éléments suivants.
+  - titre: 'Mécanique du point :'
+    liste:
+    - bases, repères et référentiels ;
+    - fermeture géométrique ;
+    - dérivée d’un vecteur position exprimé dans la base de dérivation ;
+    - principe fondamental de la dynamique.
+  - titre: 'Mécanique du solide :'
+    liste:
+    - torseur cinématique, composition des mouvements ;
+    - force appliquée en un point, couple, action de la pesanteur, torseurs d’action mécanique transmissible dans les liaisons, frottements sec et visqueux ;
+    - principe fondamental de la dynamique pour les mouvements de translation et de rotation autour d’un axe fixe.
+  - titre: 'Électrocinétique :'
+    liste:
+    - résistance, inductance, condensateur, interrupteurs parfaits de type diode et transistor ;
+    - sources parfaites continues, sources alternatives, systèmes monophasé et triphasé ;
+    - notion de période, de fréquence, d’amplitude, de valeurs moyenne et efficace ;
+    - lois de Kirchhoff ;
+    - principe de superposition.
+  - titre: 'Énergétique :'
+    liste:
+    - énergie cinétique, énergie potentielle ;
+    - rendement, puissance instantanée, puissance moyenne ;
+    - bilan d’énergie, conservation d’énergie.
+  - titre: 'Informatique :'
+    liste:
+    - variables, fonctions, structures séquentielles, itératives, répétitives, conditionnelles ;
+    - programmation événementielle (interface graphique) ;
+    - protocoles standards de communication des objets dits intelligents (LoRa) ;
+    - bus de communication et réseaux, clients et serveurs ;
+    - diagramme états-transitions (automates).
+  - La modélisation des actions mécaniques s’applique aux mécanismes, structures et ouvrages.
+  - Les méthodes graphiques peuvent être utilisées, mais leur maîtrise n’est pas exigée.
+- code: EXP
+  tableau: EXPÉRIMENTER ET SIMULER
+  titre: Valider les performances d’un produit par les expérimentations et les simulations numériques
+  presentation:
+  - Pour valider les performances d’un produit, les ingénieurs réalisent des expérimentations et des essais. Ils permettent d’obtenir des valeurs expérimentales de performances à partir du fonctionnement du produit réel.
+  - Par ailleurs, les ingénieurs simulent le fonctionnement d’un produit à l’aide d’outils logiciels qui exploitent les modèles numériques. Les simulations mobilisant les modèles numériques atteignent un haut degré de fiabilité. Elles permettent de réaliser des essais virtuels sur un jumeau numérique qui sont comparables à des expérimentations sur un objet matériel, voire d’effectuer des mesures qui seraient inaccessibles, impossibles ou dangereuses sur l’objet matériel.
+  - La comparaison des écarts entre les résultats de simulation, d’expérience et les niveaux attendus est aussi source de multiples réflexions quant à la pertinence du modèle, la pertinence du protocole expérimental ou encore la validité de la solution au regard du cahier des charges.
+  attendus_intro: 'Ainsi, à l’issue du cycle terminal, les élèves sont évalués sur leurs compétences à :'
+  attendus:
+  - proposer et mettre en œuvre un protocole expérimental permettant de quantifier les performances de tout ou partie d’un objet matériel ;
+  - proposer et mettre en œuvre des outils de simulation numérique permettant de quantifier les performances de tout ou partie d’un jumeau numérique ;
+  - mettre en œuvre un protocole afin de valider les échanges d’informations entre objets à travers un réseau de communication ;
+  - simuler le fonctionnement d’un produit à l’aide d’un modèle numérique en vue d’en caractériser les performances.
+  lignes:
+  - ligne: SI-EXP-L1
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-EXP-1
+      libelle: Prévoir l’ordre de grandeur de la mesure
+    - cle: SI-EXP-2
+      libelle: Identifier les erreurs de mesure
+    connaissances:
+    - libelle: Gamme d’appareils de mesure et capteurs
+  - ligne: SI-EXP-L2
+    classe: null
+    classes:
+    - 1e
+    - Tale
+    competences:
+    - cle: SI-EXP-3
+      libelle: Conduire des essais en toute sécurité à partir d’un protocole expérimental fourni
+      classe: 1e
+    - cle: SI-EXP-4
+      libelle: Proposer et justifier un protocole expérimental
+      classe: Tale
+    connaissances:
+    - libelle: Règle de raccordement des appareils de mesure et des capteurs
+    note: Dans le BO, l’indication de classe est donnée séparément pour chaque élément de cette ligne.
+  - ligne: SI-EXP-L3
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-EXP-5
+      libelle: Instrumenter tout ou partie d’un produit en vue de mesurer les performances
+    connaissances:
+    - libelle: Capteurs, composants d’une chaîne d’acquisition
+    - libelle: Paramétrage d’une chaîne d’acquisition
+    - libelle: Carte micro - contrôleur
+  - ligne: SI-EXP-L4
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-EXP-6
+      libelle: Mettre en œuvre une communication entre objets dits intelligents
+    connaissances:
+    - libelle: Paramètres de configuration d’un réseau
+  - ligne: SI-EXP-L5
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-EXP-7
+      libelle: Relever les grandeurs caractéristiques d’un protocole de communication
+    connaissances:
+    - libelle: Caractéristiques des signaux
+    - libelle: Protocole, trame
+    - libelle: Débit maximal, débit utile
+  - ligne: SI-EXP-L6
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-EXP-8
+      libelle: Modifier les paramètres influents et le programme de commande en vue d’optimiser les performances du produit
+    connaissances:
+    - libelle: Processus itératif d’amélioration des performances
+  - ligne: SI-EXP-L7
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-EXP-9
+      libelle: Mettre en œuvre une simulation numérique à partir d’un modèle multi-physique pour qualifier et quantifier les performances d’un objet réel ou imaginé
+    connaissances:
+    - libelle: 'Paramètres de simulation : durée, incrément temporel, choix des grandeurs affichées, échelles adaptées à l’amplitude et la dynamique des grandeurs simulées'
+  - ligne: SI-EXP-L8
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-EXP-10
+      libelle: Valider un modèle numérique de l’objet simulé
+    connaissances:
+    - libelle: Écarts entre les performances simulées et mesurées
+    - libelle: Limites de validité d’un modèle
+  contexte:
+  - Les produits supports des expérimentations sont multi-physiques. Ils peuvent également être une structure ou un ouvrage.
+  - Les expérimentations peuvent s’effectuer sur tout ou partie du produit matériel ou son jumeau numérique. L’implantation de blocs de mesure préconfigurés (fournis dans des bibliothèques logicielles intégrées) dans un modèle multi-physique est à développer particulièrement.
+  - L’usage pédagogique des smartphones ou des tablettes numériques est possible, notamment pour leurs capacités d’acquisitions de grandeurs physiques ainsi que pour l’interfaçage homme-machine.
+- code: COM
+  tableau: COMMUNIQUER
+  titre: S’informer, choisir, produire de l’information pour communiquer au sein d’une équipe ou avec des intervenants extérieurs
+  presentation:
+  - Les ingénieurs communiquent avec de nombreuses personnes. Ils échangent avec des non spécialistes pour comprendre leur besoin ainsi qu’avec de nombreux intervenants au sein de l’entreprise et avec des partenaires.
+  - Les ingénieurs sélectionnent des informations pertinentes, ils produisent et présentent des informations relatives à leur activité.
+  - Les ingénieurs proposent des solutions innovantes qu’ils présentent de façon argumentée pour convaincre partenaires et décideurs.
+  attendus_intro: 'Ainsi, à l’issue du cycle terminal, les élèves sont évalués sur leurs compétences à :'
+  attendus:
+  - rechercher, traiter et organiser des informations ;
+  - choisir et produire un support de communication via un média adapté ;
+  - argumenter et adapter les stratégies de communication au contexte ;
+  - travailler de manière collaborative en présentiel ou à distance.
+  lignes:
+  - ligne: SI-COM-L1
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-COM-1
+      libelle: Présenter un protocole, une démarche, une solution en réponse à un besoin
+    - cle: SI-COM-2
+      libelle: Présenter et formaliser une idée
+    connaissances:
+    - libelle: Diagrammes fonctionnels, schémas, croquis
+  - ligne: SI-COM-L2
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-COM-3
+      libelle: Rendre compte de résultats
+    connaissances:
+    - libelle: Tableau, graphique, diaporama, carte mentale
+  - ligne: SI-COM-L3
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-COM-4
+      libelle: Collecter et extraire des données
+    - cle: SI-COM-5
+      libelle: Comparer, traiter, organiser et synthétiser les informations pertinentes
+    connaissances:
+    - libelle: ENT, moteurs de recherche, internet, blog, base de données, dossiers techniques
+  - ligne: SI-COM-L4
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-COM-6
+      libelle: Documenter un programme informatique
+    connaissances:
+    - libelle: Commentaires de programmes
+  - ligne: SI-COM-L5
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-COM-7
+      libelle: Développer des tutoriels, établir une communication à distance
+    connaissances:
+    - libelle: Montage audio / vidéo
+  - ligne: SI-COM-L6
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-COM-8
+      libelle: Travailler de manière collaborative
+    - cle: SI-COM-9
+      libelle: Trouver un tiers expert
+    - cle: SI-COM-10
+      libelle: Collaborer en direct ou sur une plateforme, via un espace de fichiers partagés
+    connaissances:
+    - libelle: Espaces partagés et de stockage, ENT
+  - ligne: SI-COM-L7
+    classe: 1e
+    classes:
+    - 1e
+    competences:
+    - cle: SI-COM-11
+      libelle: Adapter sa communication au public visé et sélectionner les informations à transmettre
+    - cle: SI-COM-12
+      libelle: Scénariser un document suivant le public visé
+    connaissances:
+    - libelle: Média, outils multimédia, outils bureautiques, carte mentale, diagramme de l'ingénierie-système, schéma, croquis, prototype
+  - ligne: SI-COM-L8
+    classe: Tale
+    classes:
+    - Tale
+    competences:
+    - cle: SI-COM-13
+      libelle: Communiquer de façon convaincante
+    connaissances:
+    - libelle: Placement de la voix, qualité de l’expression, gestion du temps
+  contexte:
+  - Les normes des croquis et schémas ne font pas l’objet de cours spécifiques et sont mis à disposition des élèves.
+  - La communication est une finalité liée à l’ensemble des activités et au projet. Elle sera à favoriser dès que possible.
+  - Le travail collaboratif est un axe majeur dans l’activité des ingénieurs.

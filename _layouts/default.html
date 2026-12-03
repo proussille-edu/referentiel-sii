@@ -10,6 +10,7 @@
 <body>
 {%- assign est_college = false -%}{%- if page.url contains '/college/' -%}{%- assign est_college = true -%}{%- endif -%}
 {%- assign est_lycee = false -%}{%- if page.url contains '/lycee/' -%}{%- assign est_lycee = true -%}{%- endif -%}
+{%- assign est_si = false -%}{%- if page.url contains '/lycee/si/' -%}{%- assign est_si = true -%}{%- endif -%}
 <header class="site">
   <a class="brand" href="{{ '/' | relative_url }}">Référentiel SII</a>
   <nav>
@@ -23,7 +24,12 @@
     <a href="{{ '/college/programme/' | relative_url }}">Programme</a>
     <a href="{{ '/college/preambule/' | relative_url }}">Préambule</a>
   </nav>{% endif %}
-  {% if est_lycee %}<nav class="sous">
+  {% if est_si %}<nav class="sous">
+    <a href="{{ '/lycee/si/' | relative_url }}"{% if page.url == '/lycee/si/' %} aria-current="page"{% endif %}>SI</a>
+    <a href="{{ '/lycee/si/1re/' | relative_url }}"{% if page.classe == '1e' %} aria-current="page"{% endif %}>1re</a>
+    <a href="{{ '/lycee/si/terminale/' | relative_url }}"{% if page.classe == 'Tale' %} aria-current="page"{% endif %}>Terminale</a>
+    <a href="{{ '/lycee/si/programme/' | relative_url }}"{% if page.complet %} aria-current="page"{% endif %}>Programme</a>
+  </nav>{% elsif est_lycee %}<nav class="sous">
     <a href="{{ '/lycee/it/' | relative_url }}"{% if page.enseignement == 'IT' %} aria-current="page"{% endif %}>IT</a>
     <a href="{{ '/lycee/i2d/' | relative_url }}"{% if page.enseignement == 'I2D' %} aria-current="page"{% endif %}>I2D</a>
     {% for e in site.data.lycee.sti2d.enseignements %}{% if e.specialite_de %}<a href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"{% if page.enseignement == e.code %} aria-current="page"{% endif %}>Tle {{ e.code }}</a>{% endif %}{% endfor %}
@@ -39,6 +45,11 @@
   <a href="{{ site.data.college.cycle4.source.url_annexe }}">annexe officielle (PDF)</a> ·
   vérifié le {{ site.data.college.cycle4.source.verifie_le }} ·
   <a href="{{ '/college/referentiel.json' | relative_url }}">données JSON</a>
+{% elsif est_si %}
+  Source : {{ site.data.lycee.si.source.texte }} ·
+  <a href="{{ site.data.lycee.si.source.url_annexe }}">annexe officielle (PDF)</a> ·
+  vérifié le {{ site.data.lycee.si.source.verifie_le }} ·
+  <a href="{{ '/lycee/si/referentiel.json' | relative_url }}">données JSON</a>
 {% elsif est_lycee %}
   Source : {{ site.data.lycee.sti2d.source.texte }} ·
   <a href="{{ site.data.lycee.sti2d.source.url_annexe }}">annexe officielle (PDF)</a> ·

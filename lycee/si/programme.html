@@ -1,0 +1,10 @@
+---
+layout: lycee_si
+title: Programme de sciences de l’ingénieur
+titre_page: Programme de sciences de l’ingénieur · 1re et terminale
+complet: true
+permalink: /lycee/si/programme/
+---
+{%- assign d = site.data.lycee.si -%}
+<p>Le programme du cycle terminal dans l’ordre du BO : présentation de chaque partie, attendus de fin de cycle, tableau des compétences et connaissances avec la classe indiquée par le BO, contexte.</p>
+<ul class="note">{% for c in d.classes %}<li>{{ c.libelle }}</li>{% endfor %}<li>{{ d.evaluation }}</li></ul>
