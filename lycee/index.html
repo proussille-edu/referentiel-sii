@@ -1,0 +1,37 @@
+---
+layout: default
+title: Lycée, STI2D
+permalink: /lycee/
+---
+{%- assign d = site.data.lycee.sti2d -%}
+<h1>Lycée · STI2D</h1>
+<p>Le programme des enseignements technologiques de STI2D, organisé pour construire des séquences et des critères d’évaluation. Première étape : la classe de première, avec <strong>innovation technologique (IT)</strong> et <strong>ingénierie et développement durable (I2D)</strong>.</p>
+{% include lycee-statut.html %}
+
+<div class="cartes">
+  <a class="carte" href="{{ '/lycee/it/' | relative_url }}"><strong>IT</strong>Innovation technologique</a>
+  <a class="carte" href="{{ '/lycee/i2d/' | relative_url }}"><strong>I2D</strong>Ingénierie et développement durable</a>
+  <a class="carte" href="{{ '/lycee/programme/' | relative_url }}"><strong>Programme</strong>IT et I2D côte à côte</a>
+</div>
+
+<h2>Statut du texte</h2>
+<ul>
+<li>Programme : {{ d.source.texte }} (<a href="{{ d.source.url_arrete }}">arrêté</a>, <a href="{{ d.source.url_annexe }}">annexe PDF</a>). En vigueur en première depuis la rentrée 2019, en terminale depuis la rentrée 2020. La page éduscol « Programmes et ressources en série STI2D » (mise à jour décembre 2025) le donne toujours comme programme en vigueur.</li>
+<li>Libellés, intensités X / XX, niveaux taxonomiques et commentaires repris de l’annexe, vérifiés le {{ d.source.verifie_le }}.</li>
+<li>Seules les connaissances qui ont un niveau en IT ou en I2D sont reprises. La terminale (2I2D et ses enseignements spécifiques AC, EE, ITEC, SIN) n’est pas encore intégrée.</li>
+<li>Dans le tableau de l’objectif O7, le BO numérote les compétences CO7.4, CO7.5 et CO7.6, alors que ses indications de lecture parlent de CO7.1 et CO7.2. Ce site garde la numérotation du tableau et indique l’autre code en note.</li>
+</ul>
+
+<h2>Structure</h2>
+<table>
+<thead><tr><th>Objectif</th><th>Compétences</th><th>dont IT</th><th>dont I2D</th></tr></thead>
+<tbody>
+{% for o in d.objectifs %}{% assign nit = 0 %}{% assign ni2d = 0 %}
+{% for c in o.competences %}{% if c.intensite.IT %}{% assign nit = nit | plus: 1 %}{% endif %}{% if c.intensite.I2D %}{% assign ni2d = ni2d | plus: 1 %}{% endif %}{% endfor %}
+<tr><td><span class="tag">{{ o.code }}</span> <a href="{{ '/lycee/programme/' | relative_url }}#{{ o.code }}">{{ o.libelle }}</a></td><td>{{ o.competences.size }}</td><td>{{ nit }}</td><td>{{ ni2d }}</td></tr>
+{% endfor %}
+</tbody></table>
+<p class="note">Clés : <span class="code">STI2D-CO3.1</span> pour une compétence, <span class="code">2.4.3-2</span> pour une connaissance (numéro de la rubrique du programme, puis rang de la ligne dans cette rubrique ; ce rang n’existe pas dans le BO).</p>
+
+<h2>Réutiliser les données</h2>
+<p>Toutes les données sont dans <a href="{{ '/lycee/referentiel.json' | relative_url }}">referentiel.json</a> (généré depuis <code>_data/lycee/sti2d.yml</code> dans le dépôt).</p>

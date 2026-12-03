@@ -1,0 +1,4 @@
+{%- assign i = include.i -%}
+{% if i.elements.size == 1 %}<div>{{ i.elements[0] }}</div>{% else %}<ul>{% for e in i.elements %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
+{% if i.commentaire %}<details><summary>Commentaire du programme</summary><p>{{ i.commentaire }}</p></details>{% endif %}
+{% if i.liens_sciences %}<p class="source">Liens sciences : {{ i.liens_sciences }}</p>{% endif %}

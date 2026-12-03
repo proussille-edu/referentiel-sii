@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /lycee/referentiel.json
+---
+{{ site.data.lycee.sti2d | jsonify }}

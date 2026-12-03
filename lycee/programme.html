@@ -1,0 +1,48 @@
+---
+layout: default
+title: Programme 1re STI2D (IT et I2D)
+permalink: /lycee/programme/
+recherche: true
+---
+{%- assign d = site.data.lycee.sti2d -%}
+<h1>Programme de 1re STI2D · IT et I2D côte à côte</h1>
+<p class="note">Intensité (BO) : <strong>X</strong> {{ d.intensite.X }} ; <strong>XX</strong> {{ d.intensite.XX }}.</p>
+<p>Les compétences avec leur intensité dans chaque enseignement, puis les connaissances avec leur niveau taxonomique en IT et en I2D. Seules les connaissances qui ont un niveau en 1re sont listées.</p>
+{% include lycee-statut.html %}
+<input class="recherche" type="search" placeholder="Filtrer : mot, code, connaissance…" aria-label="Filtrer le programme">
+
+<h2>Objectifs et compétences</h2>
+{% for o in d.objectifs %}
+<section class="theme lycee" data-groupe id="{{ o.code }}">
+<h3><span class="tag">{{ o.code }}</span> {{ o.libelle }} <small class="source">· {{ o.dimension }}</small></h3>
+<table>
+<thead><tr><th style="width:6rem">Code</th><th>Compétence</th><th style="width:3.5rem">IT</th><th style="width:3.5rem">I2D</th><th style="width:3.5rem">2I2D</th><th style="width:18%">Connaissances</th></tr></thead>
+<tbody>
+{% for c in o.competences %}
+<tr data-filtre id="{{ c.cle }}"><td class="code">{{ c.code }}</td><td>{{ c.libelle }}{% if c.note %}<br><span class="source">Note : {{ c.note }}</span>{% endif %}</td>
+<td><span class="niv">{{ c.intensite.IT }}</span></td><td><span class="niv">{{ c.intensite.I2D }}</span></td><td class="source">{{ c.intensite['2I2D'] }}</td>
+<td>{% for k in c.connaissances %}<a class="code" href="#k-{{ k | replace: '-', '.' }}">{{ k }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
+{% endfor %}
+</tbody></table>
+</section>
+{% endfor %}
+
+<h2>Connaissances</h2>
+{% include lycee-taxonomie.html %}
+{% for dom in d.connaissances %}
+<section class="theme lycee" data-groupe id="k-{{ dom.code }}">
+<h3><span class="tag">{{ dom.code }}</span> {{ dom.libelle }}</h3>
+{% for ch in dom.chapitres %}
+<div data-groupe id="k-{{ ch.code }}">
+<h4><span class="tag">{{ ch.code }}</span> {{ ch.libelle }}</h4>
+<table>
+<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th style="width:3.5rem">IT</th><th style="width:3.5rem">I2D</th></tr></thead>
+<tbody>
+{% for s in ch.sections %}{% if s.libelle and s.code != ch.code %}<tr id="k-{{ s.code }}"><th colspan="4"><span class="tag">{{ s.code }}</span> {{ s.libelle }}</th></tr>{% endif %}
+{% for i in s.items %}<tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td>{% include lycee-item.html i=i %}</td><td><span class="niv">{{ i.niveaux.IT }}</span></td><td><span class="niv">{{ i.niveaux.I2D }}</span></td></tr>{% endfor %}
+{% endfor %}
+</tbody></table>
+</div>
+{% endfor %}
+</section>
+{% endfor %}
