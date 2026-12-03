@@ -7,33 +7,38 @@
 <meta name="description" content="{{ site.description }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
-<body>
 {%- assign est_college = false -%}{%- if page.url contains '/college/' -%}{%- assign est_college = true -%}{%- endif -%}
 {%- assign est_lycee = false -%}{%- if page.url contains '/lycee/' -%}{%- assign est_lycee = true -%}{%- endif -%}
 {%- assign est_si = false -%}{%- if page.url contains '/lycee/si/' -%}{%- assign est_si = true -%}{%- endif -%}
+{%- assign est_sti2d = false -%}{%- if est_lycee and est_si == false -%}{%- assign est_sti2d = true -%}{%- endif -%}
+{%- assign espace = 'accueil' -%}{%- if est_college -%}{%- assign espace = 'college' -%}{%- elsif est_si -%}{%- assign espace = 'si' -%}{%- elsif est_sti2d -%}{%- assign espace = 'sti2d' -%}{%- endif -%}
+<body class="espace-{{ espace }}">
 <header class="site">
   <a class="brand" href="{{ '/' | relative_url }}">Référentiel SII</a>
-  <nav>
-    <a href="{{ '/college/' | relative_url }}"{% if est_college %} aria-current="page"{% endif %}>Collège</a>
-    <a href="{{ '/lycee/' | relative_url }}"{% if est_lycee %} aria-current="page"{% endif %}>Lycée</a>
+  <nav class="espaces" aria-label="Référentiels">
+    <a class="e-college" href="{{ '/college/' | relative_url }}"{% if est_college %} aria-current="page"{% endif %}>Technologie <small>collège</small></a>
+    <a class="e-sti2d" href="{{ '/lycee/' | relative_url }}"{% if est_sti2d %} aria-current="page"{% endif %}>STI2D <small>lycée techno.</small></a>
+    <a class="e-si" href="{{ '/lycee/si/' | relative_url }}"{% if est_si %} aria-current="page"{% endif %}>SI <small>lycée général</small></a>
   </nav>
   {% if est_college %}<nav class="sous">
+    <a href="{{ '/college/' | relative_url }}"{% if page.url == '/college/' %} aria-current="page"{% endif %}>Accueil technologie</a>
     <a href="{{ '/college/5e/' | relative_url }}"{% if page.niveau == '5e' %} aria-current="page"{% endif %}>5e</a>
     <a href="{{ '/college/4e/' | relative_url }}"{% if page.niveau == '4e' %} aria-current="page"{% endif %}>4e</a>
     <a href="{{ '/college/3e/' | relative_url }}"{% if page.niveau == '3e' %} aria-current="page"{% endif %}>3e</a>
-    <a href="{{ '/college/programme/' | relative_url }}">Programme</a>
-    <a href="{{ '/college/preambule/' | relative_url }}">Préambule</a>
+    <a href="{{ '/college/programme/' | relative_url }}"{% if page.url == '/college/programme/' %} aria-current="page"{% endif %}>Programme</a>
+    <a href="{{ '/college/preambule/' | relative_url }}"{% if page.url == '/college/preambule/' %} aria-current="page"{% endif %}>Préambule</a>
   </nav>{% endif %}
   {% if est_si %}<nav class="sous">
-    <a href="{{ '/lycee/si/' | relative_url }}"{% if page.url == '/lycee/si/' %} aria-current="page"{% endif %}>SI</a>
+    <a href="{{ '/lycee/si/' | relative_url }}"{% if page.url == '/lycee/si/' %} aria-current="page"{% endif %}>Accueil SI</a>
     <a href="{{ '/lycee/si/1re/' | relative_url }}"{% if page.classe == '1e' %} aria-current="page"{% endif %}>1re</a>
     <a href="{{ '/lycee/si/terminale/' | relative_url }}"{% if page.classe == 'Tale' %} aria-current="page"{% endif %}>Terminale</a>
     <a href="{{ '/lycee/si/programme/' | relative_url }}"{% if page.complet %} aria-current="page"{% endif %}>Programme</a>
-  </nav>{% elsif est_lycee %}<nav class="sous">
+  </nav>{% elsif est_sti2d %}<nav class="sous">
+    <a href="{{ '/lycee/' | relative_url }}"{% if page.url == '/lycee/' %} aria-current="page"{% endif %}>Accueil STI2D</a>
     <a href="{{ '/lycee/it/' | relative_url }}"{% if page.enseignement == 'IT' %} aria-current="page"{% endif %}>IT</a>
     <a href="{{ '/lycee/i2d/' | relative_url }}"{% if page.enseignement == 'I2D' %} aria-current="page"{% endif %}>I2D</a>
     {% for e in site.data.lycee.sti2d.enseignements %}{% if e.specialite_de %}<a href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"{% if page.enseignement == e.code %} aria-current="page"{% endif %}>Tle {{ e.code }}</a>{% endif %}{% endfor %}
-    <a href="{{ '/lycee/programme/' | relative_url }}">Programme</a>
+    <a href="{{ '/lycee/programme/' | relative_url }}"{% if page.url == '/lycee/programme/' %} aria-current="page"{% endif %}>Programme</a>
   </nav>{% endif %}
 </header>
 <main>
@@ -50,7 +55,7 @@
   <a href="{{ site.data.lycee.si.source.url_annexe }}">annexe officielle (PDF)</a> ·
   vérifié le {{ site.data.lycee.si.source.verifie_le }} ·
   <a href="{{ '/lycee/si/referentiel.json' | relative_url }}">données JSON</a>
-{% elsif est_lycee %}
+{% elsif est_sti2d %}
   Source : {{ site.data.lycee.sti2d.source.texte }} ·
   <a href="{{ site.data.lycee.sti2d.source.url_annexe }}">annexe officielle (PDF)</a> ·
   {% if site.data.lycee.sti2d.source.verifie_le %}vérifié le {{ site.data.lycee.sti2d.source.verifie_le }}{% else %}libellés provisoires, non vérifiés{% endif %} ·

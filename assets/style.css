@@ -47,3 +47,21 @@ h4{font-size:1rem;margin:1.2rem 0 .3rem}
 th.nc,td.nc{width:3.2rem;text-align:center}
 tr.declinaison td{background:color-mix(in srgb,var(--line) 20%,var(--card))}
 .si-conn{margin:0;padding-left:1.1rem}
+/* Trois espaces : collège, STI2D, SI */
+:root{--c-college:#1f4fa3;--c-sti2d:#0f766e;--c-si:#9d174d}
+@media (prefers-color-scheme:dark){:root{--c-college:#8fb4ff;--c-sti2d:#5eead4;--c-si:#f9a8d4}}
+body.espace-college{--accent:var(--c-college)}
+body.espace-sti2d{--accent:var(--c-sti2d)}
+body.espace-si{--accent:var(--c-si)}
+header.site{border-top:5px solid var(--accent)}
+header.site nav.espaces a{border:1px solid var(--line)}
+header.site nav.espaces a small{color:var(--muted);font-size:.75em}
+header.site nav.espaces a.e-college{color:var(--c-college)}
+header.site nav.espaces a.e-sti2d{color:var(--c-sti2d)}
+header.site nav.espaces a.e-si{color:var(--c-si)}
+header.site nav.espaces a[aria-current]{color:var(--card);border-color:var(--accent)}
+header.site nav.espaces a[aria-current] small{color:inherit;opacity:.85}
+.carte.e-college{border-top:5px solid var(--c-college)}
+.carte.e-sti2d{border-top:5px solid var(--c-sti2d)}
+.carte.e-si{border-top:5px solid var(--c-si)}
+.carte.e-college strong{color:var(--c-college)}.carte.e-sti2d strong{color:var(--c-sti2d)}.carte.e-si strong{color:var(--c-si)}
