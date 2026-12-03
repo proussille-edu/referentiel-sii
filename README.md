@@ -51,6 +51,10 @@ Chaque partie a ses propres dossiers, pour que collège et lycée puissent évol
 - Le BO indique la classe par ligne de tableau : « 1e » (acquis et évalué en fin de première) ou « Tale » (développé sur le cycle, acquis en fin de cycle). La page 1re reprend les lignes « 1e », la page terminale les lignes « Tale ».
 - Clés : `SI-<partie>-<rang>` pour une compétence (`SI-ANA-3`), `SI-<partie>-L<rang>` pour une ligne de tableau. Parties : INN (innover), ANA (analyser), MOD (modéliser et résoudre), EXP (expérimenter et simuler), COM (communiquer). Ces clés n’existent pas dans le BO.
 
+## Vérification contre les BO (lycée)
+
+`outils/verifier_libelles_bo.py` cherche chaque chaîne des données dans le PDF officiel ; `outils/verifier_couverture_bo.py` vérifie en sens inverse que chaque cellule des tableaux du PDF est reprise. Les PDF ne sont pas dans le dépôt (liens dans `sources/lycee/`). Écarts admis, tous documentés : champs ajoutés (`note`, `source`), flèches du BO (police Symbol) rendues par ↔ et →, « Dimension socio-culturelle » (coupure de ligne dans une cellule pivotée), « maîtrise » en SI (coquille du texte du PDF).
+
 ## Publication
 
 Settings → Pages → « Deploy from a branch », branche `main`, dossier `/ (root)`. Le `baseurl` de `_config.yml` doit correspondre au nom du dépôt (`/referentiel-sii`).

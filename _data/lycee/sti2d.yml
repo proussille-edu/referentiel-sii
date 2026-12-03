@@ -38,12 +38,10 @@ ordre_niveaux:
 - EE
 - SIN
 intensite:
-  X: compétence partiellement mobilisée
-  XX: compétence totalement mobilisée et évaluée en priorité
-  vide: compétence non mobilisée
+  texte: Le nombre de croix de ces trois colonnes précise dans quelle spécialité la compétence n’est pas mobilisée (absence de croix), sera partiellement mobilisée (1 croix), sera totalement mobilisée et évaluée en priorité (2 croix).
 taxonomie:
 - niveau: 1
-  libelle: Niveau d’information
+  libelle: Niveau d’INFORMATION
   description: 'Le contenu est relatif à l''appréhension d’une vue d’ensemble d’un sujet : montrer ses réalités sous certains aspects de manière partielle ou globale.'
 - niveau: 2
   libelle: Niveau d’expression
@@ -517,7 +515,7 @@ objectifs:
     - 1-2
     - '6'
     alias: CO7.1
-    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.1.
+    note: Code du tableau du BO. Les « Indications pour la lecture des tableaux » du BO numérotent cette compétence CO7.1.
   - code: CO7.5
     cle: STI2D-CO7.5
     libelle: Mettre en œuvre un scénario de validation devant intégrer un protocole d’essais, de mesures et/ou d’observations sur le prototype ou la maquette, interpréter les résultats et qualifier le produit.
@@ -531,7 +529,7 @@ objectifs:
     - 6-2
     - 6-3
     alias: CO7.2
-    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.2.
+    note: Code du tableau du BO. Les « Indications pour la lecture des tableaux » du BO numérotent cette compétence CO7.2.
   - code: CO7.6
     cle: STI2D-CO7.6
     libelle: Expérimenter
@@ -603,7 +601,7 @@ objectifs:
       - 3-4
       - '6'
     alias: CO7.3
-    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.3.
+    note: Code du tableau du BO. Les « Indications pour la lecture des tableaux » du BO numérotent cette compétence CO7.3.
 connaissances:
 - code: '1'
   libelle: Principes de conception des produits et développement durable
