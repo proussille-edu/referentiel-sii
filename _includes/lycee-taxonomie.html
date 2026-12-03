@@ -1,0 +1,5 @@
+{%- assign d = site.data.lycee.sti2d -%}
+<details><summary>Niveaux taxonomiques (texte du BO)</summary>
+<table><tbody>{% for t in d.taxonomie %}<tr><td class="niv">{{ t.niveau }}</td><td><strong>{{ t.libelle }}</strong><br>{{ t.description }}</td></tr>{% endfor %}</tbody></table>
+<p>Nota :</p><ul>{% for n in d.taxonomie_nota %}<li>{{ n }}</li>{% endfor %}</ul>
+</details>

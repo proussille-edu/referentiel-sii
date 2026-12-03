@@ -2,8 +2,7 @@ source:
   texte: Arrêté du 17 janvier 2019 (NOR MENE1901591A), BO spécial n° 1 du 22 janvier 2019, annexe 1
   url_arrete: https://www.education.gouv.fr/bo/19/Special1/MENE1901591A.htm
   url_annexe: https://cache.media.education.gouv.fr/file/SP1-MEN-22-1-2019/61/0/spe591_annexe1_1063610.pdf
-  verifie_le: null
-  statut_libelles: Libellés repris du classeur « Progression pédagogique STI2D » (académie de Dijon, octobre 2019), pas encore comparés mot pour mot à l'annexe du BO.
+  verifie_le: '2026-12-03'
 enseignements:
 - code: IT
   libelle: Innovation technologique
@@ -15,76 +14,97 @@ enseignements:
   libelle: Ingénierie, innovation et développement durable
   classe: Terminale
   hors_perimetre: true
+intensite:
+  X: compétence partiellement mobilisée
+  XX: compétence totalement mobilisée et évaluée en priorité
+  vide: compétence non mobilisée
+taxonomie:
+- niveau: 1
+  libelle: Niveau d’information
+  description: 'Le contenu est relatif à l''appréhension d’une vue d’ensemble d’un sujet : montrer ses réalités sous certains aspects de manière partielle ou globale.'
+- niveau: 2
+  libelle: Niveau d’expression
+  description: 'Le contenu est relatif à l’acquisition de moyens d’expression et de communication : définir, utiliser les termes composant la discipline. Il s’agit de maîtriser un savoir « appris ». Ce niveau englobe le précédent.'
+- niveau: 3
+  libelle: Niveau de la maîtrise d’outils
+  description: 'Le contenu est relatif à la maîtrise d’outils d’étude ou d’action : utiliser, manipuler des règles ou des ensembles de règles (algorithme), des principes, des démarches formalisées en vue d’un résultat à atteindre. Ce niveau englobe les deux niveaux précédents.'
+- niveau: 4
+  libelle: Niveau de la maîtrise méthodologique
+  description: 'Le contenu est relatif à la maîtrise d’une méthodologie de formulation et de résolution de problèmes : assembler, organiser les éléments d’un sujet, identifier les relations, raisonner à partir de ces relations, décider en vue d’un but à atteindre. Il s’agit de maîtriser une démarche : induire, déduire, expérimenter, se documenter. Ce niveau englobe les trois niveaux précédents.'
+taxonomie_nota:
+- les évaluations permettant la certification ne peuvent porter que sur des compétences utilisant des savoirs, savoir-faire et démarches de niveau 2, 3 et 4.
+- Les tableaux définissant les programmes de la série STI2D ne sont en aucun cas une présentation chronologique des connaissances et compétences à faire acquérir aux élèves.
+- Le niveau 4 attestant la maîtrise méthodologique n’est pas attendu au cycle terminal.
 objectifs:
 - code: O1
   dimension: Dimension socio-culturelle
-  libelle: Caractériser des produits privilégiant un usage raisonné du point de vue développement durable
+  libelle: Caractériser des produits ou des constituants privilégiant un usage raisonné du point de vue développement durable.
   competences:
   - code: CO1.1
     cle: STI2D-CO1.1
-    libelle: Justifier les choix des structures matérielles et/ou logicielles d’un produit, identifier les flux mis en œuvre dans une approche de développement durable
+    libelle: Justifier les choix des structures matérielles et/ou logicielles d’un produit, identifier les flux mis en œuvre dans une approche de développement durable.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.3'
-    - '1.4'
-    - '1.5'
-    - '2.1'
-    - '4.2'
+    - 1-3
+    - 1-4
+    - 1-5
+    - 2-1
+    - 4-2
   - code: CO1.2
     cle: STI2D-CO1.2
-    libelle: Justifier le choix d’une solution selon des contraintes d’ergonomie et de design
+    libelle: Justifier le choix d’une solution selon des contraintes d’ergonomie et de design.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.3'
-    - '1.5'
-    - '2.1'
+    - 1-1
+    - 1-3
+    - 1-5
+    - 2-1
   - code: CO1.3
     cle: STI2D-CO1.3
-    libelle: Justifier les solutions constructives d'un produit au regard des performances environnementales, et estimer leur impact sur l'efficacité globale
+    libelle: Justifier les solutions constructives d’un produit au regard des performances environnementales et estimer leur impact sur l’efficacité globale.
     intensite:
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.5'
-    - '3.1'
-    - '3.3'
-    - '4.1'
-    - '4.3'
+    - 1-5
+    - 3-1
+    - 3-3
+    - 4-1
+    - 4-3
     - '5'
 - code: O2
   dimension: Dimension scientifique et technique
-  libelle: Identifier les éléments influents du développement d’un produit
+  libelle: Identifier les éléments influents du développement d’un produit.
   competences:
   - code: CO2.1
     cle: STI2D-CO2.1
-    libelle: Décoder le cahier des charges d’un produit, participer, si besoin, à sa modification
+    libelle: Décoder le cahier des charges d’un produit, participer, si besoin, à sa modification.
     intensite:
       IT: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.2'
+    - 1-1
+    - 1-2
   - code: CO2.2
     cle: STI2D-CO2.2
-    libelle: Évaluer la compétitivité d’un produit d’un point de vue technique et économique
+    libelle: Évaluer la compétitivité d’un produit d’un point de vue technique et économique.
     intensite:
       IT: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.3'
-    - '1.4'
-    - '1.5'
+    - 1-1
+    - 1-3
+    - 1-4
+    - 1-5
 - code: O3
   dimension: Dimension scientifique et technique
-  libelle: Analyser l’organisation fonctionnelle et structurelle d’un produit
+  libelle: Analyser l’organisation fonctionnelle et structurelle d’un produit.
   competences:
   - code: CO3.1
     cle: STI2D-CO3.1
@@ -93,114 +113,114 @@ objectifs:
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
+    - 1-2
     - '2'
-    - '4.1'
-    - '4.3'
+    - 4-1
+    - 4-3
     - '5'
   - code: CO3.2
     cle: STI2D-CO3.2
-    libelle: Identifier et caractériser l’agencement matériel et/ou logiciel d’un produit
+    libelle: Identifier et caractériser l’agencement matériel et/ou logiciel d’un produit.
     intensite:
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
+    - 1-2
     - '2'
-    - '4.1'
-    - '4.3'
+    - 4-1
+    - 4-3
     - '5'
   - code: CO3.3
     cle: STI2D-CO3.3
-    libelle: Identifier et caractériser le fonctionnement temporel d’un produit ou d’un processus
+    libelle: Identifier et caractériser le fonctionnement temporel d’un produit ou d’un processus.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
-    - '2.3'
-    - '2.4'
-    - '3.4'
-    - '4.3'
-    - '6.3'
+    - 1-2
+    - 2-3
+    - 2-4
+    - 3-4
+    - 4-3
+    - 6-3
   - code: CO3.4
     cle: STI2D-CO3.4
-    libelle: Identifier et caractériser des solutions techniques
+    libelle: Identifier et caractériser des solutions techniques.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
+    - 1-2
     - '2'
-    - '4.3'
+    - 4-3
     - '5'
-    - '6.2'
+    - 6-2
 - code: O4
   dimension: Communication
-  libelle: Communiquer une idée, un principe ou une solution technique, un projet, y compris en langue étrangère
+  libelle: Communiquer une idée, un principe ou une solution technique, un projet, y compris en langue étrangère.
   competences:
   - code: CO4.1
     cle: STI2D-CO4.1
-    libelle: Décrire une idée, un principe, une solution, un projet en utilisant des outils de représentation adaptés
+    libelle: Décrire une idée, un principe, une solution, un projet en utilisant des outils de représentation adaptés.
     intensite:
       IT: XX
       I2D: X
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.2'
+    - 1-1
+    - 1-2
     - '2'
-    - '4.1'
+    - 4-1
   - code: CO4.2
     cle: STI2D-CO4.2
-    libelle: Décrire le fonctionnement et/ou l’exploitation d’un produit en utilisant l'outil de description le plus pertinent
+    libelle: Décrire le fonctionnement et/ou l’exploitation d’un produit en utilisant l'outil de description le plus pertinent.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.2'
+    - 1-1
+    - 1-2
     - '2'
-    - '4.1'
+    - 4-1
   - code: CO4.3
     cle: STI2D-CO4.3
-    libelle: Présenter de manière argumentée des démarches, des résultats, y compris dans une langue étrangère
+    libelle: Présenter de manière argumentée des démarches, des résultats, y compris dans une langue étrangère.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.2'
-    - '4.1'
-    - '4.2'
-    - '6.2'
+    - 1-1
+    - 1-2
+    - 4-1
+    - 4-2
+    - 6-2
 - code: O5
   dimension: Dimension ingénierie design
-  libelle: Imaginer une solution, répondre à un besoin
+  libelle: Imaginer une solution, répondre à un besoin.
   competences:
   - code: CO5.1
     cle: STI2D-CO5.1
-    libelle: S’impliquer dans une démarche de projet menée en groupe
+    libelle: S’impliquer dans une démarche de projet menée en groupe.
     intensite:
       IT: XX
       2I2D: XX
     connaissances:
-    - '1.1'
+    - 1-1
   - code: CO5.2
     cle: STI2D-CO5.2
-    libelle: Identifier et justifier un problème technique à partir de l’analyse globale d’un produit (approche matière – énergie – information)
+    libelle: Identifier et justifier un problème technique à partir de l’analyse globale d’un produit (approche matière – énergie – information).
     intensite:
       IT: XX
       I2D: X
       2I2D: XX
     connaissances:
     - '1'
-    - '2.1'
-    - '4.3'
+    - 2-1
+    - 4-3
   - code: CO5.3
     cle: STI2D-CO5.3
     libelle: Mettre en évidence les constituants d’un produit à partir des diagrammes pertinents.
@@ -209,57 +229,57 @@ objectifs:
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.2'
+    - 1-1
+    - 1-2
     - '2'
     - '5'
   - code: CO5.4
     cle: STI2D-CO5.4
-    libelle: Planifier un projet (diagramme de Gantt, chemin critique) en utilisant les outils adaptés et en prenant en compte les données technico.économiques
+    libelle: Planifier un projet (diagramme de Gantt, chemin critique) en utilisant les outils adaptés et en prenant en compte les données technico-économiques.
     intensite:
       IT: XX
       2I2D: XX
     connaissances:
-    - '1.1'
+    - 1-1
   - code: CO5.5
     cle: STI2D-CO5.5
-    libelle: Proposer des solutions à un problème technique identifié en participant à des démarches de créativité, choisir et justifier la solution retenue
+    libelle: Proposer des solutions à un problème technique identifié en participant à des démarches de créativité, choisir et justifier la solution retenue.
     intensite:
       IT: XX
       I2D: X
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.3'
-    - '1.4'
-    - '4.2'
-    - '4.3'
+    - 1-1
+    - 1-3
+    - 1-4
+    - 4-2
+    - 4-3
     - '5'
-    - '6.2'
+    - 6-2
   - code: CO5.6
     cle: STI2D-CO5.6
-    libelle: Participer à une étude de design d’un produit dans une démarche de développement durable
+    libelle: Participer à une étude de design d’un produit dans une démarche de développement durable.
     intensite:
       IT: XX
       I2D: X
       2I2D: XX
     connaissances:
-    - '1.1'
-    - '1.3'
-    - '1.4'
-    - '1.5'
+    - 1-1
+    - 1-3
+    - 1-4
+    - 1-5
     - '4'
   - code: CO5.7
     cle: STI2D-CO5.7
-    libelle: Définir la structure matérielle, la constitution d’un produit en fonction des caractéristiques technico.économiques et environnementales attendues
+    libelle: Définir la structure matérielle, la constitution d’un produit en fonction des caractéristiques technico-économiques et environnementales attendues.
     intensite:
       IT: XX
       I2D: X
       2I2D: XX
     connaissances:
     - '1'
-    - '2.3'
-    - '2.4'
+    - 2-3
+    - 2-4
     - '4'
     - '5'
   - code: CO5.8
@@ -268,26 +288,27 @@ objectifs:
     intensite:
       2I2D: XX
     connaissances: []
+    note: Compétence déclinée dans le BO par enseignement spécifique de terminale (AC, EE, ITEC, SIN) ; déclinaisons non reprises ici.
 - code: O6
   dimension: Dimension scientifique et technique
-  libelle: Préparer une simulation et exploiter les résultats pour prédire un fonctionnement, valider une performance ou une solution
+  libelle: Préparer une simulation et exploiter les résultats pour prédire un fonctionnement, valider une performance ou une solution.
   competences:
   - code: CO6.1
     cle: STI2D-CO6.1
-    libelle: Expliquer des éléments d’une modélisation multiphysique proposée relative au comportement de tout ou partie d’un produit"
+    libelle: Expliquer des éléments d’une modélisation multiphysique proposée relative au comportement de tout ou partie d’un produit.
     intensite:
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
-    - '2.3'
-    - '2.4'
+    - 1-2
+    - 2-3
+    - 2-4
     - '3'
-    - '5.2'
-    - '5.3'
+    - 5-2
+    - 5-3
   - code: CO6.2
     cle: STI2D-CO6.2
-    libelle: Identifier et régler des variables et des paramètres internes et externes utiles à une simulation mobilisant une modélisation multiphysique
+    libelle: Identifier et régler des variables et des paramètres internes et externes utiles à une simulation mobilisant une modélisation multiphysique.
     intensite:
       I2D: XX
       2I2D: XX
@@ -295,64 +316,71 @@ objectifs:
     - '3'
   - code: CO6.3
     cle: STI2D-CO6.3
-    libelle: Évaluer un écart entre le comportement du réel et les résultats fournis par le modèle en fonction des paramètres proposés, conclure sur la validité du modèle
+    libelle: Évaluer un écart entre le comportement du réel et les résultats fournis par le modèle en fonction des paramètres proposés, conclure sur la validité du modèle.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
     - '3'
-    - '6.3'
+    - 6-3
   - code: CO6.4
     cle: STI2D-CO6.4
-    libelle: Choisir pour une fonction donnée, un modèle de comportement à partir d’observations ou de mesures faites sur le produit
+    libelle: Choisir pour une fonction donnée, un modèle de comportement à partir d’observations ou de mesures faites sur le produit.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
     - '3'
-    - '6.3'
+    - 6-3
   - code: CO6.5
     cle: STI2D-CO6.5
-    libelle: Interpréter les résultats d’une simulation et conclure sur la performance de la solution
+    libelle: Interpréter les résultats d’une simulation et conclure sur la performance de la solution.
     intensite:
       2I2D: XX
     connaissances: []
+    note: Compétence déclinée dans le BO par enseignement spécifique de terminale (AC, EE, ITEC, SIN) ; déclinaisons non reprises ici.
 - code: O7
   dimension: Dimension d’ingénierie design
-  libelle: Expérimenter et réaliser des prototypes ou des maquettes
+  libelle: Expérimenter et réaliser des prototypes ou des maquettes.
   competences:
-  - code: CO7.1
-    cle: STI2D-CO7.1
+  - code: CO7.4
+    cle: STI2D-CO7.4
     libelle: Réaliser et valider un prototype ou une maquette obtenus en réponse à tout ou partie du cahier des charges initial.
     intensite:
       IT: XX
       2I2D: XX
     connaissances:
-    - '1.2'
+    - 1-2
     - '6'
-  - code: CO7.2
-    cle: STI2D-CO7.2
-    libelle: Mettre en œuvre un scénario de validation devant intégrer un protocole d’essais, de mesures et/ou d’observations sur le prototype ou la maquette, interpréter les résultats et qualifier le produit
+    alias: CO7.1
+    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.1.
+  - code: CO7.5
+    cle: STI2D-CO7.5
+    libelle: Mettre en œuvre un scénario de validation devant intégrer un protocole d’essais, de mesures et/ou d’observations sur le prototype ou la maquette, interpréter les résultats et qualifier le produit.
     intensite:
       IT: X
       I2D: XX
       2I2D: XX
     connaissances:
-    - '1.2'
-    - '2.1'
-    - '6.2'
-    - '6.3'
-  - code: CO7.3
-    cle: STI2D-CO7.3
+    - 1-2
+    - 2-1
+    - 6-2
+    - 6-3
+    alias: CO7.2
+    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.2.
+  - code: CO7.6
+    cle: STI2D-CO7.6
     libelle: Expérimenter
     intensite:
       2I2D: XX
     connaissances: []
+    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.3.
+    alias: CO7.3
 connaissances:
 - code: '1'
-  libelle: Principes de conception des produits et DD
+  libelle: Principes de conception des produits et développement durable
   chapitres:
   - code: '1.1'
     libelle: La démarche de projet
@@ -361,84 +389,121 @@ connaissances:
       libelle: Les projets industriels
       items:
       - cle: 1.1.1-1
-        libelle: Rôle, fonctions et responsabilité des principaux intervenants d’un projet (maitre d’ouvrage, d’œuvre, entreprises, coordonnateurs, contrôleurs). Animation d’une équipe projet.
+        elements:
+        - Rôle, fonctions et responsabilité des principaux intervenants d’un projet (maître d’ouvrage, d’œuvre, entreprises, coordonnateurs, contrôleurs).
+        - Animation d’une équipe projet.
         niveaux:
           IT: 2
+        commentaire: L’importance et le rôle des différents acteurs sont décrits par le filtre d’une démarche de projet qui permet de présenter les principes de droit, de réglementation, de contrôle et de normalisation.
       - cle: 1.1.1-2
-        libelle: Attendus des principales phases du projet et impact sur la démarche de conception. Principes d’organisation et planification d’un projet (développement séquentiel, chemin critique, découpage du projet en fonctions élémentaires ou en phases, phases de réalisation)
+        elements:
+        - Attendus des principales phases du projet et impact sur la démarche de conception (phases d’étude d'utilité publique, APS, APD, consultation, phase d’exécution).
+        - Principes d’organisation et planification d’un projet (développement séquentiel, découpage du projet en fonctions élémentaires ou en phases, phases de réalisation).
         niveaux:
           IT: 2
+        commentaire: Utiliser les outils adaptés pour planifier un projet (diagramme de Gantt, chemin critique, réunions de projet). Ces connaissances sont à aborder lors d’une étude de cas pour des produits relevant du domaine de la construction.
       - cle: 1.1.1-3
-        libelle: Phases d’un projet industriel (marketing, pré conception, pré industrialisation et conception détaillée, industrialisation, maintenance et fin de vie). . Gestion, suivi et finalisation d’un projet (coût, budget, bilan d'expérience).
+        elements:
+        - Phases d’un projet industriel (marketing, pré conception, pré industrialisation et conception détaillée, industrialisation, maintenance et fin de vie).
+        - Gestion, suivi et finalisation d’un projet (coût, budget, bilan d'expérience).
         niveaux:
           IT: 2
+        commentaire: Ces connaissances sont à aborder lors d’une étude de cas pour des produits relevant du domaine de la mécatronique. Ces connaissances sont à aborder lors d’une étude de cas pour des produits relevant du domaine de la construction.
       - cle: 1.1.1-4
-        libelle: Contexte réglementaire des projets.
+        elements:
+        - Contexte réglementaire des projets.
         niveaux:
           IT: 2
+        commentaire: Mise en situation du projet dans son contexte et adaptation des solutions constructives en fonction des réglementations en vigueur.
     - code: 1.1.2
       libelle: Communication technique
       items:
       - cle: 1.1.2-1
-        libelle: Cartes mentales, représentations numériques, diagrammes sySML pertinents, prototype et maquette, croquis et schémas non normalisés, organigrammes.
+        elements:
+        - Cartes mentales, représentations numériques, diagrammes SysML pertinents, prototype et maquette, croquis et schémas non normalisés, organigrammes.
         niveaux:
           IT: 2
+        commentaire: Il s’agit de savoir choisir et utiliser un outil de communication technique en fonction du contenu à transmettre et de l’interlocuteur auquel on s’adresse.
     - code: 1.1.3
       libelle: Approche design et architecturale des produits
       items:
       - cle: 1.1.3-1
-        libelle: Evolution historique et culturelle des formes. Relations entre objet fonctionnel et art contemporain lié à une époque.
+        elements:
+        - Évolution historique et culturelle des formes. Relations entre objet fonctionnel et art contemporain lié à une époque.
         niveaux:
           IT: 1
+        commentaire: Enseignement s’appuyant sur des études de produits amenant à découvrir et modifier la relation fonction – solution technique – formes et ergonomie. Elles sont organisées autour de la découverte et de l’exploration des démarches propres à la conception en design. Le choix des produits, actuels ou appartenant au passé permet l’observation des choix esthétiques, techniques et économiques. Ces études doivent permettre de conforter l’approche design en projet.
       - cle: 1.1.3-2
-        libelle: 'Le contexte : enjeux culturels, écologiques, économiques, technologiques. Inscription et statut de la production dans le temps. Relations et interactions avec d’autres productions'
+        elements:
+        - 'Le contexte : enjeux culturels, écologiques, économiques, technologiques. Inscription et statut de la production dans le temps.'
+        - 'Relations et interactions avec d’autres productions : environnement naturel et sociétal, segments commerciaux et cibles de vente, supports et espaces de diffusion.'
         niveaux:
           IT: 2
       - cle: 1.1.3-3
-        libelle: La fonction services rendus, relations à l’usager, aux modes de vie. Besoins et usages, fonctions utilitaires et/ou symboliques en relation avec les formes, ergonomie.
+        elements:
+        - La fonction services rendus, relations à l’usager, aux modes de vie. Les expériences utilisateurs.
+        - Besoins et usages, fonctions utilitaires et/ou symboliques en relation avec les formes. Design d’interaction et ergonomie.
         niveaux:
           IT: 2
       - cle: 1.1.3-4
-        libelle: Typologie des constructions, techniques, périodes et styles des projets. Identification des différents types de constructions.
+        elements:
+        - Typologie des constructions, techniques, périodes et styles des projets.
+        - Identification des différents types de constructions.
         niveaux:
           IT: 2
+        commentaire: Relations entre des propositions architecturales ou techniques et le contexte historique, environnemental ou socio-culturel des projets d’habitats ou de génie civil.
   - code: '1.2'
     libelle: Outils de l'ingénierie système
     sections:
     - code: 1.2.1
-      libelle: Concepts de système
+      libelle: Concepts de systèmes
       items:
       - cle: 1.2.1-1
-        libelle: Typologie des systèmes (système à faire, système pour faire, sur et sous systèmes).
+        elements:
+        - Typologie des systèmes (système à faire, système pour faire, sur et sous-systèmes).
         niveaux:
           IT: 1
+        commentaire: La notion de système est présentée comme une typologie de produits technologiques. Le langage SysML est uniquement réservé à la description d’un système technique.
       - cle: 1.2.1-2
-        libelle: Approche système (environnement, frontières, système d’intérêt, points de vue).
+        elements:
+        - Approche système (environnement, frontières, système d’intérêt, points de vue).
         niveaux:
           IT: 2
     - code: 1.2.2
       libelle: Ingénierie système
       items:
       - cle: 1.2.2-1
-        libelle: Approche processus (typologie)
+        elements:
+        - Approche processus (typologie).
         niveaux:
           IT: 1
+        commentaire: L’approche se limite à la définition d’un processus (désigné parfois sous le procédé mnémonique de CPRET (pour contraintes, produits, ressource, entrées, transformation), et aux différentes typologies de processus liées à l’IS, sachant que seuls les processus techniques sont étudiés.
       - cle: 1.2.2-2
-        libelle: Approche temporelle, cycle en V
+        elements:
+        - Approche temporelle, cycle en V.
         niveaux:
           IT: 2
+        commentaire: Les trois processus techniques issus de la norme ISO 15288 (analyse du besoin, spécifications techniques, conception) sont abordés dans leur vision temporelle afin d’appréhender la notion de non séquentialité d’une démarche de conception. Le cycle en V fait explicitement apparaître les trois processus techniques, l’IVV étant garantie (conforme) respectivement aux exigences établies tout au long des processus, du cahier des charges aux exigences allouées en passant par les spécifications techniques.
       - cle: 1.2.2-3
-        libelle: 'Analyse du besoin : besoin initial, mission principale, contexte, cas d’utilisations, scénarios d’utilisation, besoins des parties prenantes.'
+        elements:
+        - 'Analyse du besoin : besoin initial, mission principale, contexte, cas d’utilisations, scénarios d’utilisation, besoins des parties prenantes.'
         niveaux:
           IT: 2
+        commentaire: À la lecture d’un cahier des charges, l’élève doit savoir extraire les informations pertinentes décrites en langage SysML. En projet de construction, l’analyse du besoin peut faire appel à d’autres outils complémentaires.
       - cle: 1.2.2-4
-        libelle: 'Spécification technique, conception de l’architecture : états, séquences, fonctionnalités, structure physique, flux internes/externes.'
+        elements:
+        - Spécification technique, conception de l’architecture.
+        - États, séquences.
+        - Fonctionnalités, structure physique, flux internes/externes.
         niveaux:
           IT: 2
+        commentaire: 'Les grands principes sont évoqués en démarche de projet. Le but recherché est : - d’amener l’élève en phase de spécification à apporter ses propres concepts opérationnels ou architecturaux, tout en restant dans le domaine du problème, afin de définir les exigences systèmes issues des besoins ; - d’amener l’élève en phase de conception à proposer sa propre architecture fonctionnelle et structurelle, satisfaisant et validant les exigences systèmes, définies préalablement.'
       - cle: 1.2.2-5
-        libelle: 'IVVQ : intégration, vérification, validation, qualification.'
+        elements:
+        - 'IVVQ : intégration, vérification, validation, qualification.'
         niveaux:
           IT: 2
+        commentaire: 'Les grands principes sont là aussi évoqués en démarche de projet : - l’intégration (entendue « sur site d’exploitation ») quand elle est possible est évoquée ; - l’accent est mis sur les outils de vérification et de validation ; - la qualification étant la mesure de performance une fois le système produit, le savoir-faire inhérent relève du domaine expérimental.'
   - code: '1.3'
     libelle: Compétitivité des produits
     sections:
@@ -446,32 +511,43 @@ connaissances:
       libelle: Paramètres de la compétitivité
       items:
       - cle: 1.3.1-1
-        libelle: Principe des labels de performance (Passivehauss, HQE …).
+        elements:
+        - Principe des labels de performance.
         niveaux:
           IT: 2
+        commentaire: 'Définition des labels de performance et impact sur les produits. Exemples : Bâtiment Passif ; HQE, E+C-, etc.'
       - cle: 1.3.1-2
-        libelle: Importance du service rendu (besoin réel et besoin induit)
+        elements:
+        - Importance du service rendu (besoin réel et besoin induit).
         niveaux:
           IT: 2
+        commentaire: 'La protection des innovations peut être abordée au travers de la propriété industrielle sous les angles suivants : les bases de données de brevets pour repérer les solutions techniques existantes afin de ne pas recréer ce qui existe déjà et retracer les évolutions techniques d’un produit ; la protection de la création par le brevet d’invention pour protéger les aspects techniques, le dessin et modèle pour protéger le design et la marque pour protéger le nom du produit innovant.'
       - cle: 1.3.1-3
-        libelle: Innovation (de produit, de procédé, de marketing)
+        elements:
+        - Innovation (de produit, de procédé, de marketing, de rupture).
         niveaux:
           IT: 2
       - cle: 1.3.1-4
-        libelle: Recherche de solutions techniques (brevets) et créativité, stratégie de propriété industrielle (protection du nom, du design et de l’aspect technique), enjeux de la normalisation
+        elements:
+        - Recherche de solutions techniques (brevets) et créativité, stratégie de propriété industrielle (protection du nom, du design et de l’aspect technique), enjeux de la normalisation.
         niveaux:
           IT: 2
       - cle: 1.3.1-5
-        libelle: 'Ergonomie : notion de confort, d’efficacité, de sécurité dans les relations homme – produit, homme – système'
+        elements:
+        - 'Ergonomie : notion de confort, d’efficacité, de sécurité dans les relations Homme – produit, Homme – système.'
         niveaux:
           IT: 2
     - code: 1.3.2
       libelle: Compromis complexité-efficacité-coût
       items:
       - cle: 1.3.2-1
-        libelle: Relation Fonction/Coût/Besoin - Relation Fonction/Coût/Réalisation - Relation Fonction/Impact environnemental
+        elements:
+        - Relation Fonction/Coût/Besoin.
+        - Relation Fonction/Coût/Réalisation.
+        - Relation Fonction/Impact environnemental.
         niveaux:
           IT: 2
+        commentaire: L’approche des compromis se fait par comparaison (analyses relatives) de solutions en disposant de bases de données de coût.
   - code: '1.4'
     libelle: Créativité et innovation technologique
     sections:
@@ -479,13 +555,17 @@ connaissances:
       libelle: null
       items:
       - cle: 1.4-1
-        libelle: Méthodes de créativité rationnelles et non rationnelles (lois d’évolutions et principes d’innovation, contradictions, relations entre solutions techniques et principes scientifiques/technologiques associés, méthodes de brainstorming).
+        elements:
+        - Méthodes de créativité rationnelles et non rationnelles.
         niveaux:
           IT: 2
+        commentaire: Lois d’évolutions et principes d’innovation, contradictions, relations entre solutions techniques et principes scientifiques/technologiques associés, brainstorming.
       - cle: 1.4-2
-        libelle: 'Intégration des fonctions et optimalisation du fonctionnement : approche pluri technologique et transfert de technologie.'
+        elements:
+        - 'Intégration des fonctions et optimisation du fonctionnement : approche pluri technologique et transfert de technologie.'
         niveaux:
           IT: 2
+        commentaire: Étude de cas à partir de produits dont certains composants intègrent plusieurs fonctions.
   - code: '1.5'
     libelle: Approche environnementale
     sections:
@@ -493,35 +573,48 @@ connaissances:
       libelle: Cycle de vie
       items:
       - cle: 1.5.1-1
-        libelle: Cycle de vie d’un produit ou d’un système
+        elements:
+        - Cycle de vie d’un produit.
         niveaux:
           IT: 2
+        commentaire: Les différentes phases du cycle de vie d’un système sont définies, en mettant un focus particulier sur le cycle de développement du produit.
     - code: 1.5.2
       libelle: Mise à disposition des ressources
       items:
       - cle: 1.5.2-1
-        libelle: Coûts relatifs, disponibilité, impacts environnementaux des matériaux
+        elements:
+        - Coûts relatifs, disponibilité, impacts environnementaux des matériaux.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie et ses enjeux. PC : organisation de la matière, propriétés des matériaux.'
+        commentaire: 'Les études de dossiers technologiques doivent permettre l’identification des paramètres influant sur le coût de l’énergie et sur sa disponibilité : localisation et ressources estimées, complexification de l’extraction et des traitements nécessaires, choix du mode de transport et de distribution.'
       - cle: 1.5.2-2
-        libelle: 'Enjeux mondiaux : extraction et transport, production centralisée, production locale'
+        elements:
+        - 'Enjeux énergétiques mondiaux : extraction et transport, production centralisée, production locale.'
         niveaux:
           I2D: 2
     - code: 1.5.3
       libelle: Utilisation raisonnée des ressources
       items:
       - cle: 1.5.3-1
-        libelle: Propriétés physico-chimiques, mécaniques et thermiques des matériaux
+        elements:
+        - Propriétés physico-chimiques, mécaniques et thermiques des matériaux.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie et ses enjeux. PC : organisation de la matière, propriétés des matériaux.'
+        commentaire: Uniquement en complément du programme de physique chimie.
       - cle: 1.5.3-2
-        libelle: 'Impacts environnementaux associés au cycle de vie du produit : conception (optimisation des masses et des assemblages), contraintes d’industrialisation, de réalisation, d’utilisation (minimisation et valorisation des pertes et des rejets) et de fin de vie.'
+        elements:
+        - 'Impacts environnementaux associés au cycle de vie du produit : - conception (optimisation des masses et des assemblages) ; - contraintes d’industrialisation, de réalisation, d’utilisation (minimisation et valorisation des pertes et des rejets) et de fin de vie.'
         niveaux:
           I2D: 2
+        commentaire: Approche comparative sur des cas d’optimisation. Ce concept est abordé à l’occasion d’études de dossiers techniques globales portant sur les différents champs technologiques.
       - cle: 1.5.3-3
-        libelle: Efficacité énergétique d’un système
+        elements:
+        - Efficacité énergétique d’un produit.
         niveaux:
           I2D: 2
+        commentaire: Minimisation de la consommation énergétique. Apport de la chaîne d’information associée à la commande pour améliorer l’efficacité globale d’un produit.
 - code: '2'
   libelle: Approche fonctionnelle et structurelle des produits
   chapitres:
@@ -532,17 +625,26 @@ connaissances:
       libelle: null
       items:
       - cle: 2.1-1
-        libelle: Notion de flux et de stock. Principaux flux de transfert de matière, d’énergie, d’information.Principes de caractérisation des flux, unités, calcul.
+        elements:
+        - Notion de flux et de stock.
+        - Principaux flux de transfert de matière, d’énergie, d’information.
+        - Principes de caractérisation des flux, unités, calcul.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : énergie interne'
+        commentaire: Différencier et identifier sur un produit les principaux flux (déplacement, transfert) et principaux stocks (accumulation). Caractériser les flux liés à la circulation ou au transfert de la matière, de l’énergie et de l’information (débit surfacique, volumique, flux lumineux, thermique, courant électrique, etc.).
       - cle: 2.1-2
-        libelle: Diagrammes de blocs internes IBD SYSML (Internal Block Diagram).
+        elements:
+        - Diagrammes de blocs internes IBD (Internal Block Diagram) SysML.
         niveaux:
           I2D: 2
+        commentaire: Ces diagrammes sont abordés en lecture, et en modification partielle sur des diagrammes simples. Il est également possible d’utiliser des représentations simplifiées des chaînes d’énergie ou d’information (dans le contexte de l’optimisation de la gestion d’énergie) adaptées à une partie du produit étudié.
       - cle: 2.1-3
-        libelle: Diagrammes de SANKEY (représentation qualitative et quantitative des flux de matière, énergie et information).
+        elements:
+        - Diagrammes de SANKEY (représentation qualitative et quantitative des flux de matière, énergie et information).
         niveaux:
           I2D: 2
+        commentaire: Analyse des flux MEI (Matière, Énergie, Information) d’un produit, sur des diagrammes fournis. Création ou modification de diagrammes simples. Analyse globale des flux du produit (bilan énergétique, bilan d’approvisionnement en matière ou fluides, etc.).
   - code: '2.2'
     libelle: Approche fonctionnelle et structurelle des ossatures et des enveloppes
     sections:
@@ -550,123 +652,184 @@ connaissances:
       libelle: Typologie des enveloppes
       items:
       - cle: 2.2.1-1
-        libelle: Principaux types d’enveloppe des produits. Principales fonctions (Esthétique, isolations diverses, sécurité, étanchéités ou perméabilités, agencement d’éléments). Caractéristiques, niveaux de performance
+        elements:
+        - Principaux types d’enveloppe des produits.
+        - Principales fonctions (esthétique, isolations diverses, sécurité, étanchéités ou perméabilités, agencement d’éléments).
+        - Caractéristiques, niveaux de performance.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : organisation de la matière, propriétés des matériaux PC : les ondes sonores'
+        commentaire: Le terme « enveloppe » désigne les enveloppes rigides ou non rigides, les revêtements extérieurs ou intérieurs des constructions, carters, carénages, coques et boîtiers des produits. Il s’agit ici d’étudier différents types d’enveloppes, d’identifier, comparer, caractériser les fonctions assurées.
     - code: 2.2.2
       libelle: Typologie des ossatures
       items:
       - cle: 2.2.2-1
-        libelle: Principaux types de sous-ensembles élémentaires des ossatures (câbles, poutres, parois, plaques, coques, portiques, treillis). Principales caractéristiques des ossatures.
+        elements:
+        - Principaux types de sous-ensembles élémentaires des ossatures (câbles, poutres, parois, plaques, coques, portiques, treillis).
+        - Principales caractéristiques des ossatures.
         niveaux:
           I2D: 2
+        commentaire: 'Il s’agit : - d’analyser leurs principales caractéristiques géométriques, mécaniques, technologiques ; - de reconnaître des sous-ensembles élémentaires des structures courantes à partir de leurs caractéristiques principales, et de relier ces caractéristiques aux fonctions des composants dans l’ossature. En AC, il convient d’insister sur la continuité mécanique sur la transmission des sollicitations et leurs effets (phénomène de redistribution). Application dans les composants d’une poutre continue.'
   - code: '2.3'
-    libelle: Approche fonctionnelle et structurelle des chaines de puissance
+    libelle: Approche fonctionnelle et structurelle des chaînes de puissance
     sections:
     - code: 2.3.1
-      libelle: Typologie des chaines de puissance
+      libelle: Typologie des chaînes de puissance
       items:
       - cle: 2.3.1-1
-        libelle: 'Notion de chaine de puissance. Principales fonctions relatives à la chaine de puissance : captation d’énergie, stockage, transport, distribution ; conversion, transformation ; modulation, adaptation, transmission. Caractérisation des fonctions. Représentation graphique d’une chaine de puissance.'
+        elements:
+        - Notion de chaîne de puissance.
+        - 'Principales fonctions relatives à la chaîne de puissance : - captation d’énergie ; - stockage, transport, distribution ; - conversion, transformation ; - modulation, adaptation, transmission.'
+        - Caractérisation des fonctions.
+        - Représentation graphique d’une chaîne de puissance.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : énergie interne PC : l’énergie électrique PC : énergie mécanique'
+        commentaire: Est entendu ici par l’expression « chaîne de puissance » l’ensemble des fonctions dédiées spécifiquement aux énergies de toutes natures. La représentation graphique d’une chaîne de puissance est réalisée par des schémas blocs. L’approche limite à la caractérisation externe des fonctions. Il convient d’insister sur les organisations très variées dans lesquelles ces fonctions peuvent s’organiser ou s’enchaîner, notamment dans le cas où l’on utilise une représentation simplifiée de chaîne de puissance.
     - code: 2.3.2
       libelle: Stockage d’énergie
       items:
       - cle: 2.3.2-1
-        libelle: 'Types d’énergie stockée : chimique, électrique, mécanique, thermique'
+        elements:
+        - 'Types d’énergie stockée : chimique, électrique, mécanique, thermique.'
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie et ses enjeux.'
+        commentaire: Il s’agit de connaître les types d’énergies stockables et les grands principes utilisés (formes potentielles et/ou cinétiques).
     - code: 2.3.3
       libelle: Conversion de puissance
       items:
       - cle: 2.3.3-1
-        libelle: 'Types de conversion : électrique<>mécanique, chimique->thermique, chimique<>électrique, électrique<>Lumineuse'
+        elements:
+        - 'Types de conversion : électrique ↔ mécanique, chimique → thermique, chimique ↔ électrique, électrique ↔ lumineuse.'
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie et ses enjeux.'
+        commentaire: Il s’agit de connaître les types de conversion de puissance habituels et les grands principes mis en œuvre ainsi que de s’intéresser à la possibilité de réversibilité en fonctions des exemples choisis.
     - code: 2.3.4
       libelle: Modulation de puissance
       items:
       - cle: 2.3.4-1
-        libelle: 'Types de modulation : électrique commandée (AC/AC, AC/DC, DC/AC, DC/DC), mécanique.'
+        elements:
+        - Types de modulation électrique commandée (AC/AC, AC/DC, DC/AC, DC/DC).
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie électrique'
+        commentaire: Il s’agit de connaître les types de modulation de puissance (tout ou rien (TOR) ou progressive) habituels et les grands principes mis en œuvre sans aborder le détail de la structure utilisée.
     - code: 2.3.5
       libelle: Adaptation de puissance
       items:
       - cle: 2.3.5-1
-        libelle: 'Types d’adaptation : électrique non commandée (AC/AC, AC/DC, DC/AC, DC/DC), mécanique.'
+        elements:
+        - 'Types d’adaptation : électrique non commandée (AC/AC, AC/DC, DC/AC, DC/DC).'
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie électrique'
+        commentaire: Il s’agit de connaître les types d’adaptation de puissance habituels et les grands principes mis en œuvre (sans aborder le détail de la structure utilisée). Il s’agit également d’expliquer que l’adaptation porte soit sur la forme, soit sur les grandeurs flux ou effort.
     - code: 2.3.6
       libelle: Transmission de puissance
       items:
       - cle: 2.3.6-1
-        libelle: Représentation plane et spatiale des liaisons élémentaires parfaites. Classes d’équivalences cinématiques, graphe de liaison. Schéma cinématique, schéma cinématique minimal.
+        elements:
+        - Représentation plane et spatiale des liaisons élémentaires parfaites.
+        - Classes d’équivalences cinématiques, graphe de liaison.
+        - Schéma cinématique, schéma cinématique minimal.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : energie mécanique'
+        commentaire: Reconnaître et choisir les représentations des liaisons élémentaires. Produire ou modifier un schéma cinématique d’un système simple et plan (3 ou 4 liaisons élémentaires parfaites maximum). Décoder et compléter des schémas cinématiques de mécanismes et également de structures porteuses planes immobiles.
   - code: '2.4'
-    libelle: Approche fonctionnelle et structurelle de la chaine d'information
+    libelle: Approche fonctionnelle et structurelle d’une chaîne d’information
     sections:
     - code: 2.4.1
       libelle: Typologie des chaînes d’information
       items:
       - cle: 2.4.1-1
-        libelle: 'Notion de chaine d’information. Principales fonctions relatives à la chaine d’information : acquérir, traiter, communiquer. Caractérisation des fonctions. Représentation graphique d’une chaine d’information.'
+        elements:
+        - Notion de chaîne d’information.
+        - 'Principales fonctions relatives à la chaîne d’information : acquérir, traiter, communiquer.'
+        - Caractérisation des fonctions.
+        - Représentation graphique d’une chaîne d’information.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : introduction à la notion d’onde.'
+        commentaire: La représentation graphique d’une chaîne d’information est réalisée par des schémas blocs. Se limiter à la caractérisation externe des fonctions. Insister sur les organisations très variées dans lesquelles ces fonctions peuvent s’organiser ou s’enchaîner, notamment dans le cas où est utilisée une représentation simplifiée des chaînes d’information.
     - code: 2.4.2
-      libelle: Acquisition et restitution de l'information
+      libelle: Acquisition et restitution de l’information
       items:
       - cle: 2.4.2-1
-        libelle: Acquisition d’une grandeur physique (principe, démarches et méthodes, notions requises).
+        elements:
+        - Acquisition d’une grandeur physique (principe, démarches et méthodes, notions requises).
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : mesures et incertitudes.'
+        commentaire: 'Prélèvement de l’information (grandeurs physiques, états logiques, valeurs numériques) depuis le produit, son environnement ou l’IHM (Interface Homme Machine). Grandeurs mesurées et grandeurs d’influence ; signal restitué. Caractéristiques utiles : étendue de mesure, résolution, sensibilité, précision, fonction de transfert et linéarité. Choix d’un dispositif d’acquisition adapté à un objectif donné.'
       - cle: 2.4.2-2
-        libelle: Conditionnement d’une grandeur électrique (mise en forme, amplification, filtrage).
+        elements:
+        - Conditionnement d’une grandeur électrique (mise en forme, amplification, filtrage).
         niveaux:
           I2D: 2
+        commentaire: La notion de filtrage est étudiée dans le cadre d’un filtre passe-bas du premier ordre, servant à lisser une information sur amplitude ou à atténuer le bruit parasite. Seul le niveau fonctionnel de l’amplification est abordé, la fonction est réalisée par des circuits intégrés spécialisés.
       - cle: 2.4.2-3
-        libelle: Conversion Analogique/Numérique
+        elements:
+        - Conversion Analogique/Numérique (CAN).
         niveaux:
           I2D: 2
+        commentaire: 'CAN : caractéristiques utiles à leur mise en œuvre (grandeur d’entrée, grandeur de sortie, caractéristique de transfert, Nombre de bits, résolution, quantum, valeur pleine échelle). La structure interne des CAN n’est pas développée.'
     - code: 2.4.3
       libelle: Codage et traitement de l’information
       items:
       - cle: 2.4.3-1
-        libelle: 'Encodage de l''information: binaire, hexa, ASCII'
+        elements:
+        - 'Encodage de l’information : binaire, hexadécimal, ASCII.'
         niveaux:
           I2D: 2
+        commentaire: Identification du type de codage. En première se limiter aux règles de numération et aux changements de base binaire/décimal et décimal/binaire.
       - cle: 2.4.3-2
-        libelle: Algorithmique
+        elements:
+        - Algorithmique.
         niveaux:
           I2D: 2
+        liens_sciences: 'Mathématiques : algorithmique et programmation'
+        commentaire: Structures conditionnelles, itératives. Utilisation de variables (type, taille, etc.). Appel de procédures/sous-programme.
       - cle: 2.4.3-3
-        libelle: Traitement numérique
+        elements:
+        - Traitement numérique.
         niveaux:
           I2D: 2
+        commentaire: Le traitement numérique est limité aux opérateurs arithmétiques. Les effets de bords liés à la taille des données, aux capacités de stockage, aux temps de traitement sont mis en évidence.
     - code: 2.4.4
       libelle: Transmission de l’information
       items:
       - cle: 2.4.4-1
-        libelle: Typologie des transmissions
+        elements:
+        - Typologie des transmissions.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : les ondes électro-magnétiques.'
+        commentaire: Connections point à point (filaire, sans fil). Typologie des réseaux (étoile, anneau à jeton, etc.)
       - cle: 2.4.4-2
-        libelle: Architecture d’un réseau informatique.
+        elements:
+        - Architecture d’un réseau informatique.
         niveaux:
           I2D: 2
+        commentaire: 'Modèle en couche des réseaux : se limiter à la description du modèle OSI. Protocoles et encapsulation des données. Adresse physique et adresse logique. On se limite au protocole IPV4.'
       - cle: 2.4.4-3
-        libelle: Architectures client/serveur
+        elements:
+        - Architecture Client/Serveur.
         niveaux:
           I2D: 1
+        commentaire: 'Serveur Web : distribution AMP (Apache + MySQL + Php) ou autre distribution équivalente. Serveur DHCP et serveur de nom de domaine (DNS).'
     - code: 2.4.5
       libelle: Structure d’une application logicielle
       items:
       - cle: 2.4.5-1
-        libelle: 'Organisation structurelle d’une application logicielle : (programme principal, interfaces, entrées-sorties, sous programmes, procédures, fonctions …)'
+        elements:
+        - 'Organisation structurelle d’une application logicielle : (programme principal, interfaces, entrées-sorties, sous programmes, procédures, fonctions).'
         niveaux:
           I2D: 2
+        liens_sciences: 'Mathématiques : algorithmique et programmation.'
+        commentaire: Analyse de la constitution d’une application logicielle en termes de programme principal, interfaces, entrées et sorties, sous-programmes, procédures, ou fonctions. Représentation graphique schématique de la structure.
 - code: '3'
   libelle: Approche comportementale des produits
   chapitres:
@@ -677,149 +840,206 @@ connaissances:
       libelle: Progiciels de simulation
       items:
       - cle: 3.1.1-1
-        libelle: Typologie des progiciels. Critères de choix.
+        elements:
+        - Typologie des progiciels.
+        - Critères de choix.
         niveaux:
           I2D: 2
+        commentaire: 'Les principaux outils de modélisation simulables sont abordés, en définissant précisément le domaine d’application : - modèle volumique ; - modèle multiphysique ; - modèle fonctionnel (de type schéma-bloc) ; - modèle comportemental (de type diagramme d’états/activités) ; - modèle de régression (de type tableur).'
     - code: 3.1.2
-      libelle: Paramétrage d'un modèle
+      libelle: Paramétrage d’un modèle
       items:
       - cle: 3.1.2-1
-        libelle: Variables internes, variables externes
+        elements:
+        - Variables internes, variables externes.
         niveaux:
           I2D: 2
+        commentaire: Sous l’expression « variable interne » sont considérés les paramètres d’un modèle de type « boîte noire », paramètres de constituants physiques. Sous l’expression « variables externes » est entendu le signal temporel, pour les liens hors modèle multi-physique (de type schéma-bloc).
       - cle: 3.1.2-2
-        libelle: Notion de grandeur flux, grandeur effort.
+        elements:
+        - Notion de grandeur flux, grandeur effort.
         niveaux:
           I2D: 2
+        commentaire: 'Différentier un flux MEI d’une « grandeur flux » d’un modèle multiphysique. Identifier les principales grandeurs flux et grandeur effort pour différentes technologies : - mécanique (force ou couple/vitesse ou vitesse angulaire) ; - électrique (tension/courant) ; - hydraulique (Pression/débit volumique).'
       - cle: 3.1.2-3
-        libelle: Entrées, sources de simulation
+        elements:
+        - Entrées, sources de simulation.
         niveaux:
           I2D: 2
+        commentaire: L’accent est mis sur les principales sources utilisées en simulation et leur paramétrage.
       - cle: 3.1.2-4
-        libelle: Sorties, rendus des résultats
+        elements:
+        - Sorties, rendus des résultats.
         niveaux:
           I2D: 2
+        commentaire: Se limiter aux blocs de rendu graphique et à leur paramétrage.
     - code: 3.1.3
-      libelle: Paramétrage d'une simulation
+      libelle: Paramétrage d’une simulation
       items:
       - cle: 3.1.3-1
-        libelle: Typologie des solveurs, pas d’intégration
+        elements:
+        - Typologie des solveurs, pas d’intégration.
         niveaux:
           I2D: 2
+        commentaire: 'Se limiter aux notions de : - pas d’intégration : mettre en évidence la discrétisation des calculs numériques à des temps précis, et l’interpolation linéaire effectuée entre deux temps successifs ; - solveur à pas variable : les temps de calculs sont calculés « à la volée » pour s’adapter au mieux aux variations des résultats ; - solveur à pas fixe. Mettre en exergue les avantages et inconvénients des 2 types de solveurs (adaptation aux variations de signal, temps de calcul), et évoquer les solveurs de type « stiff » pour la prise en compte de non-linéarités éventuelles.'
       - cle: 3.1.3-2
-        libelle: Compromis précision / temps de simulation.
+        elements:
+        - Compromis précision/temps de simulation.
         niveaux:
           I2D: 2
-    - code: 3.1.3
-      libelle: Post traitement et analyse des résultats
+    - code: 3.1.4
+      libelle: Post-traitement et analyse des résultats
       items:
-      - cle: 3.1.3-1
-        libelle: 'Principaux traitements de données postérieurs aux résultats issus de simulation. Interprétation des résultats d’une simulation : courbe, tableau, graphe, unités associées.'
+      - cle: 3.1.4-1
+        elements:
+        - Principaux traitements de données postérieurs aux résultats issus de simulation.
+        - 'Interprétation des résultats d’une simulation : courbe, tableau, graphe, unités associées.'
         niveaux:
           I2D: 2
+        liens_sciences: 'Mathématiques enseignement commun : analyse, statistiques et probabilités.'
+        commentaire: Exploiter ou affiner des résultats issus d’une simulation par traitement postérieur des données.
   - code: '3.2'
-    libelle: Comportements mécaniques des produits
+    libelle: Comportement mécanique des produits
     sections:
     - code: 3.2.1
       libelle: Concept de mouvement
       items:
       - cle: 3.2.1-1
-        libelle: 'Degré de mobilité d’une structure matérielle : structure matérielle mobile (mécanisme) ; structure matérielle immobile (structure fixe).'
+        elements:
+        - 'Degré de mobilité d’une structure matérielle : - structure matérielle mobile (mécanisme) ; - structure matérielle immobile (structure fixe).'
         niveaux:
           I2D: 2
+        commentaire: Identifier le type de structure matérielle en fonction de son degré de mobilité, en vue de différentier principalement les structures à objectif d’immobilisme (ossatures, châssis) et les structures matérielles devant permettre ou effectuer des mouvements (mécanismes). Pas de calcul du degré de mobilité.
       - cle: 3.2.1-2
-        libelle: 'Mouvements des mécanismes (en lien avec la modélisation des liaisons) : rotation autour d’un axe fixe et translation rectiligne et mouvements plans ; les trajectoires ; les vitesses et accélérations ; analyse/recherche de lois d’entrée-sortie de systèmes mécaniques plans issus d’objets techniques observables.'
+        elements:
+        - 'Mouvements des mécanismes (en lien avec la modélisation des liaisons) : - rotation autour d’un axe fixe et translation rectiligne et mouvements plans ; - les trajectoires ; - les vitesses et accélérations ; - analyse/recherche de lois d’entrée-sortie de systèmes mécaniques plans issus d’objets techniques observables.'
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : énergie mécanique. Mathématiques : analyse (dérivées et primitives).'
+        commentaire: Il s’agit de mettre en relief les paramètres influents pour valider et/ou optimiser les performances observées vis à vis de celles attendues. L’utilisation du modèle de présentation « torseur cinématique » est limitée au mode descriptif uniquement dans la perspective de renseigner les caractéristiques dans un logiciel de simulation ou pour analyser un dispositif expérimental didactisé ou non. Des progiciels intégrant un module de traitement du comportement dynamique des produits sont utilisés avec assistance.
       - cle: 3.2.1-3
-        libelle: Comportement des liaisons élémentaires en relation avec les mouvements et les efforts.
+        elements:
+        - Comportement des liaisons élémentaires en relation avec les mouvements et les efforts.
         niveaux:
           I2D: 2
+        commentaire: L’utilisation de suites logicielles adaptées à l’enseignement pré-bac doit permettre de relier les performances cinématiques aux conditions de chargement qui les génèrent.
     - code: 3.2.2
       libelle: Concept d'équilibre
       items:
       - cle: 3.2.2-1
-        libelle: 'Équilibre des solides : principe fondamental de la statique ; modélisation des actions mécaniques ; modélisation des liaisons: liaison complète, pivot, glissière, pivot glissant, rotule, ponctuelle et appui plan ; résolution d’un problème de statique par progiciel.'
+        elements:
+        - 'Équilibre des solides : - principe fondamental de la statique ; - modélisation des actions mécaniques ; - modélisation des liaisons: liaison complète, pivot, glissière, pivot glissant, rotule, ponctuelle et appui plan ; - résolution d’un problème de statique par progiciel.'
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : énergie mécanique. Mathématiques : produit scalaire.'
+        commentaire: Il s’agit de mettre en relief les paramètres influents pour valider et/ou optimiser les performances observées vis à vis de celles attendues. L’utilisation du modèle de présentation « torseur des actions mécaniques » est limitée au mode descriptif uniquement dans la perspective de renseigner les caractéristiques dans un logiciel de simulation ou pour analyser un dispositif expérimental didactisé ou non. L’utilisation de progiciels volumiques intégrant un module de traitement du comportement statique des produits est réalisée avec assistance.
       - cle: 3.2.2-3
-        libelle: Transmission des grandeurs efforts
+        elements:
+        - Transmission des efforts.
         niveaux:
           I2D: 2
+        commentaire: En AC, il s’agit de décrire le cheminement des charges dans une ossature par un schéma. Le calcul de la descente de charges se fait à l’aide d’un logiciel de simulation.
     - code: 3.2.3
       libelle: Concept de résistance
       items:
       - cle: 3.2.3-1
-        libelle: Résistance à a rupture, résistance à la déformation. Résistance des matériaux, études par éléments finis de pièces et/ou de sous-ensembles. Simulations par éléments finis.
+        elements:
+        - Résistance à la rupture, résistance à la déformation.
+        - 'Résistance des matériaux : - hypothèses et modèle poutre ; - notion de contrainte normale ; - pour une sollicitation de traction simple, notion de déformation et loi de Hooke ; - module d’Young ; - limite élastique ; - sollicitation simple de type traction, compression, flexion simple.'
+        - Simulations par éléments finis.
         niveaux:
           I2D: 2
+        commentaire: L’utilisation de progiciels intégrant un module de calcul par éléments finis ou dédié est privilégiée. Lien indispensable avec les essais des matériaux du chapitre 6.
   - code: '3.3'
-    libelle: Comportements énergétiques des produits
+    libelle: Comportement énergétique des produits
     sections:
     - code: '3.3'
       libelle: null
       items:
       - cle: 3.3-1
-        libelle: principe de conservation d’énergie, pertes et rendements, principe de réversibilité
+        elements:
+        - Principe de conservation d’énergie, pertes et rendements, principe de réversibilité.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie et ses enjeux PC : énergie interne'
+        commentaire: Il s’agit d’insister sur la conservation d’énergie et sur la notion de systèmes isolés ou d’échanges avec l’extérieur.
       - cle: 3.3-2
-        libelle: Natures et caractéristiques des sources et des charges
+        elements:
+        - Natures et caractéristiques des sources d’énergie et des charges.
         niveaux:
           I2D: 2
+        commentaire: Il s’agit d’étudier les paramètres influents du fonctionnement de différentes chaînes d’énergie entre une source et une charge. L’analyse de systèmes simples doit permettre de montrer l’analogie entre les éléments mécaniques, électriques, hydrauliques, pneumatiques, thermiques. Il est nécessaire d’insister sur les notions de point de fonctionnement en régime établi et de mettre en évidence le régime transitoire.
       - cle: 3.3-5
-        libelle: Bilan énergétique d’un produit, performance énergétique.
+        elements:
+        - Bilan énergétique d’un produit, rendement, performance énergétique.
         niveaux:
           I2D: 3
+        commentaire: À faire sur des mesures. Insister sur le rendement instantané (rendement en puissance) et le rendement énergétique (sur cycle).
   - code: '3.4'
-    libelle: Comportements informationnels des produits
+    libelle: Comportement informationnel des produits
     sections:
     - code: 3.4.1
-      libelle: Nature et représentation de l'information
+      libelle: Nature et représentation de l’information
       items:
       - cle: 3.4.1-1
-        libelle: Nature d'une information
+        elements:
+        - Nature d’une information.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : introduction à la notion d’onde Mathématiques : nombres complexes'
+        commentaire: 'Signal logique, analogique, numérique (TOR, échantillonné). Entrées/sorties : montages analogiques de base pour l’obtention/génération d’une information logique (on prendra comme niveaux logiques 1/0 les valeurs 5V/0V).'
       - cle: 3.4.1-2
-        libelle: Représentation temporelle d'une information
+        elements:
+        - Représentation temporelle d’une information.
         niveaux:
           I2D: 2
+        commentaire: 'Le but est d’obtenir, à partir de la visualisation temporelle d’une information (lecture de chronogramme), les grandeurs caractéristiques de l’information : période, fréquence, amplitude, niveau (logique), rapport cyclique.'
     - code: 3.4.2
-      libelle: Description et simulation comportementale de l'information
+      libelle: Description et simulation comportementale de l’information
       items:
       - cle: 3.4.2-1
-        libelle: Diagramme de séquence
+        elements:
+        - Diagramme de séquence.
         niveaux:
           I2D: 2
+        commentaire: 'Le diagramme de séquence est utilisé comme outil de description d’échanges d’information, déroulé temporel d’un scénario d’utilisation. Les diagrammes d’états et/ou d’activités servent d’outils de description voire de simulation quand cela est possible : - simulation évènementielle dont le but est de simuler les différents états possibles d’un produit et ses changements d’états selon des évènements définis ; - simulation algorithmique pour exploiter la dualité diagramme d’activités/algorigramme pour simuler un algorithme séquentiel.'
       - cle: 3.4.2-2
-        libelle: Diagramme d'états, d'activités
+        elements:
+        - Diagramme d’états, d’activités.
         niveaux:
           I2D: 2
     - code: 3.4.3
       libelle: Inter-opérabilité des produits
       items:
       - cle: 3.4.3-1
-        libelle: Typologies des communications
+        elements:
+        - Typologies des communications.
         niveaux:
           I2D: 2
+        commentaire: 'Se limiter aux aspects qualitatifs des notions de : - synchrone/asynchrone : communication en continu (streaming) ou à la demande ; - half/full duplex : par analogie avec le talkie/walkie, le téléphone ; - maître/esclave ; - client /serveur.'
       - cle: 3.4.3-2
-        libelle: 'Liaisons séries : protocoles de communication, sens du flux de données, débit et rapidité de transmission.'
+        elements:
+        - 'Liaisons séries : protocoles de communication, sens du flux de données, débit et rapidité de transmission.'
         niveaux:
           I2D: 2
+        commentaire: 'En I2D : se limiter à la lecture de trame binaire, et à sa conversion. En SIN : les concepts de bit de start/stop doivent être assimilés, la notion de bit de parité sert d’introduction aux codes correcteurs.'
       - cle: 3.4.3-3
-        libelle: 'Configuration d’un réseau : routage de l’information ; adressage statique, dynamique.'
+        elements:
+        - 'Configuration d’un réseau : - routage de l’information ; - adressage statique, dynamique.'
         niveaux:
           I2D: 2
+        commentaire: Se limiter à l’étude du fonctionnement d’un switch, d’un routeur, et à la manière dont circulent les informations (trames).
     - code: 3.4.4
       libelle: Comportement des systèmes régulés ou asservis
       items:
       - cle: 3.4.4-1
-        libelle: Représentation d’une boucle de régulation ou d’asservissement.
+        elements:
+        - Représentation d’une boucle de régulation ou d’asservissement.
         niveaux:
           I2D: 2
+        commentaire: Il s’agit d’étudier l’organisation fonctionnelle d’une boucle de régulation ou d’asservissement.
 - code: '4'
-  libelle: Eco-conception des produits
+  libelle: Éco-conception des produits
   chapitres:
   - code: '4.1'
     libelle: Outils de représentation du réel
@@ -828,26 +1048,36 @@ connaissances:
       libelle: Représentation numérique des produits
       items:
       - cle: 4.1.1-1
-        libelle: 'Élaboration de la maquette numérique d’un produit : conception de la maquette numérique d’un sous-ensemble et/ou d’une pièce à l’aide d’un modeleur volumique paramétrique ; structuration des modèles via les arbres de construction de pièce et d’assemblage ; robustesse du modèle numérique.'
+        elements:
+        - 'Élaboration de la maquette numérique d’un produit : - conception de la maquette numérique d’un sous-ensemble et/ou d’une pièce à l’aide d’un modeleur volumique paramétrique ; - structuration des modèles via les arbres de construction de pièce et d’assemblage ; - robustesse du modèle numérique.'
         niveaux:
           IT: 2
+        commentaire: 'En IT, se limiter à modifier/compléter un assemblage à partir d’un composant fourni. La méthode de conception est adaptée au résultat attendu : simulation comportementale, résistance des matériaux, conception détaillée, etc.'
       - cle: 4.1.1-2
-        libelle: 'Exploitation de la maquette numérique d’un produit : utilisation des outils de présentation pertinents d’une solution de conception : illustrations 3D de type vues photo réalistes, éclatés, réalité virtuelle et/ou augmentée, nuage de points.'
+        elements:
+        - 'Exploitation de la maquette numérique d’un produit : utilisation des outils de présentation pertinents d’une solution de conception : illustrations 3D de type vues photo réalistes, éclatés, réalité virtuelle et/ou augmentée, nuage de points.'
         niveaux:
           IT: 2
+        commentaire: Permet de former les élèves à l’utilisation maîtrisée et pertinente des outils numériques de présentation à travers des approches structurées résumant le cheminement d’une démarche technologique (investigation, résolution d’un problème technique, projet technologique). A partir de la maquette numérique du projet renseignée (caractéristiques des composants) avec pour objectif de l’utiliser en démarche BIM ou PLM et dans divers outils logiciels.
     - code: 4.1.2
-      libelle: Outils de représentation schématiques
+      libelle: Outils de représentation schématique
       items:
       - cle: 4.1.2-1
-        libelle: Schéma architectural (mécanique, énergétique, informationnel, fluidique)
+        elements:
+        - Schéma architectural (mécanique, énergétique, informationnel).
         niveaux:
           I2D: 2
+        commentaire: Le schéma architectural permet de décrire l’organisation structurelle d’un produit de manière non normalisée, il fait apparaître les composants et constituants (choix techniques, cheminement des câbles, des gaines, des tuyaux).
       - cle: 4.1.2-2
-        libelle: Schéma électrique
+        elements:
+        - Schéma électrique.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie électrique.'
+        commentaire: Les schémas respectent les normes en vigueur.
       - cle: 4.1.2-3
-        libelle: Schéma fluidique
+        elements:
+        - Schéma fluidique.
         niveaux:
           I2D: 2
   - code: '4.2'
@@ -857,27 +1087,37 @@ connaissances:
       libelle: Amélioration de la performance environnementale d’un produit
       items:
       - cle: 4.2.1-1
-        libelle: Outils de l’éco-conception et de l’éco-construction.
+        elements:
+        - Outils de l’éco-conception et de l’éco-construction.
         niveaux:
           IT: 2
+        commentaire: En articulation avec le chapitre « approche environnementale ». Utilisation de logiciels ou de modules dédiés.
     - code: 4.2.2
       libelle: Choix des matériaux
       items:
       - cle: 4.2.2-1
-        libelle: Caractéristiques des matériaux naturels et artificiels. Critères et principes de choix des matériaux, méthodes structurées d’optimisation d’un choix, critères environnementaux.
+        elements:
+        - Caractéristiques des matériaux naturels et artificiels.
+        - Critères et principes de choix des matériaux, méthodes structurées d’optimisation d’un choix, critères environnementaux.
         niveaux:
           IT: 2
+        liens_sciences: 'PC : organisation de la matière, propriétés des matériaux.'
+        commentaire: 'Mettre en œuvre une démarche structurée et argumentée de choix de couple matériau/ procédé sur des cas simples. Les approches multi contraintes et multi objectifs visent à montrer que les choix de matériaux relèvent de compromis entre des critères opposés selon la méthode d’Ashby. En EE : se contenter du choix de matériau du point de vue de leur comportement énergétique.'
     - code: 4.2.3
       libelle: Choix des constituants
       items:
       - cle: 4.2.3-1
-        libelle: 'Choix d’une solution : critères de choix associés à une conception ou à l’intégration d’une solution dans un système global - coût, fiabilité, environnement, ergonomie et design - Matrice de comparaison de plusieurs critères.'
+        elements:
+        - 'Choix d’une solution : critères de choix associés à une conception ou à l’intégration d’une solution dans un produit - coût, fiabilité, environnement, ergonomie et design - Matrice de comparaison de plusieurs critères.'
         niveaux:
           IT: 2
+        commentaire: En articulation avec le chapitre « solutions constructives ». En classe de première, la matrice de comparaison est fournie pour tout ou partie. En classe de terminale, la matrice peut être élaborée dans le cadre des projets.
       - cle: 4.2.3-2
-        libelle: Choix de solutions logicielles, d’une unité de traitement et des interfaces.
+        elements:
+        - Choix de solutions logicielles, d’une unité de traitement et des interfaces.
         niveaux:
           IT: 2
+        commentaire: Choix des bibliothèques logicielles adaptées. Choix d’un environnement de développement intégré (IDE). Choix d’une unité de traitement à base de microcontrôleur, de nano contrôleur (objet connecté - Internet of Thing) ou d’un nano ordinateur, au regard du format et du volume des données à traiter, de la puissance de calcul nécessaire et du besoin de stockage. Choix des interfaces et des protocoles de communication entre les constituants au regard du nombre, du type et du format des entrées/sorties.
   - code: '4.3'
     libelle: Conception des produits
     sections:
@@ -885,51 +1125,83 @@ connaissances:
       libelle: Les réseaux intelligents
       items:
       - cle: 4.3.1-1
-        libelle: 'Structures des réseaux (routiers, informatiques, énergétiques…) : principales caractéristiques : maillé, étoile… composants principaux : nœuds, branches, flux, supervision et pilotage intelligent des réseaux.'
+        elements:
+        - 'Structures des réseaux (routiers, informatiques, énergétiques) : - principales caractéristiques : maillé, étoile ; - composants principaux : nœuds, branches, flux, supervision et pilotage intelligent des réseaux.'
         niveaux:
           I2D: 2
+        commentaire: 'Il s’agit de montrer des convergences de problématiques, de modalités d’analyse et de solutions constructives, pour étudier et concevoir des ouvrages en réseaux : routiers, informatiques, d’énergie, d’adduction de fluides, d’assainissement, etc. Analyse comparée des problématiques rencontrées (gestion de flux, encombrements, redondance de sécurité, etc.) et des solutions y répondant (structure des réseaux, équipements de gestion, etc.).'
       - cle: 4.3.1-2
-        libelle: Réseaux de transport (fluides…) et réseaux communicants
+        elements:
+        - Réseaux de transport (fluides) et réseaux communicants.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : l’énergie électrique. PC : énergie mécanique.'
+        commentaire: Il s’agit de différencier les différents réseaux secs et humides et leurs caractéristiques principales (adduction d’eau potable, assainissement, fibre, etc.). Insister sur le maillage et l’importance et les nœuds de connexion, afin d’assurer la continuité du service.
       - cle: 4.3.1-3
-        libelle: Structure d'un réseau de transport et de distribution d’énergie électrique alternatif, caractéristiques et pertes. Dispatching de l’énergie.
+        elements:
+        - Structure d’un réseau de transport et de distribution d’énergie électrique alternatif, caractéristiques et pertes.
+        - Distribution et répartition de l’énergie.
         niveaux:
           I2D: 2
+        commentaire: Il s’agit de découvrir l’intérêt du maillage et de la distribution de l’énergie sur le territoire afin d’obtenir un mix énergétique approprié. Il est important ici d’insister sur l’adaptation de la production à la demande.
       - cle: 4.3.1-6
-        libelle: Gestion des réseaux de transport et de distribution de l’énergie, multiplicité et complémentarité des divers procédés (production, stockage, …). Production décentralisée et coopérative, cogénération. Optimisation énergétique et performance environnementale.
+        elements:
+        - Gestion des réseaux de transport et de distribution de l’énergie, multiplicité et complémentarité des divers procédés (production, stockage, etc.).
+        - Production décentralisée et coopérative, cogénération.
+        - Optimisation énergétique et performance environnementale.
         niveaux:
           I2D: 2
+        commentaire: Les nouvelles stratégies de gestion des réseaux d’énergie sont abordées au travers de cas d’étude (réseaux « intelligents ») aussi bien dans une voiture hybride qu’à l’échelle d’un bâtiment, d’un quartier ou bien d’une ville entière, etc. La performance environnementale est abordée au travers d’une analyse fine de l’usage et d’une meilleure relation avec l’action des usagers (transformation des comportements) afin d’optimiser la consommation énergétique (hybridation, récupération d’énergie, etc.) grâce à la généralisation du numérique et des objets connectés.
     - code: 4.3.3
       libelle: Efficacité énergétique passive et active d'un produit
       items:
       - cle: 4.3.3-1
-        libelle: Enveloppe du bâtiment, isolation.
+        elements:
+        - Enveloppe du bâtiment, isolation.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : organisation de la matière, propriétés des matériaux PC : énergie interne'
+        commentaire: Principe de l’analyse des apports et dépenses énergétiques dans une construction. Identification des principaux apports et dépenses énergétiques. Bilan énergétique sur une construction complète à l’aide d’un logiciel de simulation numérique.
       - cle: 4.3.3-2
-        libelle: Rendement énergétique des équipements techniques du bâtiment.
+        elements:
+        - Rendement énergétique des équipements techniques du bâtiment.
         niveaux:
           I2D: 2
+        commentaire: À partir d’études de cas reposant sur l’étiquetage énergétique des produits, il s’agit de mettre en perspective les performances énergétiques d’un équipement en lien avec les changements d’habitude du consommateur.
       - cle: 4.3.3-3
-        libelle: Conception de fonctionnalités intelligentes à caractère domotique et immotique.
+        elements:
+        - Conception de fonctionnalités intelligentes à caractère domotique et immotique.
         niveaux:
           I2D: 2
+        commentaire: Il s’agit par une approche systémique et globale de gestion de l’énergie de travailler sur le pilotage automatisé du bâtiment en fonction de leurs usages.
     - code: 4.3.5
       libelle: Conception informationnelle des produits
       items:
       - cle: 4.3.5-1
-        libelle: Bilan et nature des entrées-sorties. Structures de programmation. Fonctions logicielles. Méthodes et des propriétés utiles en lien avec les librairies choisies. Types de variables. Diagrammes de description.
+        elements:
+        - Bilan et nature des entrées/sorties.
+        - Structures de programmation.
+        - Fonctions logicielles.
+        - Méthodes et propriétés utiles en lien avec les bibliothèques logicielles choisies.
+        - Types de variables.
+        - Diagrammes de description.
         niveaux:
           I2D: 2
+        liens_sciences: 'Mathématiques : algorithmique et programmation'
+        commentaire: Lister les entrées et les sorties du système en fonction de leur nature (analogique, logique, numérique). Identifier, pour les bibliothèques logicielles utilisées, les méthodes utiles ainsi que les propriétés de celles-ci. Le choix des diagrammes retenus pour décrire le système est motivé par l’intention de communiquer à l’écrit comme à l’oral.
       - cle: 4.3.5-2
-        libelle: Codage dans un langage spécifique. Règles d'écriture (organisation du code, commentaires, documentation…).
+        elements:
+        - Codage dans un langage spécifique.
+        - Règles d'écriture (organisation du code, commentaires, documentation, etc.).
         niveaux:
           I2D: 2
+        commentaire: Les langages Python et C++ sont à utiliser. Pour l’écriture de pages web on utilisera HTML/CSS et PHP.
       - cle: 4.3.5-3
-        libelle: Mise au point
+        elements:
+        - Mise au point
         niveaux:
           I2D: 2
+        commentaire: Débogage (pas à pas, point d’arrêt, etc.) Intégration et fusion de différents programmes en un programme unique.
 - code: '5'
   libelle: Solutions constructives
   chapitres:
@@ -937,12 +1209,15 @@ connaissances:
     libelle: Constituants des ossatures et enveloppes
     sections:
     - code: 5.1.1
-      libelle: Enveloppes des produits
+      libelle: Enveloppe des produits
       items:
       - cle: 5.1.1-1
-        libelle: Les façades rideaux, les enveloppes en construction bois, les façades mur en béton.
+        elements:
+        - Façades mur-rideau, enveloppes construction bois, acier, béton.
         niveaux:
           IT: 2
+        liens_sciences: 'PC : les énergies.'
+        commentaire: Il s’agit de choisir un constituant en fonction de ses propriétés et de définir ses caractéristiques (géométriques, mécaniques ou énergétiques, etc.) pour répondre à une exigence.
   - code: '5.2'
     libelle: Constituants de puissance
     sections:
@@ -950,41 +1225,56 @@ connaissances:
       libelle: Convertisseurs, adaptateurs et modulateurs de puissance
       items:
       - cle: 5.2.1-1
-        libelle: Convertisseurs. Modulateurs de puissance. Adaptateurs de puissance.
+        elements:
+        - Convertisseurs.
+        - Modulateurs de puissance.
+        - Adaptateurs de puissance.
         niveaux:
           IT: 2
+        liens_sciences: 'PC : Les énergies.'
+        commentaire: Porter attention aux grandeurs efforts/flux et aux caractéristiques de transfert des constituants, en privilégiant l’utilisation de formulaires et d’abaques. Il convient d’insister sur la complémentarité entre modulation et conversion d’énergie permettant de s’adapter aux caractéristiques de la charge et au sens de transfert de l’énergie (réversibilité). Sont entendus sous le terme « convertisseur » les ventilateurs, pompes, compresseurs, moteurs électriques, vérins, vannes, panneaux solaires, modules Peltier, éclairage, etc. Sont entendus sous l’expression « modulateur de puissance » les interfaces de puissance, variateurs de vitesse, de luminosité, etc. Sont entendus sous l’expression « adaptateur de puissance » les réducteurs, transformateurs électriques parfaits et échangeurs thermiques.
     - code: 5.2.3
       libelle: Transmetteurs des mouvements
       items:
       - cle: 5.2.3-1
-        libelle: 'Organes mécaniques de transmission et d’adaptation de puissance : réducteurs ; transmission par lien flexible ; accouplements.'
+        elements:
+        - 'Organes mécaniques de transmission et d’adaptation de puissance : - réducteurs ; - transmission par lien flexible ; - accouplements.'
         niveaux:
           IT: 2
+        liens_sciences: 'PC : énergie mécanique'
+        commentaire: Se limiter aux principales caractéristiques et performances, notamment environnementales et énergétiques, des technologies présentées.
       - cle: 5.2.3-3
-        libelle: Guidage en translation et en rotation
+        elements:
+        - Guidage en translation et en rotation.
         niveaux:
           I2D: 2
       - cle: 5.2.3-4
-        libelle: Liaison complète démontable et non démontable.
+        elements:
+        - Liaison complète démontable et non démontable.
         niveaux:
           I2D: 2
   - code: '5.3'
-    libelle: Constituants de l'information
+    libelle: Constituants de l’information
     sections:
     - code: 5.3.1
       libelle: Capteurs, conditionneurs
       items:
       - cle: 5.3.1-1
-        libelle: Capteurs analogiques. Capteurs numériques, détecteurs
+        elements:
+        - Capteurs analogiques.
+        - Capteurs numériques, détecteurs.
         niveaux:
           IT: 2
+        commentaire: Se limiter à caractériser les capteurs par leurs relations d’entrée/sortie.
     - code: 5.3.2
-      libelle: Constituants d'IHM
+      libelle: Constituants d’IHM
       items:
       - cle: 5.3.2-1
-        libelle: Constituants sonores, visuels, tactiles
+        elements:
+        - Constituants sonores, visuels, tactiles.
         niveaux:
           IT: 2
+        commentaire: Afficheur, clavier, écran, etc.
 - code: '6'
   libelle: Prototypage et expérimentations
   chapitres:
@@ -995,9 +1285,11 @@ connaissances:
       libelle: null
       items:
       - cle: 6.1-1
-        libelle: Prototypage de pièces et de la chaine d’information.
+        elements:
+        - Prototypage de pièces et de la chaîne d’information.
         niveaux:
           IT: 2
+        commentaire: Les activités pratiques de prototypage rapide relèvent des activités classiques d’un fablab. La chaîne numérique est complète et continue.
   - code: '6.2'
     libelle: Expérimentations et essais
     sections:
@@ -1005,32 +1297,48 @@ connaissances:
       libelle: null
       items:
       - cle: 6.2-1
-        libelle: Protocole d’essai - Sécurité de mise en œuvre
+        elements:
+        - Protocole d’essai.
+        - Sécurité de mise en œuvre.
         niveaux:
           I2D: 3
+        liens_sciences: 'PC : mesures et incertitudes PC : l’énergie électrique'
+        commentaire: La nécessité d’une démarche raisonnée, progressive, organisée en fonction de l’objectif recherché est expliquée. La nécessité de procédures de mise en œuvre en sécurité est expliquée vis-à-vis des risques rencontrés.
       - cle: 6.2-3
-        libelle: Expérimentation sur les matériaux et sur les structures.
+        elements:
+        - Expérimentation sur les matériaux et sur les structures.
         niveaux:
           I2D: 2
+        liens_sciences: 'PC : organisation de la matière, propriétés des matériaux'
+        commentaire: 'Les expérimentations seront réalisées sur des : - éprouvettes (traction, compression, flexion simple), afin de valider une forme, une répartition de matière ou une caractéristique d’un matériau (y compris composite) ; - des maquettes de solutions techniques à échelle réduite, réelle ou in situ pour déterminer l’influence d’un paramètre par comparaison ou valider la solution.'
       - cle: 6.2-4
-        libelle: Expérimentations de constituants de la chaine de puissance.
+        elements:
+        - Expérimentations de constituants de la chaîne de puissance.
         niveaux:
           I2D: 2
+        commentaire: L’expérimentation porte sur la mise en œuvre de constituants standard du commerce pour en vérifier les caractéristiques externes.
       - cle: 6.2-5
-        libelle: Expérimentations de constituants de la chaine d’information.
+        elements:
+        - Expérimentations de constituants de la chaîne d’information.
         niveaux:
           I2D: 2
+        commentaire: L’expérimentation porte sur la mise en œuvre de constituants standard du commerce pour en vérifier les fonctionnalités.
   - code: '6.3'
-    libelle: Vérification, validation et qualification d'un produit
+    libelle: Vérification, validation et qualification du prototype d’un produit
     sections:
     - code: '6.3'
       libelle: null
       items:
       - cle: 6.3-1
-        libelle: Intégration des éléments prototypés du produit.
+        elements:
+        - Intégration des éléments prototypés du produit.
         niveaux:
           IT: 2
+        commentaire: Vérifier la conformité aux spécifications fonctionnelles nécessaires à l’intégration des éléments prototypés en un produit avant assemblage.
       - cle: 6.3-2
-        libelle: Mesure et validation de performances
+        elements:
+        - Mesure et validation de performances.
         niveaux:
           IT: 2
+        liens_sciences: 'PC : mesures et incertitudes. Mathématiques : statistiques et probabilités'
+        commentaire: Ces activités s’effectuent dans le cadre des projets, sur des dispositifs expérimentaux et instrumentés liés aux supports étudiés. Elles permettent de faire apparaître les écarts entre les résultats de simulation et le comportement réel d’un produit.
