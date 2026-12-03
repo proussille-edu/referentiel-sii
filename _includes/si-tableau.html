@@ -1,0 +1,13 @@
+{%- comment -%}Tableau d’une partie du programme de SI. include.p = partie ; include.classe = '1e', 'Tale' ou vide (tout).{%- endcomment -%}
+{%- assign p = include.p -%}{%- assign cl = include.classe -%}
+<table>
+<thead><tr><th style="width:42%">Compétences développées</th><th>Connaissances associées</th><th style="width:4.5rem">Classe</th></tr></thead>
+<tbody>
+{% for l in p.lignes %}{% if cl == nil or cl == '' or l.classes contains cl %}
+<tr data-filtre id="{{ l.ligne }}">
+<td>{% for c in l.competences %}{% if cl == nil or cl == '' or c.classe == nil or c.classe == cl %}<div id="{{ c.cle }}"><span class="code">{{ c.cle }}</span> {{ c.libelle }}{% if c.classe %} <small class="niv">({% include si-classe.html c=c.classe %})</small>{% endif %}</div>{% endif %}{% endfor %}</td>
+<td><ul class="si-conn">{% for k in l.connaissances %}{% if cl == nil or cl == '' or k.classe == nil or k.classe == cl %}<li>{{ k.libelle }}{% if k.classe %} <small class="niv">({% include si-classe.html c=k.classe %})</small>{% endif %}</li>{% endif %}{% endfor %}</ul>{% if l.note %}<span class="source">{{ l.note }}</span>{% endif %}</td>
+<td class="niv">{% if cl and cl != '' %}{% include si-classe.html c=cl %}{% elsif l.classe %}{% include si-classe.html c=l.classe %}{% else %}{% for x in l.classes %}{% include si-classe.html c=x %}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endif %}</td>
+</tr>
+{% endif %}{% endfor %}
+</tbody></table>
