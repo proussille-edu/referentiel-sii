@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /referentiel.json
+---
+{{ site.data.referentiel | jsonify }}

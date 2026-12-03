@@ -1,0 +1,7 @@
+{%- assign st = include.st -%}
+{% if st.connaissances %}<details{% if include.ouvert %} open{% endif %}><summary>Connaissances</summary>{% include liste.html items=st.connaissances %}</details>{% endif %}
+{% if st.connaissances_remobiliser %}<details{% if include.ouvert %} open{% endif %}><summary>Connaissances des deux autres thèmes à remobiliser</summary>{% include liste.html items=st.connaissances_remobiliser %}</details>{% endif %}
+{% if st.connaissances_remobiliser_texte %}<details{% if include.ouvert %} open{% endif %}><summary>Connaissances des deux autres thèmes à remobiliser</summary><p>{{ st.connaissances_remobiliser_texte }}</p></details>{% endif %}
+{% if st.crcn %}<details><summary>Liens avec le CRCN</summary>{% include liste.html items=st.crcn %}</details>{% endif %}
+{% if st.disciplines %}<details><summary>Liens avec d’autres disciplines</summary>{% include liste.html items=st.disciplines %}</details>{% endif %}
+{% if st.note %}<p class="note">Note : {{ st.note }}</p>{% endif %}

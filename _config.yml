@@ -1,0 +1,10 @@
+title: Référentiel Technologie cycle 4
+description: Programme de technologie du cycle 4 (BO n° 9 du 29 février 2024), repères 5e, 4e, 3e et connaissances associées.
+lang: fr
+baseurl: "/referentiel-technologie"
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

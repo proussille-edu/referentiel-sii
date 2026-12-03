@@ -1,0 +1,2 @@
+{%- comment -%} include.items : liste d'objets {texte, details} {%- endcomment -%}
+<ul>{% for c in include.items %}<li>{{ c.texte }}{% if c.details %}<ul>{% for d in c.details %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}</li>{% endfor %}</ul>
