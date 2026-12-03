@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /college/referentiel.json
+---
+{{ site.data.college.cycle4 | jsonify }}

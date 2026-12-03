@@ -39,3 +39,4 @@ mark{background:var(--mark);color:inherit}
 .carte strong{font-size:1.4rem;display:block}
 @media (max-width:700px){.grille thead{display:none}.grille tr,.grille td{display:block;width:100%}.grille td::before{content:attr(data-niveau);display:block;font-weight:700;color:var(--muted)}}
 [id]{scroll-margin-top:5rem}
+header.site nav.sous{flex-basis:100%;border-top:1px solid var(--line);padding-top:.4rem}

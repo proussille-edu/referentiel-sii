@@ -8,24 +8,32 @@
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
+{%- assign est_college = false -%}{%- if page.url contains '/college/' -%}{%- assign est_college = true -%}{%- endif -%}
 <header class="site">
-  <a class="brand" href="{{ '/' | relative_url }}">Référentiel Techno · cycle 4</a>
+  <a class="brand" href="{{ '/' | relative_url }}">Référentiel SII</a>
   <nav>
-    <a href="{{ '/5e/' | relative_url }}"{% if page.niveau == '5e' %} aria-current="page"{% endif %}>5e</a>
-    <a href="{{ '/4e/' | relative_url }}"{% if page.niveau == '4e' %} aria-current="page"{% endif %}>4e</a>
-    <a href="{{ '/3e/' | relative_url }}"{% if page.niveau == '3e' %} aria-current="page"{% endif %}>3e</a>
-    <a href="{{ '/programme/' | relative_url }}">Programme</a>
-    <a href="{{ '/preambule/' | relative_url }}">Préambule</a>
+    <a href="{{ '/college/' | relative_url }}"{% if est_college %} aria-current="page"{% endif %}>Collège</a>
   </nav>
+  {% if est_college %}<nav class="sous">
+    <a href="{{ '/college/5e/' | relative_url }}"{% if page.niveau == '5e' %} aria-current="page"{% endif %}>5e</a>
+    <a href="{{ '/college/4e/' | relative_url }}"{% if page.niveau == '4e' %} aria-current="page"{% endif %}>4e</a>
+    <a href="{{ '/college/3e/' | relative_url }}"{% if page.niveau == '3e' %} aria-current="page"{% endif %}>3e</a>
+    <a href="{{ '/college/programme/' | relative_url }}">Programme</a>
+    <a href="{{ '/college/preambule/' | relative_url }}">Préambule</a>
+  </nav>{% endif %}
 </header>
 <main>
 {{ content }}
 </main>
 <footer>
-  Source : {{ site.data.referentiel.source.texte }} ·
-  <a href="{{ site.data.referentiel.source.url_annexe }}">annexe officielle (PDF)</a> ·
-  vérifié le {{ site.data.referentiel.source.verifie_le }} ·
-  <a href="{{ '/referentiel.json' | relative_url }}">données JSON</a>
+{% if est_college %}
+  Source : {{ site.data.college.cycle4.source.texte }} ·
+  <a href="{{ site.data.college.cycle4.source.url_annexe }}">annexe officielle (PDF)</a> ·
+  vérifié le {{ site.data.college.cycle4.source.verifie_le }} ·
+  <a href="{{ '/college/referentiel.json' | relative_url }}">données JSON</a>
+{% else %}
+  Référentiels des programmes officiels de technologie (collège) et de sciences de l’ingénieur (lycée).
+{% endif %}
 </footer>
 {% if page.recherche %}<script src="{{ '/assets/recherche.js' | relative_url }}"></script>{% endif %}
 </body>
