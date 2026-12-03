@@ -14,7 +14,7 @@ recherche: true
 <input class="recherche" type="search" placeholder="Filtrer : mot, code (CO5.5), connaissance (2.4)…" aria-label="Filtrer">
 
 <h2>Compétences</h2>
-<p class="note">Intensité (BO) : <strong>X</strong> {{ d.intensite.X }} ; <strong>XX</strong> {{ d.intensite.XX }}.</p>
+<p class="note">Intensité, texte du BO : « {{ d.intensite.texte }} »</p>
 {% for o in d.objectifs %}
 <section class="theme lycee" data-groupe>
 <h3><span class="tag">{{ o.code }}</span> {{ o.libelle }}</h3>

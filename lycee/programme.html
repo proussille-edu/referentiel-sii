@@ -6,7 +6,7 @@ recherche: true
 ---
 {%- assign d = site.data.lycee.sti2d -%}
 <h1>Programme STI2D complet · 1re et terminale</h1>
-<p class="note">Intensité (BO) : <strong>X</strong> {{ d.intensite.X }} ; <strong>XX</strong> {{ d.intensite.XX }}.</p>
+<p class="note">Intensité, texte du BO : « {{ d.intensite.texte }} »</p>
 <p>Les compétences avec leur intensité dans chaque enseignement (et leurs déclinaisons par enseignement spécifique de terminale), puis toutes les connaissances avec leur niveau taxonomique : IT et I2D en première ; en terminale, niveau commun aux quatre enseignements spécifiques (colonne 2I2D) ou propre à AC, ITEC, EE, SIN.</p>
 {% include lycee-statut.html %}
 <input class="recherche" type="search" placeholder="Filtrer : mot, code, connaissance…" aria-label="Filtrer le programme">
