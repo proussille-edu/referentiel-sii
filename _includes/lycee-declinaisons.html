@@ -1,0 +1,4 @@
+{%- comment -%} include.c : compétence ; include.spe : code de spécialité (AC, EE, ITEC, SIN) ou vide pour toutes {%- endcomment -%}
+{% for x in include.c.declinaisons %}{% if include.spe == nil or include.spe == '' or x.specialite == include.spe %}
+<tr data-filtre id="{{ x.cle }}" class="declinaison"><td class="code">{{ x.cle }}</td><td><span class="tag">{{ x.code }}</span> {{ x.libelle }}</td>{{ include.cols }}<td>{% for k in x.connaissances %}<a class="code" href="{{ '/lycee/programme/' | relative_url }}#k-{{ k | replace: '-', '.' }}">{{ k }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
+{% endif %}{% endfor %}

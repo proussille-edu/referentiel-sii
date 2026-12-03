@@ -13,7 +13,30 @@ enseignements:
 - code: 2I2D
   libelle: Ingénierie, innovation et développement durable
   classe: Terminale
-  hors_perimetre: true
+- code: AC
+  libelle: architecture et construction
+  classe: Terminale
+  specialite_de: 2I2D
+- code: EE
+  libelle: énergie et environnement
+  classe: Terminale
+  specialite_de: 2I2D
+- code: ITEC
+  libelle: innovation technologique et éco-conception
+  classe: Terminale
+  specialite_de: 2I2D
+- code: SIN
+  libelle: système d’information et numérique
+  classe: Terminale
+  specialite_de: 2I2D
+ordre_niveaux:
+- IT
+- I2D
+- 2I2D
+- AC
+- ITEC
+- EE
+- SIN
 intensite:
   X: compétence partiellement mobilisée
   XX: compétence totalement mobilisée et évaluée en priorité
@@ -288,7 +311,85 @@ objectifs:
     intensite:
       2I2D: XX
     connaissances: []
-    note: Compétence déclinée dans le BO par enseignement spécifique de terminale (AC, EE, ITEC, SIN) ; déclinaisons non reprises ici.
+    declinaisons:
+    - code: AC1
+      cle: STI2D-CO5.8-AC1
+      specialite: AC
+      libelle: Proposer et choisir des solutions constructives répondant aux contraintes et attentes d’une construction.
+      connaissances:
+      - 1-1
+      - 1-5
+      - 3-2
+      - '4'
+      - 5-1
+      - 6-2
+    - code: AC2
+      cle: STI2D-CO5.8-AC2
+      specialite: AC
+      libelle: Proposer et choisir des procédés de mise en œuvre d’un projet de construction et organiser les modalités de sa réalisation.
+      connaissances:
+      - 1-1
+      - 5-1
+      - 6-2
+    - code: EE1
+      cle: STI2D-CO5.8-EE1
+      specialite: EE
+      libelle: Définir (ou modifier) la structure, les choix de constituants, les paramètres de fonctionnement d’une chaîne d’énergie afin de répondre à un cahier des charges ou à son évolution.
+      connaissances:
+      - 1-5
+      - 3-3
+      - '4'
+      - 5-1
+      - 5-2
+      - 6-2
+    - code: EE2
+      cle: STI2D-CO5.8-EE2
+      specialite: EE
+      libelle: Définir (ou modifier), paramétrer et programmer le système de gestion d’une chaîne d’énergie afin de répondre à un cahier des charges et d’améliorer la performance énergétique.
+      connaissances:
+      - 3-4
+      - '4'
+      - 5-3
+      - 6-2
+    - code: ITEC1
+      cle: STI2D-CO5.8-ITEC1
+      specialite: ITEC
+      libelle: Définir à l’aide d’un modeleur numérique, les formes et dimensions d’une pièce d’un produit à partir des contraintes fonctionnelles, de son procédé de réalisation et de son matériau.
+      connaissances:
+      - 3-2
+      - '4'
+      - 5-2
+      - 6-1
+      - 6-2
+    - code: ITEC2
+      cle: STI2D-CO5.8-ITEC2
+      specialite: ITEC
+      libelle: Définir, à l’aide d’un modeleur numérique, les modifications d’un sous-ensemble mécanique à partir des contraintes fonctionnelles.
+      connaissances:
+      - 1-5
+      - 3-2
+      - '4'
+      - 5-2
+    - code: SIN1
+      cle: STI2D-CO5.8-SIN1
+      specialite: SIN
+      libelle: Proposer/choisir l’architecture d’une solution logicielle et matérielle au regard de la définition d’un produit.
+      connaissances:
+      - 1-5
+      - 3-4
+      - '4'
+      - 5-3
+      - 6-2
+    - code: SIN2
+      cle: STI2D-CO5.8-SIN2
+      specialite: SIN
+      libelle: Rechercher et écrire l’algorithme de fonctionnement puis programmer la réponse logicielle relative au traitement d’une problématique posée.
+      connaissances:
+      - 1-2
+      - '4'
+      - 5-3
+      - 6-1
+      - 6-2
 - code: O6
   dimension: Dimension scientifique et technique
   libelle: Préparer une simulation et exploiter les résultats pour prédire un fonctionnement, valider une performance ou une solution.
@@ -340,7 +441,68 @@ objectifs:
     intensite:
       2I2D: XX
     connaissances: []
-    note: Compétence déclinée dans le BO par enseignement spécifique de terminale (AC, EE, ITEC, SIN) ; déclinaisons non reprises ici.
+    declinaisons:
+    - code: AC1
+      cle: STI2D-CO6.5-AC1
+      specialite: AC
+      libelle: Simulation d’un usage ou d’un comportement structurel, thermique, acoustique, etc. de tout ou partie d’une construction.
+      connaissances:
+      - 3-1
+      - 3-2
+      - 4-1
+      - 5-1
+    - code: AC2
+      cle: STI2D-CO6.5-AC2
+      specialite: AC
+      libelle: Simulation de procédés pour valider un moyen de réalisation.
+      connaissances:
+      - 3-1
+      - 3-2
+    - code: EE1
+      cle: STI2D-CO6.5-EE1
+      specialite: EE
+      libelle: Simulation énergétique (électrique, mécanique, thermique, lumineuse, etc.) de tout ou partie d’un produit connaissant les caractéristiques utiles et les paramètres externes et internes.
+      connaissances:
+      - 3-1
+      - 3-2
+      - 3-3
+      - 5-2
+    - code: EE2
+      cle: STI2D-CO6.5-EE2
+      specialite: EE
+      libelle: Simulation de la gestion de la chaîne de puissance.
+      connaissances:
+      - 3-1
+      - 3-3
+      - 3-4
+      - 5-3
+    - code: ITEC1
+      cle: STI2D-CO6.5-ITEC1
+      specialite: ITEC
+      libelle: Simulation mécanique pour obtenir les caractéristiques d'une loi d'entrée/sortie d'un sous-ensemble mécanique ou observer le comportement sous charges d’un assemblage.
+      connaissances:
+      - 3-1
+      - 3-2
+      - 3-3
+      - 4-1
+      - 5-1
+    - code: ITEC2
+      cle: STI2D-CO6.5-ITEC2
+      specialite: ITEC
+      libelle: Simulation de procédés pour valider les formes et dimensions d’une pièce.
+      connaissances:
+      - 3-1
+      - 3-2
+      - 4-1
+      - 4-3
+    - code: SIN1
+      cle: STI2D-CO6.5-SIN1
+      specialite: SIN
+      libelle: Simulation d’un comportement informationnel faisant intervenir un ou plusieurs constituants matériels et/ou traitements logiciels simples d’une chaîne d’information.
+      connaissances:
+      - 3-1
+      - 3-4
+      - 5-3
 - code: O7
   dimension: Dimension d’ingénierie design
   libelle: Expérimenter et réaliser des prototypes ou des maquettes.
@@ -376,8 +538,72 @@ objectifs:
     intensite:
       2I2D: XX
     connaissances: []
-    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.3.
+    declinaisons:
+    - code: AC1
+      cle: STI2D-CO7.6-AC1
+      specialite: AC
+      libelle: Sur des ouvrages ou des maquettes physiques simplifiées et instrumentées pour étudier l’usage ou le comportement d’un ouvrage réel ou celui d’éléments constitutifs et valider des choix techniques.
+      connaissances:
+      - 3-2
+      - 5-1
+      - 6-2
+      - 6-3
+    - code: EE1
+      cle: STI2D-CO7.6-EE1
+      specialite: EE
+      libelle: Des procédés de stockage, de production, de transformation, de récupération d’énergie pour aider à la conception d’une chaîne de puissance.
+      connaissances:
+      - 2-1
+      - 3-3
+      - 5-2
+      - 6-2
+      - 6-3
+    - code: EE2
+      cle: STI2D-CO7.6-EE2
+      specialite: EE
+      libelle: Tout ou partie d'une chaîne de puissance associée à son système de gestion dans l’objectif d'en relever les performances énergétiques et d’en optimiser le fonctionnement.
+      connaissances:
+      - 2-1
+      - 2-3
+      - 3-3
+      - 5-2
+      - 5-3
+      - 6-2
+      - 6-3
+    - code: ITEC1
+      cle: STI2D-CO7.6-ITEC1
+      specialite: ITEC
+      libelle: Des procédés de réalisation pour caractériser les paramètres de transformation de la matière et leurs conséquences sur la définition et l’obtention de pièces.
+      connaissances:
+      - 6-1
+      - 6-2
+    - code: ITEC2
+      cle: STI2D-CO7.6-ITEC2
+      specialite: ITEC
+      libelle: Mesurer des performances d’un constituant ou d’un sous-ensemble d’un produit.
+      connaissances:
+      - 3-2
+      - 3-3
+      - 6-2
+      - 6-3
+    - code: SIN1
+      cle: STI2D-CO7.6-SIN1
+      specialite: SIN
+      libelle: Des moyens matériels d’acquisition, de traitement, de stockage et de restitution de l’information pour aider à la conception d’une chaîne d’information.
+      connaissances:
+      - 3-4
+      - 5-3
+      - 6-1
+      - 6-2
+    - code: SIN2
+      cle: STI2D-CO7.6-SIN2
+      specialite: SIN
+      libelle: Des architectures matérielles et logicielles en réponse à une problématique posée.
+      connaissances:
+      - 3-4
+      - '6'
     alias: CO7.3
+    note: Code du tableau du BO. Les indications de lecture du BO (et de nombreux documents académiques) numérotent cette compétence CO7.3.
 connaissances:
 - code: '1'
   libelle: Principes de conception des produits et développement durable
@@ -394,6 +620,7 @@ connaissances:
         - Animation d’une équipe projet.
         niveaux:
           IT: 2
+          AC: 3
         commentaire: L’importance et le rôle des différents acteurs sont décrits par le filtre d’une démarche de projet qui permet de présenter les principes de droit, de réglementation, de contrôle et de normalisation.
       - cle: 1.1.1-2
         elements:
@@ -401,6 +628,7 @@ connaissances:
         - Principes d’organisation et planification d’un projet (développement séquentiel, découpage du projet en fonctions élémentaires ou en phases, phases de réalisation).
         niveaux:
           IT: 2
+          AC: 3
         commentaire: Utiliser les outils adaptés pour planifier un projet (diagramme de Gantt, chemin critique, réunions de projet). Ces connaissances sont à aborder lors d’une étude de cas pour des produits relevant du domaine de la construction.
       - cle: 1.1.1-3
         elements:
@@ -414,6 +642,7 @@ connaissances:
         - Contexte réglementaire des projets.
         niveaux:
           IT: 2
+          AC: 3
         commentaire: Mise en situation du projet dans son contexte et adaptation des solutions constructives en fonction des réglementations en vigueur.
     - code: 1.1.2
       libelle: Communication technique
@@ -423,7 +652,14 @@ connaissances:
         - Cartes mentales, représentations numériques, diagrammes SysML pertinents, prototype et maquette, croquis et schémas non normalisés, organigrammes.
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: Il s’agit de savoir choisir et utiliser un outil de communication technique en fonction du contenu à transmettre et de l’interlocuteur auquel on s’adresse.
+      - cle: 1.1.2-2
+        elements:
+        - Outils de partage et d'organisation du travail collaboratif (cloud, PLM, BIM).
+        niveaux:
+          2I2D: 2
+        commentaire: Il s’agit principalement d’utiliser ces outils lors des projets collaboratifs.
     - code: 1.1.3
       libelle: Approche design et architecturale des produits
       items:
@@ -469,6 +705,7 @@ connaissances:
         - Approche système (environnement, frontières, système d’intérêt, points de vue).
         niveaux:
           IT: 2
+          2I2D: 3
     - code: 1.2.2
       libelle: Ingénierie système
       items:
@@ -489,6 +726,7 @@ connaissances:
         - 'Analyse du besoin : besoin initial, mission principale, contexte, cas d’utilisations, scénarios d’utilisation, besoins des parties prenantes.'
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: À la lecture d’un cahier des charges, l’élève doit savoir extraire les informations pertinentes décrites en langage SysML. En projet de construction, l’analyse du besoin peut faire appel à d’autres outils complémentaires.
       - cle: 1.2.2-4
         elements:
@@ -497,12 +735,14 @@ connaissances:
         - Fonctionnalités, structure physique, flux internes/externes.
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: 'Les grands principes sont évoqués en démarche de projet. Le but recherché est : - d’amener l’élève en phase de spécification à apporter ses propres concepts opérationnels ou architecturaux, tout en restant dans le domaine du problème, afin de définir les exigences systèmes issues des besoins ; - d’amener l’élève en phase de conception à proposer sa propre architecture fonctionnelle et structurelle, satisfaisant et validant les exigences systèmes, définies préalablement.'
       - cle: 1.2.2-5
         elements:
         - 'IVVQ : intégration, vérification, validation, qualification.'
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: 'Les grands principes sont là aussi évoqués en démarche de projet : - l’intégration (entendue « sur site d’exploitation ») quand elle est possible est évoquée ; - l’accent est mis sur les outils de vérification et de validation ; - la qualification étant la mesure de performance une fois le système produit, le savoir-faire inhérent relève du domaine expérimental.'
   - code: '1.3'
     libelle: Compétitivité des produits
@@ -608,12 +848,16 @@ connaissances:
         - 'Impacts environnementaux associés au cycle de vie du produit : - conception (optimisation des masses et des assemblages) ; - contraintes d’industrialisation, de réalisation, d’utilisation (minimisation et valorisation des pertes et des rejets) et de fin de vie.'
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
+          EE: 3
         commentaire: Approche comparative sur des cas d’optimisation. Ce concept est abordé à l’occasion d’études de dossiers techniques globales portant sur les différents champs technologiques.
       - cle: 1.5.3-3
         elements:
         - Efficacité énergétique d’un produit.
         niveaux:
           I2D: 2
+          EE: 3
         commentaire: Minimisation de la consommation énergétique. Apport de la chaîne d’information associée à la commande pour améliorer l’efficacité globale d’un produit.
 - code: '2'
   libelle: Approche fonctionnelle et structurelle des produits
@@ -631,6 +875,7 @@ connaissances:
         - Principes de caractérisation des flux, unités, calcul.
         niveaux:
           I2D: 2
+          2I2D: 3
         liens_sciences: 'PC : énergie interne'
         commentaire: Différencier et identifier sur un produit les principaux flux (déplacement, transfert) et principaux stocks (accumulation). Caractériser les flux liés à la circulation ou au transfert de la matière, de l’énergie et de l’information (débit surfacique, volumique, flux lumineux, thermique, courant électrique, etc.).
       - cle: 2.1-2
@@ -638,12 +883,17 @@ connaissances:
         - Diagrammes de blocs internes IBD (Internal Block Diagram) SysML.
         niveaux:
           I2D: 2
+          ITEC: 3
+          EE: 3
+          SIN: 3
         commentaire: Ces diagrammes sont abordés en lecture, et en modification partielle sur des diagrammes simples. Il est également possible d’utiliser des représentations simplifiées des chaînes d’énergie ou d’information (dans le contexte de l’optimisation de la gestion d’énergie) adaptées à une partie du produit étudié.
       - cle: 2.1-3
         elements:
         - Diagrammes de SANKEY (représentation qualitative et quantitative des flux de matière, énergie et information).
         niveaux:
           I2D: 2
+          AC: 3
+          EE: 3
         commentaire: Analyse des flux MEI (Matière, Énergie, Information) d’un produit, sur des diagrammes fournis. Création ou modification de diagrammes simples. Analyse globale des flux du produit (bilan énergétique, bilan d’approvisionnement en matière ou fluides, etc.).
   - code: '2.2'
     libelle: Approche fonctionnelle et structurelle des ossatures et des enveloppes
@@ -658,6 +908,8 @@ connaissances:
         - Caractéristiques, niveaux de performance.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         liens_sciences: 'PC : organisation de la matière, propriétés des matériaux PC : les ondes sonores'
         commentaire: Le terme « enveloppe » désigne les enveloppes rigides ou non rigides, les revêtements extérieurs ou intérieurs des constructions, carters, carénages, coques et boîtiers des produits. Il s’agit ici d’étudier différents types d’enveloppes, d’identifier, comparer, caractériser les fonctions assurées.
     - code: 2.2.2
@@ -669,7 +921,18 @@ connaissances:
         - Principales caractéristiques des ossatures.
         niveaux:
           I2D: 2
+          AC: 3
         commentaire: 'Il s’agit : - d’analyser leurs principales caractéristiques géométriques, mécaniques, technologiques ; - de reconnaître des sous-ensembles élémentaires des structures courantes à partir de leurs caractéristiques principales, et de relier ces caractéristiques aux fonctions des composants dans l’ossature. En AC, il convient d’insister sur la continuité mécanique sur la transmission des sollicitations et leurs effets (phénomène de redistribution). Application dans les composants d’une poutre continue.'
+    - code: 2.2.3
+      libelle: Typologie des assemblages
+      items:
+      - cle: 2.2.3-1
+        elements:
+        - Principaux assemblages fixes et démontables.
+        niveaux:
+          AC: 3
+          ITEC: 3
+        commentaire: Il s’agit de différencier les assemblages selon leur fonction (montage, démontage, fixation ou scellement définitif).
   - code: '2.3'
     libelle: Approche fonctionnelle et structurelle des chaînes de puissance
     sections:
@@ -684,6 +947,8 @@ connaissances:
         - Représentation graphique d’une chaîne de puissance.
         niveaux:
           I2D: 2
+          ITEC: 3
+          EE: 3
         liens_sciences: 'PC : énergie interne PC : l’énergie électrique PC : énergie mécanique'
         commentaire: Est entendu ici par l’expression « chaîne de puissance » l’ensemble des fonctions dédiées spécifiquement aux énergies de toutes natures. La représentation graphique d’une chaîne de puissance est réalisée par des schémas blocs. L’approche limite à la caractérisation externe des fonctions. Il convient d’insister sur les organisations très variées dans lesquelles ces fonctions peuvent s’organiser ou s’enchaîner, notamment dans le cas où l’on utilise une représentation simplifiée de chaîne de puissance.
     - code: 2.3.2
@@ -714,6 +979,7 @@ connaissances:
         - Types de modulation électrique commandée (AC/AC, AC/DC, DC/AC, DC/DC).
         niveaux:
           I2D: 2
+          EE: 3
         liens_sciences: 'PC : l’énergie électrique'
         commentaire: Il s’agit de connaître les types de modulation de puissance (tout ou rien (TOR) ou progressive) habituels et les grands principes mis en œuvre sans aborder le détail de la structure utilisée.
     - code: 2.3.5
@@ -724,6 +990,7 @@ connaissances:
         - 'Types d’adaptation : électrique non commandée (AC/AC, AC/DC, DC/AC, DC/DC).'
         niveaux:
           I2D: 2
+          EE: 3
         liens_sciences: 'PC : l’énergie électrique'
         commentaire: Il s’agit de connaître les types d’adaptation de puissance habituels et les grands principes mis en œuvre (sans aborder le détail de la structure utilisée). Il s’agit également d’expliquer que l’adaptation porte soit sur la forme, soit sur les grandeurs flux ou effort.
     - code: 2.3.6
@@ -736,6 +1003,8 @@ connaissances:
         - Schéma cinématique, schéma cinématique minimal.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         liens_sciences: 'PC : energie mécanique'
         commentaire: Reconnaître et choisir les représentations des liaisons élémentaires. Produire ou modifier un schéma cinématique d’un système simple et plan (3 ou 4 liaisons élémentaires parfaites maximum). Décoder et compléter des schémas cinématiques de mécanismes et également de structures porteuses planes immobiles.
   - code: '2.4'
@@ -752,6 +1021,8 @@ connaissances:
         - Représentation graphique d’une chaîne d’information.
         niveaux:
           I2D: 2
+          EE: 3
+          SIN: 3
         liens_sciences: 'PC : introduction à la notion d’onde.'
         commentaire: La représentation graphique d’une chaîne d’information est réalisée par des schémas blocs. Se limiter à la caractérisation externe des fonctions. Insister sur les organisations très variées dans lesquelles ces fonctions peuvent s’organiser ou s’enchaîner, notamment dans le cas où est utilisée une représentation simplifiée des chaînes d’information.
     - code: 2.4.2
@@ -762,6 +1033,7 @@ connaissances:
         - Acquisition d’une grandeur physique (principe, démarches et méthodes, notions requises).
         niveaux:
           I2D: 2
+          SIN: 3
         liens_sciences: 'PC : mesures et incertitudes.'
         commentaire: 'Prélèvement de l’information (grandeurs physiques, états logiques, valeurs numériques) depuis le produit, son environnement ou l’IHM (Interface Homme Machine). Grandeurs mesurées et grandeurs d’influence ; signal restitué. Caractéristiques utiles : étendue de mesure, résolution, sensibilité, précision, fonction de transfert et linéarité. Choix d’un dispositif d’acquisition adapté à un objectif donné.'
       - cle: 2.4.2-2
@@ -769,12 +1041,14 @@ connaissances:
         - Conditionnement d’une grandeur électrique (mise en forme, amplification, filtrage).
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: La notion de filtrage est étudiée dans le cadre d’un filtre passe-bas du premier ordre, servant à lisser une information sur amplitude ou à atténuer le bruit parasite. Seul le niveau fonctionnel de l’amplification est abordé, la fonction est réalisée par des circuits intégrés spécialisés.
       - cle: 2.4.2-3
         elements:
         - Conversion Analogique/Numérique (CAN).
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'CAN : caractéristiques utiles à leur mise en œuvre (grandeur d’entrée, grandeur de sortie, caractéristique de transfert, Nombre de bits, résolution, quantum, valeur pleine échelle). La structure interne des CAN n’est pas développée.'
     - code: 2.4.3
       libelle: Codage et traitement de l’information
@@ -784,12 +1058,15 @@ connaissances:
         - 'Encodage de l’information : binaire, hexadécimal, ASCII.'
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Identification du type de codage. En première se limiter aux règles de numération et aux changements de base binaire/décimal et décimal/binaire.
       - cle: 2.4.3-2
         elements:
         - Algorithmique.
         niveaux:
           I2D: 2
+          EE: 3
+          SIN: 3
         liens_sciences: 'Mathématiques : algorithmique et programmation'
         commentaire: Structures conditionnelles, itératives. Utilisation de variables (type, taille, etc.). Appel de procédures/sous-programme.
       - cle: 2.4.3-3
@@ -797,7 +1074,14 @@ connaissances:
         - Traitement numérique.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Le traitement numérique est limité aux opérateurs arithmétiques. Les effets de bords liés à la taille des données, aux capacités de stockage, aux temps de traitement sont mis en évidence.
+      - cle: 2.4.3-4
+        elements:
+        - Compression de données.
+        niveaux:
+          SIN: 2
+        commentaire: Seules des notions de taux de compression sont étudiées ici à travers des exemples simples.
     - code: 2.4.4
       libelle: Transmission de l’information
       items:
@@ -806,6 +1090,7 @@ connaissances:
         - Typologie des transmissions.
         niveaux:
           I2D: 2
+          SIN: 3
         liens_sciences: 'PC : les ondes électro-magnétiques.'
         commentaire: Connections point à point (filaire, sans fil). Typologie des réseaux (étoile, anneau à jeton, etc.)
       - cle: 2.4.4-2
@@ -813,12 +1098,14 @@ connaissances:
         - Architecture d’un réseau informatique.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'Modèle en couche des réseaux : se limiter à la description du modèle OSI. Protocoles et encapsulation des données. Adresse physique et adresse logique. On se limite au protocole IPV4.'
       - cle: 2.4.4-3
         elements:
         - Architecture Client/Serveur.
         niveaux:
           I2D: 1
+          SIN: 2
         commentaire: 'Serveur Web : distribution AMP (Apache + MySQL + Php) ou autre distribution équivalente. Serveur DHCP et serveur de nom de domaine (DNS).'
     - code: 2.4.5
       libelle: Structure d’une application logicielle
@@ -828,6 +1115,8 @@ connaissances:
         - 'Organisation structurelle d’une application logicielle : (programme principal, interfaces, entrées-sorties, sous programmes, procédures, fonctions).'
         niveaux:
           I2D: 2
+          EE: 3
+          SIN: 3
         liens_sciences: 'Mathématiques : algorithmique et programmation.'
         commentaire: Analyse de la constitution d’une application logicielle en termes de programme principal, interfaces, entrées et sorties, sous-programmes, procédures, ou fonctions. Représentation graphique schématique de la structure.
 - code: '3'
@@ -845,6 +1134,7 @@ connaissances:
         - Critères de choix.
         niveaux:
           I2D: 2
+          2I2D: 3
         commentaire: 'Les principaux outils de modélisation simulables sont abordés, en définissant précisément le domaine d’application : - modèle volumique ; - modèle multiphysique ; - modèle fonctionnel (de type schéma-bloc) ; - modèle comportemental (de type diagramme d’états/activités) ; - modèle de régression (de type tableur).'
     - code: 3.1.2
       libelle: Paramétrage d’un modèle
@@ -854,24 +1144,28 @@ connaissances:
         - Variables internes, variables externes.
         niveaux:
           I2D: 2
+          2I2D: 3
         commentaire: Sous l’expression « variable interne » sont considérés les paramètres d’un modèle de type « boîte noire », paramètres de constituants physiques. Sous l’expression « variables externes » est entendu le signal temporel, pour les liens hors modèle multi-physique (de type schéma-bloc).
       - cle: 3.1.2-2
         elements:
         - Notion de grandeur flux, grandeur effort.
         niveaux:
           I2D: 2
+          EE: 3
         commentaire: 'Différentier un flux MEI d’une « grandeur flux » d’un modèle multiphysique. Identifier les principales grandeurs flux et grandeur effort pour différentes technologies : - mécanique (force ou couple/vitesse ou vitesse angulaire) ; - électrique (tension/courant) ; - hydraulique (Pression/débit volumique).'
       - cle: 3.1.2-3
         elements:
         - Entrées, sources de simulation.
         niveaux:
           I2D: 2
+          2I2D: 3
         commentaire: L’accent est mis sur les principales sources utilisées en simulation et leur paramétrage.
       - cle: 3.1.2-4
         elements:
         - Sorties, rendus des résultats.
         niveaux:
           I2D: 2
+          2I2D: 3
         commentaire: Se limiter aux blocs de rendu graphique et à leur paramétrage.
     - code: 3.1.3
       libelle: Paramétrage d’une simulation
@@ -896,6 +1190,7 @@ connaissances:
         - 'Interprétation des résultats d’une simulation : courbe, tableau, graphe, unités associées.'
         niveaux:
           I2D: 2
+          2I2D: 3
         liens_sciences: 'Mathématiques enseignement commun : analyse, statistiques et probabilités.'
         commentaire: Exploiter ou affiner des résultats issus d’une simulation par traitement postérieur des données.
   - code: '3.2'
@@ -915,6 +1210,7 @@ connaissances:
         - 'Mouvements des mécanismes (en lien avec la modélisation des liaisons) : - rotation autour d’un axe fixe et translation rectiligne et mouvements plans ; - les trajectoires ; - les vitesses et accélérations ; - analyse/recherche de lois d’entrée-sortie de systèmes mécaniques plans issus d’objets techniques observables.'
         niveaux:
           I2D: 2
+          ITEC: 3
         liens_sciences: 'PC : énergie mécanique. Mathématiques : analyse (dérivées et primitives).'
         commentaire: Il s’agit de mettre en relief les paramètres influents pour valider et/ou optimiser les performances observées vis à vis de celles attendues. L’utilisation du modèle de présentation « torseur cinématique » est limitée au mode descriptif uniquement dans la perspective de renseigner les caractéristiques dans un logiciel de simulation ou pour analyser un dispositif expérimental didactisé ou non. Des progiciels intégrant un module de traitement du comportement dynamique des produits sont utilisés avec assistance.
       - cle: 3.2.1-3
@@ -922,6 +1218,8 @@ connaissances:
         - Comportement des liaisons élémentaires en relation avec les mouvements et les efforts.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         commentaire: L’utilisation de suites logicielles adaptées à l’enseignement pré-bac doit permettre de relier les performances cinématiques aux conditions de chargement qui les génèrent.
     - code: 3.2.2
       libelle: Concept d'équilibre
@@ -931,13 +1229,25 @@ connaissances:
         - 'Équilibre des solides : - principe fondamental de la statique ; - modélisation des actions mécaniques ; - modélisation des liaisons: liaison complète, pivot, glissière, pivot glissant, rotule, ponctuelle et appui plan ; - résolution d’un problème de statique par progiciel.'
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         liens_sciences: 'PC : énergie mécanique. Mathématiques : produit scalaire.'
         commentaire: Il s’agit de mettre en relief les paramètres influents pour valider et/ou optimiser les performances observées vis à vis de celles attendues. L’utilisation du modèle de présentation « torseur des actions mécaniques » est limitée au mode descriptif uniquement dans la perspective de renseigner les caractéristiques dans un logiciel de simulation ou pour analyser un dispositif expérimental didactisé ou non. L’utilisation de progiciels volumiques intégrant un module de traitement du comportement statique des produits est réalisée avec assistance.
+      - cle: 3.2.2-2
+        elements:
+        - 'Concept de stabilité et d’instabilité d’un composant ou d’une structure mécanique : - équilibre stable et instable ; - phénomène de flambement ; - stabilité d’une structure dans l’espace ; - comportement vibratoire.'
+        niveaux:
+          AC: 3
+          ITEC: 2
+        commentaire: 'Il s’agit de sensibiliser de manière qualitative aux comportements amenant aux principaux risques d’instabilité d’un ensemble matériel : - présentation du risque et phénomène de flambement d’une pièce comprimée ; - présentation du risque et phénomène d’instabilités d’une structure nécessitant des contreventements dans les trois directions de l’espace.'
       - cle: 3.2.2-3
         elements:
         - Transmission des efforts.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
+          EE: 3
         commentaire: En AC, il s’agit de décrire le cheminement des charges dans une ossature par un schéma. Le calcul de la descente de charges se fait à l’aide d’un logiciel de simulation.
     - code: 3.2.3
       libelle: Concept de résistance
@@ -949,7 +1259,23 @@ connaissances:
         - Simulations par éléments finis.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         commentaire: L’utilisation de progiciels intégrant un module de calcul par éléments finis ou dédié est privilégiée. Lien indispensable avec les essais des matériaux du chapitre 6.
+      - cle: 3.2.3-2
+        elements:
+        - 'Déformation et contraintes normales dans une structure isostatique : - en flexion simple (poutre isostatique) ; - en traction et en compression simple.'
+        niveaux:
+          AC: 3
+          ITEC: 3
+        commentaire: Analyse de structures simples en traction/compression simple ou flexion simple, analyse des contraintes normales et tangentielles, des déformations et déplacements.
+      - cle: 3.2.3-3
+        elements:
+        - Scénario de simulation pour comparer et valider une solution, modifier une pièce ou un sous-ensemble.
+        niveaux:
+          AC: 3
+          ITEC: 3
+        commentaire: Il s’agit, par études de cas successives, d’appréhender différentes natures de simulation ou différents paramétrages au sein d’une même simulation.
   - code: '3.3'
     libelle: Comportement énergétique des produits
     sections:
@@ -961,6 +1287,7 @@ connaissances:
         - Principe de conservation d’énergie, pertes et rendements, principe de réversibilité.
         niveaux:
           I2D: 2
+          EE: 3
         liens_sciences: 'PC : l’énergie et ses enjeux PC : énergie interne'
         commentaire: Il s’agit d’insister sur la conservation d’énergie et sur la notion de systèmes isolés ou d’échanges avec l’extérieur.
       - cle: 3.3-2
@@ -968,7 +1295,22 @@ connaissances:
         - Natures et caractéristiques des sources d’énergie et des charges.
         niveaux:
           I2D: 2
+          EE: 3
         commentaire: Il s’agit d’étudier les paramètres influents du fonctionnement de différentes chaînes d’énergie entre une source et une charge. L’analyse de systèmes simples doit permettre de montrer l’analogie entre les éléments mécaniques, électriques, hydrauliques, pneumatiques, thermiques. Il est nécessaire d’insister sur les notions de point de fonctionnement en régime établi et de mettre en évidence le régime transitoire.
+      - cle: 3.3-3
+        elements:
+        - Optimisation des échanges d’énergie entre source et charge, amélioration de l’efficacité.
+        niveaux:
+          EE: 3
+        commentaire: L’accent est mis sur la limitation des pertes (pertes par effet joules, pertes de charges, etc.), l’optimisation des points de fonctionnement de tout ou partie de la chaîne d’énergie voire de l’amélioration des caractéristiques de la source et/ou de la charge.
+      - cle: 3.3-4
+        elements:
+        - Comportement temporel des constituants d’une chaîne d’énergie.
+        - Représentation des phases de transferts et de stockages.
+        niveaux:
+          EE: 3
+        liens_sciences: 'Mathématiques : analyse (dérivées et primitives).'
+        commentaire: Il s’agit d’étudier l’évolution de l’état énergétique (transfert W et/ou Q ou stockage E) des constituants à travers la visualisation de variables représentatives.
       - cle: 3.3-5
         elements:
         - Bilan énergétique d’un produit, rendement, performance énergétique.
@@ -986,6 +1328,7 @@ connaissances:
         - Nature d’une information.
         niveaux:
           I2D: 2
+          SIN: 3
         liens_sciences: 'PC : introduction à la notion d’onde Mathématiques : nombres complexes'
         commentaire: 'Signal logique, analogique, numérique (TOR, échantillonné). Entrées/sorties : montages analogiques de base pour l’obtention/génération d’une information logique (on prendra comme niveaux logiques 1/0 les valeurs 5V/0V).'
       - cle: 3.4.1-2
@@ -993,7 +1336,14 @@ connaissances:
         - Représentation temporelle d’une information.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'Le but est d’obtenir, à partir de la visualisation temporelle d’une information (lecture de chronogramme), les grandeurs caractéristiques de l’information : période, fréquence, amplitude, niveau (logique), rapport cyclique.'
+      - cle: 3.4.1-3
+        elements:
+        - Représentation fréquentielle d’une information.
+        niveaux:
+          SIN: 2
+        commentaire: 'Se limiter à une approche qualitative des fréquences audibles : notions de basses, moyennes et hautes fréquences d’un signal audio, représentation spectrale d’un signal audio simple.'
     - code: 3.4.2
       libelle: Description et simulation comportementale de l’information
       items:
@@ -1002,12 +1352,15 @@ connaissances:
         - Diagramme de séquence.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'Le diagramme de séquence est utilisé comme outil de description d’échanges d’information, déroulé temporel d’un scénario d’utilisation. Les diagrammes d’états et/ou d’activités servent d’outils de description voire de simulation quand cela est possible : - simulation évènementielle dont le but est de simuler les différents états possibles d’un produit et ses changements d’états selon des évènements définis ; - simulation algorithmique pour exploiter la dualité diagramme d’activités/algorigramme pour simuler un algorithme séquentiel.'
       - cle: 3.4.2-2
         elements:
         - Diagramme d’états, d’activités.
         niveaux:
           I2D: 2
+          EE: 3
+          SIN: 3
     - code: 3.4.3
       libelle: Inter-opérabilité des produits
       items:
@@ -1016,19 +1369,34 @@ connaissances:
         - Typologies des communications.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'Se limiter aux aspects qualitatifs des notions de : - synchrone/asynchrone : communication en continu (streaming) ou à la demande ; - half/full duplex : par analogie avec le talkie/walkie, le téléphone ; - maître/esclave ; - client /serveur.'
       - cle: 3.4.3-2
         elements:
         - 'Liaisons séries : protocoles de communication, sens du flux de données, débit et rapidité de transmission.'
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: 'En I2D : se limiter à la lecture de trame binaire, et à sa conversion. En SIN : les concepts de bit de start/stop doivent être assimilés, la notion de bit de parité sert d’introduction aux codes correcteurs.'
       - cle: 3.4.3-3
         elements:
         - 'Configuration d’un réseau : - routage de l’information ; - adressage statique, dynamique.'
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Se limiter à l’étude du fonctionnement d’un switch, d’un routeur, et à la manière dont circulent les informations (trames).
+      - cle: 3.4.3-4
+        elements:
+        - 'Communication au sein d’un réseau : - trames TCP/IP, UDP ; - sockets ; - protocoles FTP, http.'
+        niveaux:
+          SIN: 2
+        commentaire: Se limiter à mettre en évidence les différentes requêtes entre les constituants de manière expérimentale.
+      - cle: 3.4.3-5
+        elements:
+        - Système temps-réel.
+        niveaux:
+          SIN: 2
+        commentaire: Temps de cycle, interruptions (sur entrées, cycliques), de produits temps-réel.
     - code: 3.4.4
       libelle: Comportement des systèmes régulés ou asservis
       items:
@@ -1037,7 +1405,15 @@ connaissances:
         - Représentation d’une boucle de régulation ou d’asservissement.
         niveaux:
           I2D: 2
+          EE: 3
         commentaire: Il s’agit d’étudier l’organisation fonctionnelle d’une boucle de régulation ou d’asservissement.
+      - cle: 3.4.4-2
+        elements:
+        - Contrôle du fonctionnement d’un système régulé ou asservi en vue d’un maintien au plus près d’un point de fonctionnement.
+        niveaux:
+          EE: 3
+        liens_sciences: 'Mathématiques : nombres complexes.'
+        commentaire: Identification du principe utilisé (régulation, asservissement) et caractérisation des paramètres influant sur le contrôle du fonctionnement en vue d’un maintien au plus près d’un point de fonctionnement.
 - code: '4'
   libelle: Éco-conception des produits
   chapitres:
@@ -1052,13 +1428,23 @@ connaissances:
         - 'Élaboration de la maquette numérique d’un produit : - conception de la maquette numérique d’un sous-ensemble et/ou d’une pièce à l’aide d’un modeleur volumique paramétrique ; - structuration des modèles via les arbres de construction de pièce et d’assemblage ; - robustesse du modèle numérique.'
         niveaux:
           IT: 2
+          AC: 3
+          ITEC: 3
         commentaire: 'En IT, se limiter à modifier/compléter un assemblage à partir d’un composant fourni. La méthode de conception est adaptée au résultat attendu : simulation comportementale, résistance des matériaux, conception détaillée, etc.'
       - cle: 4.1.1-2
         elements:
         - 'Exploitation de la maquette numérique d’un produit : utilisation des outils de présentation pertinents d’une solution de conception : illustrations 3D de type vues photo réalistes, éclatés, réalité virtuelle et/ou augmentée, nuage de points.'
         niveaux:
           IT: 2
+          AC: 3
+          ITEC: 3
         commentaire: Permet de former les élèves à l’utilisation maîtrisée et pertinente des outils numériques de présentation à travers des approches structurées résumant le cheminement d’une démarche technologique (investigation, résolution d’un problème technique, projet technologique). A partir de la maquette numérique du projet renseignée (caractéristiques des composants) avec pour objectif de l’utiliser en démarche BIM ou PLM et dans divers outils logiciels.
+      - cle: 4.1.1-3
+        elements:
+        - Visite virtuelle d’un ouvrage.
+        niveaux:
+          AC: 3
+        commentaire: Préparation d’une visite virtuelle afin de valider les usages de la construction (déplacements, organisation spatiale, éléments de sécurité).
     - code: 4.1.2
       libelle: Outils de représentation schématique
       items:
@@ -1067,12 +1453,14 @@ connaissances:
         - Schéma architectural (mécanique, énergétique, informationnel).
         niveaux:
           I2D: 2
+          2I2D: 3
         commentaire: Le schéma architectural permet de décrire l’organisation structurelle d’un produit de manière non normalisée, il fait apparaître les composants et constituants (choix techniques, cheminement des câbles, des gaines, des tuyaux).
       - cle: 4.1.2-2
         elements:
         - Schéma électrique.
         niveaux:
           I2D: 2
+          EE: 3
         liens_sciences: 'PC : l’énergie électrique.'
         commentaire: Les schémas respectent les normes en vigueur.
       - cle: 4.1.2-3
@@ -1080,6 +1468,13 @@ connaissances:
         - Schéma fluidique.
         niveaux:
           I2D: 2
+          EE: 3
+      - cle: 4.1.2-4
+        elements:
+        - Représentations planes d’un projet de construction.
+        niveaux:
+          AC: 2
+        commentaire: Limitation à de la lecture de plans et profils.
   - code: '4.2'
     libelle: Démarches de conception
     sections:
@@ -1091,6 +1486,7 @@ connaissances:
         - Outils de l’éco-conception et de l’éco-construction.
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: En articulation avec le chapitre « approche environnementale ». Utilisation de logiciels ou de modules dédiés.
     - code: 4.2.2
       libelle: Choix des matériaux
@@ -1101,6 +1497,9 @@ connaissances:
         - Critères et principes de choix des matériaux, méthodes structurées d’optimisation d’un choix, critères environnementaux.
         niveaux:
           IT: 2
+          AC: 3
+          ITEC: 3
+          EE: 3
         liens_sciences: 'PC : organisation de la matière, propriétés des matériaux.'
         commentaire: 'Mettre en œuvre une démarche structurée et argumentée de choix de couple matériau/ procédé sur des cas simples. Les approches multi contraintes et multi objectifs visent à montrer que les choix de matériaux relèvent de compromis entre des critères opposés selon la méthode d’Ashby. En EE : se contenter du choix de matériau du point de vue de leur comportement énergétique.'
     - code: 4.2.3
@@ -1111,12 +1510,16 @@ connaissances:
         - 'Choix d’une solution : critères de choix associés à une conception ou à l’intégration d’une solution dans un produit - coût, fiabilité, environnement, ergonomie et design - Matrice de comparaison de plusieurs critères.'
         niveaux:
           IT: 2
+          AC: 3
+          ITEC: 3
+          EE: 3
         commentaire: En articulation avec le chapitre « solutions constructives ». En classe de première, la matrice de comparaison est fournie pour tout ou partie. En classe de terminale, la matrice peut être élaborée dans le cadre des projets.
       - cle: 4.2.3-2
         elements:
         - Choix de solutions logicielles, d’une unité de traitement et des interfaces.
         niveaux:
           IT: 2
+          SIN: 3
         commentaire: Choix des bibliothèques logicielles adaptées. Choix d’un environnement de développement intégré (IDE). Choix d’une unité de traitement à base de microcontrôleur, de nano contrôleur (objet connecté - Internet of Thing) ou d’un nano ordinateur, au regard du format et du volume des données à traiter, de la puissance de calcul nécessaire et du besoin de stockage. Choix des interfaces et des protocoles de communication entre les constituants au regard du nombre, du type et du format des entrées/sorties.
   - code: '4.3'
     libelle: Conception des produits
@@ -1135,6 +1538,7 @@ connaissances:
         - Réseaux de transport (fluides) et réseaux communicants.
         niveaux:
           I2D: 2
+          AC: 3
         liens_sciences: 'PC : l’énergie électrique. PC : énergie mécanique.'
         commentaire: Il s’agit de différencier les différents réseaux secs et humides et leurs caractéristiques principales (adduction d’eau potable, assainissement, fibre, etc.). Insister sur le maillage et l’importance et les nœuds de connexion, afin d’assurer la continuité du service.
       - cle: 4.3.1-3
@@ -1144,6 +1548,19 @@ connaissances:
         niveaux:
           I2D: 2
         commentaire: Il s’agit de découvrir l’intérêt du maillage et de la distribution de l’énergie sur le territoire afin d’obtenir un mix énergétique approprié. Il est important ici d’insister sur l’adaptation de la production à la demande.
+      - cle: 4.3.1-4
+        elements:
+        - Structure des réseaux électriques spécifiques.
+        - Structure d’un réseau de production, de transport et de distribution de fluides.
+        niveaux:
+          EE: 2
+        commentaire: 'Il s’agit de bien expliquer la différence entre réseaux électriques alternatifs et continus avec des exemples de distribution vers le domestique, l’industriel, l’urbain (tramways, véhicules électriques autonomes), etc. Exemples : réseaux de chaleur (écoquartier), réseaux d’air comprimé, ventilation, distribution d’eau chaude ou d’eau glacée, etc.'
+      - cle: 4.3.1-5
+        elements:
+        - Micro énergies pour dispositifs autonomes.
+        niveaux:
+          EE: 2
+        commentaire: Il s’agit de porter la réflexion sur les moyens de mettre à profit l’énergie présente dans l’environnement local à des fins d’auto-alimentation de sources d’énergie pour des réseaux de capteurs, l’internet des objets, etc.
       - cle: 4.3.1-6
         elements:
         - Gestion des réseaux de transport et de distribution de l’énergie, multiplicité et complémentarité des divers procédés (production, stockage, etc.).
@@ -1152,6 +1569,34 @@ connaissances:
         niveaux:
           I2D: 2
         commentaire: Les nouvelles stratégies de gestion des réseaux d’énergie sont abordées au travers de cas d’étude (réseaux « intelligents ») aussi bien dans une voiture hybride qu’à l’échelle d’un bâtiment, d’un quartier ou bien d’une ville entière, etc. La performance environnementale est abordée au travers d’une analyse fine de l’usage et d’une meilleure relation avec l’action des usagers (transformation des comportements) afin d’optimiser la consommation énergétique (hybridation, récupération d’énergie, etc.) grâce à la généralisation du numérique et des objets connectés.
+    - code: 4.3.2
+      libelle: Conception bioclimatique, pré dimensionnement des structures et ouvrages
+      items:
+      - cle: 4.3.2-1
+        elements:
+        - 'Principes de conception et de prédimensionnement des principales solutions constructives : - principes de conception bioclimatique ; - principes de prédimensionnement des structures.'
+        niveaux:
+          AC: 3
+        commentaire: Il s’agit d’appliquer des démarches utilisées (principes, ratios) en architecture ou en ingénierie afin d’établir un avant-projet partiel et de le prédimensionner.
+      - cle: 4.3.2-2
+        elements:
+        - 'Conception des ossatures : bâtiment et ouvrages de travaux publics.'
+        niveaux:
+          AC: 3
+        commentaire: Il s’agit de proposer une structure porteuse (porteurs verticaux, horizontaux, fondations, charpentes) adapté au projet.
+      - cle: 4.3.2-3
+        elements:
+        - Conception des enveloppes.
+        niveaux:
+          AC: 3
+        commentaire: Il s’agit d’aborder l’enveloppe d’une construction comme objet multi-contraint (esthétique, étanchéité, mécanique, confort, sécurité et communication, etc.).
+      - cle: 4.3.2-4
+        elements:
+        - Conception des aménagements et équipements.
+        niveaux:
+          AC: 3
+        liens_sciences: 'PC : Les ondes sonores'
+        commentaire: Il s’agit de vérifier que les solutions choisies sont conformes aux exigences (besoin, réglementations, etc.) dans différents domaines (thermique, acoustique, éclairement, domotique, etc.).
     - code: 4.3.3
       libelle: Efficacité énergétique passive et active d'un produit
       items:
@@ -1160,6 +1605,7 @@ connaissances:
         - Enveloppe du bâtiment, isolation.
         niveaux:
           I2D: 2
+          AC: 3
         liens_sciences: 'PC : organisation de la matière, propriétés des matériaux PC : énergie interne'
         commentaire: Principe de l’analyse des apports et dépenses énergétiques dans une construction. Identification des principaux apports et dépenses énergétiques. Bilan énergétique sur une construction complète à l’aide d’un logiciel de simulation numérique.
       - cle: 4.3.3-2
@@ -1173,7 +1619,29 @@ connaissances:
         - Conception de fonctionnalités intelligentes à caractère domotique et immotique.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Il s’agit par une approche systémique et globale de gestion de l’énergie de travailler sur le pilotage automatisé du bâtiment en fonction de leurs usages.
+      - cle: 4.3.3-4
+        elements:
+        - Récupération par réversibilité de la chaîne de puissance, par revalorisation des pertes.
+        niveaux:
+          EE: 2
+        commentaire: Cette partie doit porter réflexion sur la pertinence de la récupération d’énergie tant sur le cycle de vie du produit amélioré que sur le retour sur investissement.
+    - code: 4.3.4
+      libelle: Conception numérique d'une pièce
+      items:
+      - cle: 4.3.4-1
+        elements:
+        - Définition numérique d’une pièce d‘un produit industriel.
+        niveaux:
+          ITEC: 3
+        commentaire: Il s’agit de travailler, par extraction depuis un assemblage, sur la création de maquettes volumiques respectant les contraintes fonctionnelles (dimensionnelles et géométriques). Les maquettes numériques peuvent éventuellement être extraites de scan 3D. Les éventuelles mises en plan ne servent qu’à faire apparaître la cotation et les dimensions pertinentes par rapport aux fonctions assurées par la pièce ou le sous-ensemble. Il s’agit de travailler sur des maquettes numériques volumiques existantes, de porter les modifications attendues par la prise en compte de contraintes fonctionnelles (dimensionnelles et géométriques et d’aborder par ce biais les notions de jeu de fonctionnement et de conditions géométriques). L’identification des surfaces fonctionnelles et des contraintes géométriques est facilitée par la conception sous assemblage.
+      - cle: 4.3.4-2
+        elements:
+        - Influences du procédé de réalisation et du matériau choisis sur les formes et dimensions d’une pièce simple.
+        niveaux:
+          ITEC: 3
+        commentaire: Les études de cas sont traitées en lien avec l’expérimentation des procédés, en utilisant les outils de simulation directement accessibles dans le modeleur volumique et adaptés à la découverte et à l’initiation.
     - code: 4.3.5
       libelle: Conception informationnelle des produits
       items:
@@ -1187,6 +1655,7 @@ connaissances:
         - Diagrammes de description.
         niveaux:
           I2D: 2
+          SIN: 3
         liens_sciences: 'Mathématiques : algorithmique et programmation'
         commentaire: Lister les entrées et les sorties du système en fonction de leur nature (analogique, logique, numérique). Identifier, pour les bibliothèques logicielles utilisées, les méthodes utiles ainsi que les propriétés de celles-ci. Le choix des diagrammes retenus pour décrire le système est motivé par l’intention de communiquer à l’écrit comme à l’oral.
       - cle: 4.3.5-2
@@ -1195,12 +1664,14 @@ connaissances:
         - Règles d'écriture (organisation du code, commentaires, documentation, etc.).
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Les langages Python et C++ sont à utiliser. Pour l’écriture de pages web on utilisera HTML/CSS et PHP.
       - cle: 4.3.5-3
         elements:
         - Mise au point
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: Débogage (pas à pas, point d’arrêt, etc.) Intégration et fusion de différents programmes en un programme unique.
 - code: '5'
   libelle: Solutions constructives
@@ -1216,8 +1687,29 @@ connaissances:
         - Façades mur-rideau, enveloppes construction bois, acier, béton.
         niveaux:
           IT: 2
+          AC: 3
         liens_sciences: 'PC : les énergies.'
         commentaire: Il s’agit de choisir un constituant en fonction de ses propriétés et de définir ses caractéristiques (géométriques, mécaniques ou énergétiques, etc.) pour répondre à une exigence.
+    - code: 5.1.2
+      libelle: Fondations, soutènement, porteurs horizontaux et verticaux, contreventement
+      items:
+      - cle: 5.1.2-1
+        elements:
+        - 'Soutènements : mur, paroi moulée, terre armée.'
+        niveaux:
+          AC: 3
+        liens_sciences: 'PC : énergie mécanique.'
+        commentaire: Il s’agit de choisir un constituant en fonction de ses propriétés et de définir ses caractéristiques (géométriques, mécaniques, etc.) pour répondre à une exigence. Ces constituants peuvent être du domaine du bâtiment, des ouvrages d’arts ou toutes constructions spécifiques (écluses, barrages, etc.).
+      - cle: 5.1.2-2
+        elements:
+        - 'Fondations superficielles et profondes : semelle isolée et filante, pieux.'
+        niveaux:
+          AC: 3
+      - cle: 5.1.2-3
+        elements:
+        - Porteurs verticaux et horizontaux (poteaux, poutres, voiles, planchers), contreventement, charpentes en béton, bois et métal, préfabriqués ou réalisés sur site.
+        niveaux:
+          AC: 3
   - code: '5.2'
     libelle: Constituants de puissance
     sections:
@@ -1231,8 +1723,22 @@ connaissances:
         - Adaptateurs de puissance.
         niveaux:
           IT: 2
+          EE: 3
         liens_sciences: 'PC : Les énergies.'
         commentaire: Porter attention aux grandeurs efforts/flux et aux caractéristiques de transfert des constituants, en privilégiant l’utilisation de formulaires et d’abaques. Il convient d’insister sur la complémentarité entre modulation et conversion d’énergie permettant de s’adapter aux caractéristiques de la charge et au sens de transfert de l’énergie (réversibilité). Sont entendus sous le terme « convertisseur » les ventilateurs, pompes, compresseurs, moteurs électriques, vérins, vannes, panneaux solaires, modules Peltier, éclairage, etc. Sont entendus sous l’expression « modulateur de puissance » les interfaces de puissance, variateurs de vitesse, de luminosité, etc. Sont entendus sous l’expression « adaptateur de puissance » les réducteurs, transformateurs électriques parfaits et échangeurs thermiques.
+    - code: 5.2.2
+      libelle: Stockeurs d’énergie
+      items:
+      - cle: 5.2.2-1
+        elements:
+        - Stockage mécanique.
+        - Stockage chimique.
+        - Stockage électrostatique.
+        - Stockage thermique.
+        niveaux:
+          EE: 3
+        liens_sciences: 'PC : les énergies'
+        commentaire: 'Se limiter à l’étude du bilan énergétique externe des systèmes de stockage durant les principales phases de fonctionnement en distinguant charge et décharge. Caractéristiques principales : énergie massique ; puissance massique ; capacité énergétique maximale ; puissance maximale ; constante de temps ; état de charge ; rendement. Les performances de stockage sont comparées pour mettre en évidence leur différenciation et leur complémentarité en matière de compromis énergie/puissance (diagramme de Ragone). Exemples pouvant être traités : volant d’inertie, barrage hydraulique, piles et accumulateurs, combustibles, carburants, comburants, condensateur et super condensateur, module eutectique, mur trombe, etc.'
     - code: 5.2.3
       libelle: Transmetteurs des mouvements
       items:
@@ -1241,18 +1747,32 @@ connaissances:
         - 'Organes mécaniques de transmission et d’adaptation de puissance : - réducteurs ; - transmission par lien flexible ; - accouplements.'
         niveaux:
           IT: 2
+          ITEC: 3
         liens_sciences: 'PC : énergie mécanique'
         commentaire: Se limiter aux principales caractéristiques et performances, notamment environnementales et énergétiques, des technologies présentées.
+      - cle: 5.2.3-2
+        elements:
+        - Organes mécaniques de transformation de mouvement.
+        niveaux:
+          ITEC: 3
       - cle: 5.2.3-3
         elements:
         - Guidage en translation et en rotation.
         niveaux:
           I2D: 2
+          ITEC: 3
       - cle: 5.2.3-4
         elements:
         - Liaison complète démontable et non démontable.
         niveaux:
           I2D: 2
+          ITEC: 3
+      - cle: 5.2.3-5
+        elements:
+        - Étanchéité.
+        niveaux:
+          ITEC: 3
+        commentaire: Protection contre les poussières. Etanchéité aux fluides.
   - code: '5.3'
     libelle: Constituants de l’information
     sections:
@@ -1265,7 +1785,29 @@ connaissances:
         - Capteurs numériques, détecteurs.
         niveaux:
           IT: 2
+          EE: 3
+          SIN: 3
         commentaire: Se limiter à caractériser les capteurs par leurs relations d’entrée/sortie.
+      - cle: 5.3.1-2
+        elements:
+        - Amplificateurs.
+        niveaux:
+          SIN: 2
+        commentaire: Privilégier l’utilisation de circuits spécialisés dont le gain est réglable. Ne pas étudier les montages à Amplificateurs Linéaires Intégrés.
+      - cle: 5.3.1-3
+        elements:
+        - Filtres passe-bas.
+        niveaux:
+          SIN: 2
+        liens_sciences: 'Mathématiques : nombres complexes'
+        commentaire: Se limiter aux filtres passe-bas du premier ordre.
+      - cle: 5.3.1-4
+        elements:
+        - Convertisseurs analogique-numérique.
+        niveaux:
+          EE: 2
+          SIN: 2
+        commentaire: Privilégier l’utilisation de circuits spécialisés sans étudier leur structure interne.
     - code: 5.3.2
       libelle: Constituants d’IHM
       items:
@@ -1274,7 +1816,61 @@ connaissances:
         - Constituants sonores, visuels, tactiles.
         niveaux:
           IT: 2
+          SIN: 3
         commentaire: Afficheur, clavier, écran, etc.
+      - cle: 5.3.2-2
+        elements:
+        - Interfaces hybrides.
+        niveaux:
+          SIN: 2
+        commentaire: Interfaces visuelles, tactiles. Interfaces haptiques.
+    - code: 5.3.3
+      libelle: Composants programmables
+      items:
+      - cle: 5.3.3-1
+        elements:
+        - Cartes électroniques à microcontrôleur.
+        niveaux:
+          EE: 2
+          SIN: 3
+        commentaire: Privilégier les cartes électroniques programmables à partir d’un environnement de développement intégré, disposant d’entrées/sorties.
+      - cle: 5.3.3-2
+        elements:
+        - Nano ordinateurs.
+        niveaux:
+          EE: 2
+          SIN: 3
+        commentaire: Utiliser des cartes électroniques dotées d’un système d’exploitation et permettant la connexion de périphériques (écran, clavier, caméra, etc.).
+      - cle: 5.3.3-3
+        elements:
+        - Objets connectés.
+        niveaux:
+          EE: 2
+          SIN: 3
+        commentaire: Internet des objets. Utilisations de modules programmables permettant de connecter un produit à internet et le rendre communiquant à distance.
+    - code: 5.3.4
+      libelle: Composants de transmission de l’information
+      items:
+      - cle: 5.3.4-1
+        elements:
+        - Constituants d’un réseau.
+        niveaux:
+          SIN: 3
+        commentaire: Se limiter à l’usage de commutateurs, routeurs et tout type de serveur.
+      - cle: 5.3.4-2
+        elements:
+        - Caractéristiques des bus de communication.
+        niveaux:
+          EE: 2
+          SIN: 3
+        commentaire: Aborder les différentes natures de bus (bus de terrain, bus de périphériques) et leurs caractéristiques (longueur de bus, débit, fiabilité, etc.). Privilégier les bus KNX, EnOcean, CAN, I²C voire SPI, etc.
+      - cle: 5.3.4-3
+        elements:
+        - Composants émetteurs et récepteurs pour la transmission sans fil.
+        niveaux:
+          EE: 2
+          SIN: 3
+        commentaire: Privilégier l’usage de modules intégrés Se limiter aux technologies WiFi, Bluetooth, RF, etc.
 - code: '6'
   libelle: Prototypage et expérimentations
   chapitres:
@@ -1289,7 +1885,20 @@ connaissances:
         - Prototypage de pièces et de la chaîne d’information.
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: Les activités pratiques de prototypage rapide relèvent des activités classiques d’un fablab. La chaîne numérique est complète et continue.
+      - cle: 6.1-2
+        elements:
+        - Coulage de pièces prototypées en résine et/ou en alliage métallique.
+        niveaux:
+          ITEC: 3
+        commentaire: Prototypage de pièces de petites dimensions en « bonne matière », alliages d’aluminium ou cuivreux.
+      - cle: 6.1-3
+        elements:
+        - Virtualisation de solutions logicielles.
+        niveaux:
+          SIN: 2
+        commentaire: Privilégier les logiciels permettant l’exécution de machines virtuelles (VM pour « Virtual Machines »).
   - code: '6.2'
     libelle: Expérimentations et essais
     sections:
@@ -1304,11 +1913,20 @@ connaissances:
           I2D: 3
         liens_sciences: 'PC : mesures et incertitudes PC : l’énergie électrique'
         commentaire: La nécessité d’une démarche raisonnée, progressive, organisée en fonction de l’objectif recherché est expliquée. La nécessité de procédures de mise en œuvre en sécurité est expliquée vis-à-vis des risques rencontrés.
+      - cle: 6.2-2
+        elements:
+        - Expérimentation de procédés.
+        niveaux:
+          ITEC: 3
+        liens_sciences: 'PC : organisation de la matière, propriétés des matériaux'
+        commentaire: Enseignement excluant l’utilisation de moyens de production de type professionnel. La formation à l’optimisation des processus et des paramètres de réglage est exclue. Les procédés sont abordés par le biais d’expérimentations sur des systèmes didactiques simples, puis par des activités de simulation numérique, des visites d’ateliers et/ou d’entreprises locales et d’analyses de bases de connaissances numériques. Les activités expérimentales proposées s’intéressent aux principes physiques et chimiques employés, aux contraintes techniques associées.
       - cle: 6.2-3
         elements:
         - Expérimentation sur les matériaux et sur les structures.
         niveaux:
           I2D: 2
+          AC: 3
+          ITEC: 3
         liens_sciences: 'PC : organisation de la matière, propriétés des matériaux'
         commentaire: 'Les expérimentations seront réalisées sur des : - éprouvettes (traction, compression, flexion simple), afin de valider une forme, une répartition de matière ou une caractéristique d’un matériau (y compris composite) ; - des maquettes de solutions techniques à échelle réduite, réelle ou in situ pour déterminer l’influence d’un paramètre par comparaison ou valider la solution.'
       - cle: 6.2-4
@@ -1316,12 +1934,14 @@ connaissances:
         - Expérimentations de constituants de la chaîne de puissance.
         niveaux:
           I2D: 2
+          EE: 3
         commentaire: L’expérimentation porte sur la mise en œuvre de constituants standard du commerce pour en vérifier les caractéristiques externes.
       - cle: 6.2-5
         elements:
         - Expérimentations de constituants de la chaîne d’information.
         niveaux:
           I2D: 2
+          SIN: 3
         commentaire: L’expérimentation porte sur la mise en œuvre de constituants standard du commerce pour en vérifier les fonctionnalités.
   - code: '6.3'
     libelle: Vérification, validation et qualification du prototype d’un produit
@@ -1334,11 +1954,13 @@ connaissances:
         - Intégration des éléments prototypés du produit.
         niveaux:
           IT: 2
+          2I2D: 3
         commentaire: Vérifier la conformité aux spécifications fonctionnelles nécessaires à l’intégration des éléments prototypés en un produit avant assemblage.
       - cle: 6.3-2
         elements:
         - Mesure et validation de performances.
         niveaux:
           IT: 2
+          2I2D: 3
         liens_sciences: 'PC : mesures et incertitudes. Mathématiques : statistiques et probabilités'
         commentaire: Ces activités s’effectuent dans le cadre des projets, sur des dispositifs expérimentaux et instrumentés liés aux supports étudiés. Elles permettent de faire apparaître les écarts entre les résultats de simulation et le comportement réel d’un produit.

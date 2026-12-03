@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Programme 1re STI2D (IT et I2D)
+title: Programme STI2D (1re et terminale)
 permalink: /lycee/programme/
 recherche: true
 ---
 {%- assign d = site.data.lycee.sti2d -%}
-<h1>Programme de 1re STI2D · IT et I2D côte à côte</h1>
+<h1>Programme STI2D complet · 1re et terminale</h1>
 <p class="note">Intensité (BO) : <strong>X</strong> {{ d.intensite.X }} ; <strong>XX</strong> {{ d.intensite.XX }}.</p>
-<p>Les compétences avec leur intensité dans chaque enseignement, puis les connaissances avec leur niveau taxonomique en IT et en I2D. Seules les connaissances qui ont un niveau en 1re sont listées.</p>
+<p>Les compétences avec leur intensité dans chaque enseignement (et leurs déclinaisons par enseignement spécifique de terminale), puis toutes les connaissances avec leur niveau taxonomique : IT et I2D en première ; en terminale, niveau commun aux quatre enseignements spécifiques (colonne 2I2D) ou propre à AC, ITEC, EE, SIN.</p>
 {% include lycee-statut.html %}
 <input class="recherche" type="search" placeholder="Filtrer : mot, code, connaissance…" aria-label="Filtrer le programme">
 
@@ -22,6 +22,7 @@ recherche: true
 <tr data-filtre id="{{ c.cle }}"><td class="code">{{ c.code }}</td><td>{{ c.libelle }}{% if c.note %}<br><span class="source">Note : {{ c.note }}</span>{% endif %}</td>
 <td><span class="niv">{{ c.intensite.IT }}</span></td><td><span class="niv">{{ c.intensite.I2D }}</span></td><td class="source">{{ c.intensite['2I2D'] }}</td>
 <td>{% for k in c.connaissances %}<a class="code" href="#k-{{ k | replace: '-', '.' }}">{{ k }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
+{% include lycee-declinaisons.html c=c cols='<td></td><td></td><td></td>' %}
 {% endfor %}
 </tbody></table>
 </section>
@@ -36,10 +37,10 @@ recherche: true
 <div data-groupe id="k-{{ ch.code }}">
 <h4><span class="tag">{{ ch.code }}</span> {{ ch.libelle }}</h4>
 <table>
-<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th style="width:3.5rem">IT</th><th style="width:3.5rem">I2D</th></tr></thead>
+<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th class="nc">IT</th><th class="nc">I2D</th><th class="nc">2I2D</th><th class="nc">AC</th><th class="nc">ITEC</th><th class="nc">EE</th><th class="nc">SIN</th></tr></thead>
 <tbody>
-{% for s in ch.sections %}{% if s.libelle and s.code != ch.code %}<tr id="k-{{ s.code }}"><th colspan="4"><span class="tag">{{ s.code }}</span> {{ s.libelle }}</th></tr>{% endif %}
-{% for i in s.items %}<tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td>{% include lycee-item.html i=i %}</td><td><span class="niv">{{ i.niveaux.IT }}</span></td><td><span class="niv">{{ i.niveaux.I2D }}</span></td></tr>{% endfor %}
+{% for s in ch.sections %}{% if s.libelle and s.code != ch.code %}<tr id="k-{{ s.code }}"><th colspan="9"><span class="tag">{{ s.code }}</span> {{ s.libelle }}</th></tr>{% endif %}
+{% for i in s.items %}<tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td>{% include lycee-item.html i=i %}</td>{% for k in d.ordre_niveaux %}<td class="nc"><span class="niv">{{ i.niveaux[k] }}</span></td>{% endfor %}</tr>{% endfor %}
 {% endfor %}
 </tbody></table>
 </div>
