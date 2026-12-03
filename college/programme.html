@@ -1,13 +1,13 @@
 ---
 layout: default
 title: Programme complet
-permalink: /programme/
+permalink: /college/programme/
 recherche: true
 ---
 <h1>Programme complet par sous-thème</h1>
 <p>Pour chaque sous-thème : les repères des trois niveaux côte à côte, puis les connaissances, les liens CRCN et les liens avec d’autres disciplines. Les numéros T1 à T22 ne figurent pas dans le BO ; ils servent de repère.</p>
 <input class="recherche" type="search" placeholder="Filtrer les sous-thèmes : mot, code, connaissance…" aria-label="Filtrer les sous-thèmes">
-{% for th in site.data.referentiel.themes %}
+{% for th in site.data.college.cycle4.themes %}
 <section class="theme {{ th.code }}" data-groupe>
 <h2><span class="tag">{{ th.code }}</span> {{ th.libelle }}</h2>
 <details><summary>Présentation du thème et progressivité</summary>
@@ -24,8 +24,8 @@ recherche: true
 <table class="grille">
 <thead><tr><th>5e</th><th>4e</th><th>3e</th></tr></thead>
 <tbody><tr>
-{% for niv in site.data.niveaux %}{% assign reps = st.reperes[niv] %}
-<td data-niveau="{{ niv }}"{% if reps.size == 0 %} class="vide"{% endif %}>{% if reps.size == 0 %}Pas de repère{% else %}<ul>{% for r in reps %}<li><a class="code" href="{{ '/' | append: niv | append: '/' | relative_url }}#{{ r.cle }}">{{ r.cle }}</a> {{ r.libelle }}</li>{% endfor %}</ul>{% endif %}</td>
+{% for niv in site.data.college.niveaux %}{% assign reps = st.reperes[niv] %}
+<td data-niveau="{{ niv }}"{% if reps.size == 0 %} class="vide"{% endif %}>{% if reps.size == 0 %}Pas de repère{% else %}<ul>{% for r in reps %}<li><a class="code" href="{{ '/college/' | append: niv | append: '/' | relative_url }}#{{ r.cle }}">{{ r.cle }}</a> {{ r.libelle }}</li>{% endfor %}</ul>{% endif %}</td>
 {% endfor %}
 </tr></tbody></table>
 {% include annexes-sous-theme.html st=st %}

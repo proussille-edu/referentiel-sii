@@ -1,7 +1,7 @@
-title: Référentiel Technologie cycle 4
-description: Programme de technologie du cycle 4 (BO n° 9 du 29 février 2024), repères 5e, 4e, 3e et connaissances associées.
+title: Référentiel SII
+description: Programmes officiels de technologie (collège, cycle 4) et de sciences de l’ingénieur (lycée), organisés pour construire séquences et évaluations.
 lang: fr
-baseurl: "/referentiel-technologie"
+baseurl: "/referentiel-sii"
 markdown: kramdown
 exclude:
   - README.md

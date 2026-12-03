@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Préambule
-permalink: /preambule/
+permalink: /college/preambule/
 ---
 
 # Préambule du programme

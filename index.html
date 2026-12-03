@@ -1,39 +1,10 @@
 ---
 layout: default
 ---
-<h1>Référentiel de technologie · cycle 4</h1>
-<p>Le programme officiel de technologie du collège (5e, 4e, 3e), organisé pour construire des séquences et des critères d’évaluation. Tous les libellés de repères, compétences et connaissances sont le <strong>texte exact du BO</strong>.</p>
+<h1>Référentiel SII</h1>
+<p>Les programmes officiels de technologie et de sciences de l’ingénieur, organisés pour construire des séquences et des critères d’évaluation. Les libellés des programmes sont repris mot pour mot des textes officiels.</p>
 
 <div class="cartes">
-  <a class="carte" href="{{ '/5e/' | relative_url }}"><strong>5e</strong>38 repères</a>
-  <a class="carte" href="{{ '/4e/' | relative_url }}"><strong>4e</strong>38 repères</a>
-  <a class="carte" href="{{ '/3e/' | relative_url }}"><strong>3e</strong>38 repères</a>
-  <a class="carte" href="{{ '/programme/' | relative_url }}"><strong>Programme</strong>22 sous-thèmes, 3 niveaux côte à côte</a>
+  <a class="carte" href="{{ '/college/' | relative_url }}"><strong>Collège</strong>Technologie, cycle 4 (5e, 4e, 3e) · BO n° 9 du 29 février 2024</a>
+  <div class="carte"><strong>Lycée</strong>STI2D · à venir</div>
 </div>
-
-<h2>Statut du texte</h2>
-<ul>
-<li>Programme en vigueur : arrêté du 9 février 2024 (NOR MENE2402802A), <a href="{{ site.data.referentiel.source.url_arrete }}">BO n° 9 du 29 février 2024</a>. Appliqué en 5e depuis 2024, en 4e depuis 2025, en 3e depuis la rentrée 2026.</li>
-<li>Un projet d’aménagement (exemples de réussite, références au socle commun) a été adopté par le CSP en juin 2025 et soumis à consultation en mai-juin 2026. <strong>Il n’est pas publié au BO</strong> à la date de vérification : ce site ne l’intègre pas.</li>
-<li>Le programme 2024 ne donne pas de correspondance avec les domaines du socle commun ; ce site n’en invente pas.</li>
-</ul>
-
-<h2>Structure</h2>
-<table>
-<thead><tr><th>Thème</th><th>Compétence de fin de cycle</th><th>Sous-thèmes</th><th>5e</th><th>4e</th><th>3e</th></tr></thead>
-<tbody>
-{% for th in site.data.referentiel.themes %}{% for c in th.competences %}
-{% assign n5 = 0 %}{% assign n4 = 0 %}{% assign n3 = 0 %}
-{% for st in c.sous_themes %}{% assign n5 = n5 | plus: st.reperes['5e'].size %}{% assign n4 = n4 | plus: st.reperes['4e'].size %}{% assign n3 = n3 | plus: st.reperes['3e'].size %}{% endfor %}
-<tr>
-<td>{% if forloop.first %}<span class="tag">{{ th.code }}</span>{% endif %}</td>
-<td><span class="tag">{{ c.code }}</span> {{ c.libelle }}</td>
-<td>{% for st in c.sous_themes %}<a href="{{ '/programme/' | relative_url }}#{{ st.code }}">{{ st.code }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td>
-<td>{{ n5 }}</td><td>{{ n4 }}</td><td>{{ n3 }}</td>
-</tr>
-{% endfor %}{% endfor %}
-</tbody></table>
-<p class="note">OST, SFC, CCRI et les codes de repères suivent la convention de l’académie de Bordeaux (vérifiée sur ses pages d’exemples d’évaluation 5e, 4e et 3e). Un même code n’a pas le même sens d’un niveau à l’autre : utilisez toujours la clé complète, par exemple <span class="code">4e-SFC17</span>.</p>
-
-<h2>Réutiliser les données</h2>
-<p>Toutes les données sont dans <a href="{{ '/referentiel.json' | relative_url }}">referentiel.json</a> (généré depuis <code>_data/referentiel.yml</code> dans le dépôt). Ce fichier peut servir à relier une progression ou à donner le programme à une IA.</p>
