@@ -16,7 +16,9 @@
 
 ## Fichiers
 
-- `annexe1_STI2D_BO2019.txt` : texte de l'annexe extrait du PDF officiel (mise en page conservée, extraction automatique). Les tableaux y sont lisibles mais la référence reste le PDF.
+- `annexe1_STI2D_BO2019.md` : texte intégral de l'annexe en Markdown (titres, listes, tableaux), sans reformulation. Les conventions de mise en forme sont rappelées en tête du fichier. La référence reste le PDF.
+
+Le Markdown a été produit depuis le PDF officiel avec `outils/bo_en_markdown.py` (mots lus par poppler, tableaux par pdfplumber), sauf les tableaux des objectifs et compétences (texte vertical, cellules fusionnées), reconstitués depuis `_data/lycee/sti2d.yml`. Il est contrôlé par `outils/verifier_markdown_bo.py` : mêmes caractères que le PDF (écarts limités aux en-têtes de tableau répétés, aux cases de niveau fusionnées recopiées, aux tirets et flèches) et chaque paragraphe ou ligne de cellule retrouvé d'un seul tenant dans le PDF. Les 198 connaissances des tableaux et leurs niveaux sont identiques à `_data/lycee/sti2d.yml`.
 
 ## Méthode
 
