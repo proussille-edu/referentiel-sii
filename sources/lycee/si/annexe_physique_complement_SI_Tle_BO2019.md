@@ -1,6 +1,6 @@
-> **Texte officiel mis en forme.** Annexe de l’arrêté du 19 juillet 2019 (NOR MENE1921269A), BO spécial n° 8 du 25 juillet 2019 : programme de sciences physiques, complément des sciences de l’ingénieur de terminale générale. Texte du PDF officiel, sans reformulation. Statut et liens : [README](README.md).
+> **Texte officiel mis en forme.** Annexe de l’arrêté du 19 juillet 2019 (NOR MENE1921269A), BO spécial n° 8 du 25 juillet 2019 : programme de sciences physiques, complément des sciences de l’ingénieur de terminale générale. Le texte est celui du PDF officiel, sans aucune reformulation ; seule la mise en forme Markdown est ajoutée (titres, listes, tableaux). Statut et liens : [README](README.md). En cas de doute, la référence reste le PDF.
 >
-> **Limite :** ce fichier est tiré du texte extrait du PDF (le PDF lui-même n’est pas dans le dépôt). Les tableaux « Notions et contenus / Capacités exigibles » sont donc gardés en blocs de texte à mise en page conservée, car les limites de lignes du tableau n’y figurent pas, et la formule du quotient de « Mesure et incertitudes » y est mal rendue. La référence reste le PDF.
+> Conventions : pieds de page non repris ; les textes d’introduction encadrés en tête de chaque thème sont rendus en paragraphes ; dans les tableaux, chaque notion et chaque capacité commence une nouvelle ligne de cellule, une ligne du tableau correspondant à une case encadrée du BO (dans « Mesure et incertitudes », où le BO n’a qu’une case, une ligne par notion, avec les capacités placées en face d’elle) ; le gras du BO est conservé, pas l’italique ; dans « Mesure et incertitudes », le quotient écrit en fraction dans le BO est rendu sur une ligne : \|*m*<sub>mes</sub> − *m*<sub>ref</sub>\| / *u*(*m*).
 
 **Annexe**
 
@@ -32,11 +32,11 @@ Les compétences retenues pour caractériser la démarche scientifique visent à
 
 | Compétences | Quelques exemples de capacités associées |
 |---|---|
-| S’approprier | - Énoncer une problématique.<br>- Rechercher et organiser l’information en lien avec la problématique étudiée.<br>- Représenter la situation par un schéma. |
-| Analyser/Raisonner | - Formuler des hypothèses.<br>- Proposer une stratégie de résolution.<br>- Planifier des tâches.<br>- Évaluer des ordres de grandeur.<br>- Choisir un modèle ou des lois pertinentes.<br>- Choisir, élaborer, justifier un protocole.<br>- Faire des prévisions à l'aide d'un modèle.<br>- Procéder à des analogies. |
-| Réaliser | - Mettre en œuvre les étapes d’une démarche.<br>- Utiliser un modèle.<br>- Effectuer des procédures courantes (calculs, représentations, collectes de données, etc.).<br>- Mettre en œuvre un protocole expérimental en respectant les règles de sécurité. |
-| Valider | - Faire preuve d’esprit critique, procéder à des tests de vraisemblance.<br>- Identifier des sources d’erreur, estimer une incertitude, comparer à une valeur de référence.<br>- Confronter un modèle à des résultats expérimentaux.<br>- Proposer d’éventuelles améliorations de la démarche ou du modèle. |
-| Communiquer | À l’écrit comme à l’oral :<br>- présenter une démarche de manière argumentée, synthétique et cohérente ;<br>- utiliser un vocabulaire adapté et choisir des modes de représentation appropriés ;<br>- échanger entre pairs. |
+| **S’approprier** | - Énoncer une problématique.<br>- Rechercher et organiser l’information en lien avec la problématique étudiée.<br>- Représenter la situation par un schéma. |
+| **Analyser/**<br>**Raisonner** | - Formuler des hypothèses.<br>- Proposer une stratégie de résolution.<br>- Planifier des tâches.<br>- Évaluer des ordres de grandeur.<br>- Choisir un modèle ou des lois pertinentes.<br>- Choisir, élaborer, justifier un protocole.<br>- Faire des prévisions à l'aide d'un modèle.<br>- Procéder à des analogies. |
+| **Réaliser** | - Mettre en œuvre les étapes d’une démarche.<br>- Utiliser un modèle.<br>- Effectuer des procédures courantes (calculs, représentations, collectes de données, etc.).<br>- Mettre en œuvre un protocole expérimental en respectant les règles de sécurité. |
+| **Valider** | - Faire preuve d’esprit critique, procéder à des tests de vraisemblance.<br>- Identifier des sources d’erreur, estimer une incertitude, comparer à une valeur de référence.<br>- Confronter un modèle à des résultats expérimentaux.<br>- Proposer d’éventuelles améliorations de la démarche ou du modèle. |
+| **Communiquer** | À l’écrit comme à l’oral :<br>- présenter une démarche de manière argumentée, synthétique et cohérente ;<br>- utiliser un vocabulaire adapté et choisir des modes de représentation appropriés ;<br>- échanger entre pairs. |
 
 Le niveau de maîtrise de ces compétences dépend de l’autonomie et de l’initiative requises dans les activités proposées aux élèves.
 
@@ -60,129 +60,37 @@ Dès qu’elle est possible, une mise en perspective des savoirs avec l’histoi
 
 Le recours ponctuel à des « résolutions de problèmes » est encouragé, ces activités contribuant efficacement à l’acquisition des compétences de la démarche scientifique.
 
-## Mesure et incertitudes
+### Mesure et incertitudes
 
 L’objectif est avant tout d’exercer le discernement et l’esprit critique de l’élève à propos de valeurs mesurées, calculées ou estimées. Cette thématique est également à mettre en perspective avec l’analyse des écarts entre les performances observées et attendues, présente dans le programme de sciences de l’ingénieur.
 
-```text
-    Notions et contenus                              Capacités exigibles
-Variabilité de la mesure     Exploiter une série de mesures indépendantes d’une
-d’une grandeur physique.     grandeur physique : histogramme, moyenne et écart-type.
-                             Discuter de l’influence de l’instrument de mesure et du
-                             protocole.
-                             Évaluer qualitativement la dispersion d’une série de mesures
-                             indépendantes.
-                             Capacité numérique : Représenter l’histogramme associé à
-                             une série de mesures à l’aide d’un tableur ou d'un langage de
-                             programmation.
-Incertitude-type.            Définir qualitativement une incertitude-type.
-                             Procéder à l’évaluation d’une incertitude-type par une
-                             approche statistique (évaluation de type A).
-                             Procéder à l’évaluation d’une incertitude-type par une autre
-                             approche que statistique (évaluation de type B).
-Incertitudes-types           Évaluer, à l’aide d’une formule fournie, l’incertitude-type d’une
-composées.                   grandeur s'exprimant en fonction d'autres grandeurs dont les
-                             incertitudes-types associées sont connues.
-                             Capacité numérique : Simuler, à l’aide d’un langage de
-                             programmation, un processus aléatoire illustrant la
-                             détermination de la valeur d’une grandeur avec incertitudes-
-                             types composées.
-Écriture du résultat. Valeur Écrire, avec un nombre adapté de chiffres significatifs, le
-de référence.                résultat d’une mesure.
-                             Comparer, le cas échéant, le résultat d’une mesure mmes à
-                                                                                    |m   −mref |
-                             une valeur de référence mref en utilisant le quotient mes u(m)
-                               où u(m) est l’incertitude-type associée au résultat.
-```
+| Notions et contenus | Capacités exigibles |
+|---|---|
+| **Variabilité de la mesure d’une grandeur physique.** | Exploiter une série de mesures indépendantes d’une grandeur physique : histogramme, moyenne et écart-type.<br>Discuter de l’influence de l’instrument de mesure et du protocole.<br>Évaluer qualitativement la dispersion d’une série de mesures indépendantes.<br>**Capacité numérique** : Représenter l’histogramme associé à une série de mesures à l’aide d’un tableur ou d'un langage de programmation. |
+| **Incertitude-type.** | Définir qualitativement une incertitude-type.<br>Procéder à l’évaluation d’une incertitude-type par une approche statistique (évaluation de type A).<br>Procéder à l’évaluation d’une incertitude-type par une autre approche que statistique (évaluation de type B). |
+| **Incertitudes-types composées.** | Évaluer, à l’aide d’une formule fournie, l’incertitude-type d’une grandeur s'exprimant en fonction d'autres grandeurs dont les incertitudes-types associées sont connues.<br>**Capacité numérique** : Simuler, à l’aide d’un langage de programmation, un processus aléatoire illustrant la détermination de la valeur d’une grandeur avec incertitudes-types composées. |
+| **Écriture du résultat. Valeur de référence.** | Écrire, avec un nombre adapté de chiffres significatifs, le résultat d’une mesure.<br>Comparer, le cas échéant, le résultat d’une mesure *m*<sub>mes</sub> à une valeur de référence *m*<sub>ref</sub> en utilisant le quotient \|*m*<sub>mes</sub> − *m*<sub>ref</sub>\| / *u*(*m*) où *u*(*m*) est l’incertitude-type associée au résultat. |
 
 ## Contenus disciplinaires
 
 ### Mouvement et interactions
 
-De très nombreux systèmes conçus par les ingénieurs comportent des mécanismes mettant en jeu des mouvements et des actions mécaniques qu’il est nécessaire de modéliser, en particulier pour prévoir la valeur des grandeurs associées aux performances attendues. L’objectif principal de ce thème est d’introduire la seconde loi de Newton et de développer quelques-unes de ses conséquences. Il s’agit, à partir de cette loi, d’établir les équations générales du mouvement dans des situations variées et de les résoudre. L’étude des mouvements dans un champ uniforme permet d’appréhender de nombreuses situations relevant du quotidien et conduit à en analyser les aspects énergétiques. De même, l’étude des mouvements dans un champ de gravitation ouvre les domaines de la conquête spatiale et de l’observation de la Terre depuis l’espace.
+De très nombreux systèmes conçus par les ingénieurs comportent des mécanismes mettant en jeu des mouvements et des actions mécaniques qu’il est nécessaire de modéliser, en particulier pour prévoir la valeur des grandeurs associées aux performances attendues.
+
+L’objectif principal de ce thème est d’introduire la seconde loi de Newton et de développer quelques-unes de ses conséquences. Il s’agit, à partir de cette loi, d’établir les équations générales du mouvement dans des situations variées et de les résoudre. L’étude des mouvements dans un champ uniforme permet d’appréhender de nombreuses situations relevant du quotidien et conduit à en analyser les aspects énergétiques. De même, l’étude des mouvements dans un champ de gravitation ouvre les domaines de la conquête spatiale et de l’observation de la Terre depuis l’espace.
 
 Tout au long de cet enseignement de mécanique, le champ de validité des modèles utilisés est soigneusement précisé et les lois et concepts sont illustrés en s'appuyant sur les nombreux domaines concernés : transports, aéronautique, sport, géophysique, etc.
 
 Lors des activités expérimentales, il est possible d’utiliser la variété des outils courants de captation et de traitement d'images vidéo, ainsi que les nombreux capteurs présents dans les objets connectés dont disposent les élèves. L’activité de simulation peut également être mise à profit notamment pour exploiter des modèles à des échelles d'espace ou de temps difficilement accessibles à l'expérimentation. Ce thème est l’occasion de développer des capacités de programmation, par exemple pour simuler et analyser le mouvement d'un système.
 
-```text
-                                                   Capacités exigibles
-    Notions et contenus
-                                    Activités expérimentales support de la formation
-
-1\. Décrire un mouvement
-Vecteurs vitesse et             Citer et exploiter les expressions des coordonnées des
-accélération.                   vecteurs vitesse et accélération dans le repère de Frenet,
-Coordonnées des vecteurs        dans le cas d’un mouvement circulaire.
-vitesse et accélération dans le
-repère de Frenet pour un
-mouvement circulaire.
-Mouvement rectiligne            Caractériser le vecteur accélération pour les mouvements
-uniformément accéléré.          suivants : rectiligne, rectiligne uniforme, rectiligne
-Mouvement circulaire            uniformément accéléré, circulaire, circulaire uniforme.
-uniforme.                       Réaliser et/ou exploiter une vidéo ou une
-                                chronophotographie pour déterminer les coordonnées du
-                                vecteur position en fonction du temps et en déduire les
-                                coordonnées approchées ou les représentations des
-                                vecteurs vitesse et accélération.
-                                Capacité numérique : Représenter des vecteurs
-                                accélération d’un point lors d'un mouvement à l’aide d’un
-                                langage de programmation.
-                                Capacité mathématique : Dériver une fonction.
-
-
-
-
-2. Relier les actions appliquées à un système à son mouvement
-Deuxième loi de Newton
-Centre de masse d’un             Justifier qualitativement la position du centre de masse d’un
-système.                         système, cette position étant donnée.
-Référentiel galiléen.            Discuter qualitativement du caractère galiléen d’un référentiel
-Deuxième loi de Newton.          donné pour le mouvement étudié.
-                                 Utiliser la deuxième loi de Newton dans des situations
-                                 variées pour en déduire :
-                                 - le vecteur accélération du centre de masse, les forces
-                                   appliquées au système étant connues ;
-                                 - la somme des forces appliquées au système, le
-                                   mouvement du centre de masse étant connu.
-Mouvement dans un champ
-uniforme
-Mouvement dans un champ de Montrer que le mouvement dans un champ uniforme est
-pesanteur uniforme.          plan.
-Champ électrique créé par un Établir et exploiter les équations horaires du mouvement.
-condensateur plan.
-                             Établir l’équation de la trajectoire.
-Mouvement d’une particule
-chargée dans un champ        Discuter de l’influence des grandeurs physiques sur les
-électrique uniforme.         caractéristiques du champ électrique créé par un
-                             condensateur plan, son expression étant donnée.
-Aspects énergétiques.        Exploiter la conservation de l’énergie mécanique ou le
-                             théorème de l’énergie cinétique dans le cas du mouvement
-                             dans un champ uniforme.
-                             Utiliser des capteurs ou une vidéo pour déterminer les
-                             équations horaires du mouvement du centre de masse d’un
-                             système dans un champ uniforme. Étudier l’évolution des
-                             énergies cinétique, potentielle et mécanique.
-                             Capacité numérique : Représenter, à partir de données
-                             expérimentales variées, l’évolution des grandeurs
-                             énergétiques d’un système en mouvement dans un champ
-                             uniforme à l’aide d’un langage de programmation ou d’un
-                             tableur.
-                             Capacités mathématiques : Résoudre une équation
-                             différentielle, déterminer la primitive d’une fonction, utiliser la
-                             représentation paramétrique d’une courbe.
-Mouvement dans un champ
-de gravitation                   Déterminer les caractéristiques des vecteurs vitesse et
-Mouvement des satellites et      accélération du centre de masse d’un système en
-des planètes. Orbite.            mouvement circulaire dans un champ de gravitation
-Lois de Kepler.                  newtonien.
-Période de révolution.           Établir et exploiter la troisième loi de Kepler dans le cas du
-                                 mouvement circulaire.
-Satellite géostationnaire.
-                                 Capacité numérique : Exploiter, à l’aide d’un langage de
-                                 programmation, des données astronomiques ou satellitaires
-                                 pour tester les deuxième et troisième lois de Kepler.
-```
+| Notions et contenus | Capacités exigibles<br>Activités expérimentales support de la formation |
+|---|---|
+| **1. Décrire un mouvement** |  |
+| Vecteurs vitesse et accélération.<br>Coordonnées des vecteurs vitesse et accélération dans le repère de Frenet pour un mouvement circulaire.<br>Mouvement rectiligne uniformément accéléré.<br>Mouvement circulaire uniforme. | Citer et exploiter les expressions des coordonnées des vecteurs vitesse et accélération dans le repère de Frenet, dans le cas d’un mouvement circulaire.<br>Caractériser le vecteur accélération pour les mouvements suivants : rectiligne, rectiligne uniforme, rectiligne uniformément accéléré, circulaire, circulaire uniforme.<br>Réaliser et/ou exploiter une vidéo ou une chronophotographie pour déterminer les coordonnées du vecteur position en fonction du temps et en déduire les coordonnées approchées ou les représentations des vecteurs vitesse et accélération.<br>**Capacité numérique :** Représenter des vecteurs accélération d’un point lors d'un mouvement à l’aide d’un langage de programmation.<br>**Capacité mathématique :** Dériver une fonction. |
+| **2. Relier les actions appliquées à un système à son mouvement** |  |
+| **Deuxième loi de Newton**<br>Centre de masse d’un système.<br>Référentiel galiléen.<br>Deuxième loi de Newton. | Justifier qualitativement la position du centre de masse d’un système, cette position étant donnée.<br>Discuter qualitativement du caractère galiléen d’un référentiel donné pour le mouvement étudié.<br>Utiliser la deuxième loi de Newton dans des situations variées pour en déduire :<br>- le vecteur accélération du centre de masse, les forces appliquées au système étant connues ;<br>- la somme des forces appliquées au système, le mouvement du centre de masse étant connu. |
+| **Mouvement dans un champ uniforme**<br>Mouvement dans un champ de pesanteur uniforme.<br>Champ électrique créé par un condensateur plan.<br>Mouvement d’une particule chargée dans un champ électrique uniforme.<br>Aspects énergétiques. | Montrer que le mouvement dans un champ uniforme est plan.<br>Établir et exploiter les équations horaires du mouvement.<br>Établir l’équation de la trajectoire.<br>Discuter de l’influence des grandeurs physiques sur les caractéristiques du champ électrique créé par un condensateur plan, son expression étant donnée.<br>Exploiter la conservation de l’énergie mécanique ou le théorème de l’énergie cinétique dans le cas du mouvement dans un champ uniforme.<br>Utiliser des capteurs ou une vidéo pour déterminer les équations horaires du mouvement du centre de masse d’un système dans un champ uniforme. Étudier l’évolution des énergies cinétique, potentielle et mécanique.<br>**Capacité numérique :** Représenter, à partir de données expérimentales variées, l’évolution des grandeurs énergétiques d’un système en mouvement dans un champ uniforme à l’aide d’un langage de programmation ou d’un tableur.<br>**Capacités mathématiques :** Résoudre une équation différentielle, déterminer la primitive d’une fonction, utiliser la représentation paramétrique d’une courbe. |
+| **Mouvement dans un champ de gravitation**<br>Mouvement des satellites et des planètes. Orbite.<br>Lois de Kepler.<br>Période de révolution.<br>Satellite géostationnaire. | Déterminer les caractéristiques des vecteurs vitesse et accélération du centre de masse d’un système en mouvement circulaire dans un champ de gravitation newtonien.<br>Établir et exploiter la troisième loi de Kepler dans le cas du mouvement circulaire.<br>**Capacité numérique** : Exploiter, à l’aide d’un langage de programmation, des données astronomiques ou satellitaires pour tester les deuxième et troisième lois de Kepler. |
 
 ### L’énergie : conversions et transferts
 
@@ -190,39 +98,9 @@ Le dimensionnement des objets technologiques, étape essentielle du travail de l
 
 Ce thème peut prendre appui sur un ensemble varié de domaines – transport, habitat, espace, santé – et permettre de sensibiliser les élèves à la problématique des économies d’énergie par une approche rationnelle, là encore en lien avec l’enseignement de sciences de l’ingénieur.
 
-```text
-                                                      Capacités exigibles
-     Notions et contenus
-                                       Activités expérimentales support de la formation
-Énergie interne d’un système.     Citer les différentes contributions microscopiques à l’énergie
-Aspects microscopiques.           interne d’un système.
-Premier principe de la            Prévoir le sens d’un transfert thermique.
-thermodynamique. Transfert        Distinguer, dans un bilan d’énergie, le terme correspondant
-thermique, travail.               à la variation de l’énergie du système des termes
-                                  correspondant à des transferts d’énergie entre le système et
-                                  l’extérieur.
-Capacité thermique d’un           Exploiter l’expression de la variation d’énergie interne d’un
-système incompressible.           système incompressible en fonction de sa capacité
-Énergie interne d’un système      thermique et de la variation de sa température pour
-incompressible.                   effectuer un bilan énergétique.
-                                  Procéder à l’étude énergétique d’un système
-                                  thermodynamique.
-Modes de transfert thermique.     Décrire qualitativement les trois modes de transfert
-Flux thermique. Résistance        thermique : conduction, convection, rayonnement.
-thermique.                        Exploiter la relation entre flux thermique, résistance
-                                  thermique et écart de température, l’expression de la
-                                  résistance thermique étant donnée.
-Loi phénoménologique de           Effectuer un bilan d’énergie pour un système incompressible
-Newton, modélisation de           échangeant de l’énergie par un transfert thermique modélisé
-l’évolution de la température     à l’aide de la loi de Newton fournie. Établir l’expression de la
-d’un système au contact d’un      température du système en fonction du temps.
-thermostat.                       Suivre l’évolution de la température d’un système
-                                  incompressible recevant un flux thermique donné.
-                                  Modéliser l’évolution de sa température.
-                                  Capacité mathématique : Résoudre une équation
-                                  différentielle linéaire du premier ordre à coefficients
-                                  constants avec un second membre constant.
-```
+| Notions et contenus | Capacités exigibles<br>Activités expérimentales support de la formation |
+|---|---|
+| Énergie interne d’un système.<br>Aspects microscopiques.<br>Premier principe de la thermodynamique. Transfert thermique, travail.<br>Capacité thermique d’un système incompressible.<br>Énergie interne d’un système incompressible.<br>Modes de transfert thermique.<br>Flux thermique. Résistance thermique.<br>Loi phénoménologique de<br>Newton, modélisation de l’évolution de la température d’un système au contact d’un thermostat. | Citer les différentes contributions microscopiques à l’énergie interne d’un système.<br>Prévoir le sens d’un transfert thermique.<br>Distinguer, dans un bilan d’énergie, le terme correspondant à la variation de l’énergie du système des termes correspondant à des transferts d’énergie entre le système et l’extérieur.<br>Exploiter l’expression de la variation d’énergie interne d’un système incompressible en fonction de sa capacité thermique et de la variation de sa température pour effectuer un bilan énergétique.<br>Procéder à l’étude énergétique d’un système thermodynamique.<br>Décrire qualitativement les trois modes de transfert thermique : conduction, convection, rayonnement.<br>Exploiter la relation entre flux thermique, résistance thermique et écart de température, l’expression de la résistance thermique étant donnée.<br>Effectuer un bilan d’énergie pour un système incompressible échangeant de l’énergie par un transfert thermique modélisé à l’aide de la loi de Newton fournie. Établir l’expression de la température du système en fonction du temps.<br>Suivre l’évolution de la température d’un système incompressible recevant un flux thermique donné.<br>Modéliser l’évolution de sa température.<br>**Capacité mathématique** : Résoudre une équation différentielle linéaire du premier ordre à coefficients constants avec un second membre constant. |
 
 ### Ondes et signaux
 
@@ -234,48 +112,12 @@ Ce travail, commencé dès la classe de seconde avec l'étude des signaux sonore
 
 Même si certains de ces phénomènes peuvent échapper à l'observation directe, le recours à l’instrumentation et à la mesure permet de mener de nombreuses expériences pour illustrer ou tester les modèles. Il s’agit donc d’interpréter des observations courantes en distinguant bien le ou les phénomènes en jeu et en portant une attention particulière aux conditions de leur manifestation. Pour l’étude de la diffraction et des interférences, on se limite au cas des ondes sinusoïdales.
 
-```text
-                                                    Capacités exigibles
-     Notions et contenus             Activités expérimentales support de la formation
-Intensité sonore, intensité      Exploiter l'expression donnant le niveau d’intensité sonore
-sonore de référence, niveau      d’un signal.
-d’intensité sonore.              Illustrer l'atténuation géométrique et l'atténuation par
-Atténuation (en dB).             absorption.
-                                 Capacité mathématique : Utiliser la fonction logarithme
-                                 décimal et sa fonction réciproque.
-Diffraction d’une onde par une   Caractériser le phénomène de diffraction dans des
-ouverture : conditions           situations variées et en citer des conséquences concrètes.
-d'observation et                 Exploiter la relation exprimant l’angle caractéristique de
-caractéristiques.                diffraction en fonction de la longueur d'onde et de la taille de
-Angle caractéristique de         l'ouverture.
-diffraction.                     Illustrer et caractériser qualitativement le phénomène de
-                                 diffraction dans des situations variées.
-                                 Exploiter la relation donnant l’angle caractéristique de
-                                 diffraction dans le cas d’une onde lumineuse diffractée par
-                                 une fente rectangulaire en utilisant éventuellement un
-                                 logiciel de traitement d'image.
-Interférences de deux ondes,     Caractériser le phénomène d’interférences de deux ondes
-conditions d'observation.        et en citer des conséquences concrètes.
-Interférences constructives,     Établir les conditions d’interférences constructives et
-Interférences destructives.      destructives de deux ondes issues de deux sources
-                                 ponctuelles en phase dans le cas d'un milieu de propagation
-                                 homogène.
-                                 Exploiter l’expression donnée de l'interfrange dans le cas
-                                 des interférences de deux ondes lumineuses, en utilisant
-                                 éventuellement un logiciel de traitement d'image.
-
-Effet Doppler.                  Décrire qualitativement les observations correspondant à
-Décalage Doppler.               une manifestation de l’effet Doppler.
-                                Expliquer qualitativement l’effet Doppler.
-                                Établir l’expression du décalage Doppler dans le cas d’un
-                                observateur fixe, d’un émetteur mobile et dans une
-                                configuration à une dimension.
-                                Exploiter l’expression du décalage Doppler dans des
-                                situations variées utilisant des ondes acoustiques ou des
-                                ondes électromagnétiques.
-                                Exploiter l'expression du décalage Doppler en acoustique
-                                pour déterminer une vitesse.
-```
+| Notions et contenus | Capacités exigibles<br>Activités expérimentales support de la formation |
+|---|---|
+| Intensité sonore, intensité sonore de référence, niveau d’intensité sonore.<br>Atténuation (en dB). | Exploiter l'expression donnant le niveau d’intensité sonore d’un signal.<br>Illustrer l'atténuation géométrique et l'atténuation par absorption.<br>**Capacité mathématique** : Utiliser la fonction logarithme décimal et sa fonction réciproque. |
+| Diffraction d’une onde par une ouverture : conditions d'observation et caractéristiques.<br>Angle caractéristique de diffraction. | Caractériser le phénomène de diffraction dans des situations variées et en citer des conséquences concrètes.<br>Exploiter la relation exprimant l’angle caractéristique de diffraction en fonction de la longueur d'onde et de la taille de l'ouverture.<br>Illustrer et caractériser qualitativement le phénomène de diffraction dans des situations variées.<br>Exploiter la relation donnant l’angle caractéristique de diffraction dans le cas d’une onde lumineuse diffractée par une fente rectangulaire en utilisant éventuellement un logiciel de traitement d'image. |
+| Interférences de deux ondes, conditions d'observation.<br>Interférences constructives, Interférences destructives. | Caractériser le phénomène d’interférences de deux ondes et en citer des conséquences concrètes.<br>Établir les conditions d’interférences constructives et destructives de deux ondes issues de deux sources ponctuelles en phase dans le cas d'un milieu de propagation homogène.<br>Exploiter l’expression donnée de l'interfrange dans le cas des interférences de deux ondes lumineuses, en utilisant éventuellement un logiciel de traitement d'image. |
+| Effet Doppler.<br>Décalage Doppler. | Décrire qualitativement les observations correspondant à une manifestation de l’effet Doppler.<br>Expliquer qualitativement l’effet Doppler.<br>Établir l’expression du décalage Doppler dans le cas d’un observateur fixe, d’un émetteur mobile et dans une configuration à une dimension.<br>Exploiter l’expression du décalage Doppler dans des situations variées utilisant des ondes acoustiques ou des ondes électromagnétiques.<br>Exploiter l'expression du décalage Doppler en acoustique pour déterminer une vitesse. |
 
 #### 2. Décrire la lumière par un flux de photons
 
@@ -285,21 +127,6 @@ La description de l’effet photoélectrique permet d’introduire le caractère
 
 Cette partie fournit également l’opportunité d’évoquer le processus de construction des connaissances scientifiques, en s’appuyant par exemple sur les débats scientifiques historiques à propos de la nature de la lumière.
 
-```text
-                                                    Capacités exigibles
-     Notions et contenus
-                                     Activités expérimentales support de la formation
-Le photon : énergie, vitesse,   Décrire l’effet photoélectrique, ses caractéristiques et son
-masse.                          importance historique.
-Effet photoélectrique.          Interpréter qualitativement l’effet photoélectrique à l’aide du
-Travail d’extraction.           modèle particulaire de la lumière.
-                                Établir, par un bilan d’énergie, la relation entre l’énergie
-                                cinétique des électrons et la fréquence.
-                                Expliquer qualitativement le fonctionnement d’une cellule
-                                photoélectrique.
-Absorption et émission de       Citer quelques applications actuelles mettant en jeu
-photons.                        l’interaction photon-matière (capteurs de lumière, cellules
-Enjeux énergétiques :           photovoltaïques, diodes électroluminescentes,
-rendement d’une cellule         spectroscopies UV-visible et IR, etc.).
-photovoltaïque.                 Déterminer le rendement d’une cellule photovoltaïque.
-```
+| Notions et contenus | Capacités exigibles<br>Activités expérimentales support de la formation |
+|---|---|
+| Le photon : énergie, vitesse, masse.<br>Effet photoélectrique.<br>Travail d’extraction.<br>Absorption et émission de photons.<br>Enjeux énergétiques : rendement d’une cellule photovoltaïque. | Décrire l’effet photoélectrique, ses caractéristiques et son importance historique.<br>Interpréter qualitativement l’effet photoélectrique à l’aide du modèle particulaire de la lumière.<br>Établir, par un bilan d’énergie, la relation entre l’énergie cinétique des électrons et la fréquence.<br>Expliquer qualitativement le fonctionnement d’une cellule photoélectrique.<br>Citer quelques applications actuelles mettant en jeu l’interaction photon-matière (capteurs de lumière, cellules photovoltaïques, diodes électroluminescentes, spectroscopies UV-visible et IR, etc.).<br>Déterminer le rendement d’une cellule photovoltaïque. |

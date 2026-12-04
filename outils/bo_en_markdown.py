@@ -3,6 +3,7 @@
 # Usage : pdftotext -bbox-layout annexe.pdf mots.html
 #         [SPLIT=1] python3 outils/bo_en_markdown.py annexe.pdf mots.html sortie.md mots.json [pages à sauter, ex. 7-12]
 # SPLIT=1 : une ligne de cellule commençant par une majuscule ouvre un nouvel élément (tableaux SI).
+# BOLD=1 : garde le gras dans les cellules.
 # FILL=0 : ne recopie pas les cases de niveau fusionnées (utile pour la vérification).
 import sys, re, json, html, collections
 import pdfplumber
@@ -13,6 +14,7 @@ SKIP = set()
 import os
 FILL = os.environ.get('FILL', '1') == '1'
 SPLIT = os.environ.get('SPLIT', '0') == '1'
+BOLD = os.environ.get('BOLD', '0') == '1'
 if len(sys.argv) > 5:
     a, b = map(int, sys.argv[5].split('-')); SKIP = set(range(a, b + 1))
 src = open(bbox, encoding='utf-8').read()
@@ -143,6 +145,17 @@ def join_lines(parts):
 def esc_cell(t):
     return t.replace('|', '\\|')
 
+def ltext(l):
+    if not BOLD or not l:
+        return words_text(l)
+    k = 0
+    while k < len(l) and 'Bold' in l[k]['font'][0]:
+        k += 1
+    if k == len(l):
+        return '**' + words_text(l) + '**'
+    if k and not re.match(r'[\-•]', l[0]['t']):
+        return '**' + words_text(l[:k]) + '** ' + words_text(l[k:])
+    return words_text(l)
 def cell_text(ws, ncol=2):
     if not ws:
         return ''
@@ -161,20 +174,20 @@ def cell_text(ws, ncol=2):
     items = []  # paragraphes de la cellule
     for l in lines:
         if l[0]['t'] == '-' and items:
-            items.append(['- ' + words_text(l[1:])])
+            items.append(['- ' + ltext(l[1:])])
         elif is_bullet(l[0]['t']):
-            items.append(['• ' + words_text(l[1:])] if len(l) > 1 else ['•'])
+            items.append(['• ' + ltext(l[1:])] if len(l) > 1 else ['•'])
         elif items and items[-1] == ['•']:
-            items[-1] = ['• ' + words_text(l)]
+            items[-1] = ['• ' + ltext(l)]
         elif not items:
-            items.append([words_text(l)])
+            items.append([ltext(l)])
         elif SPLIT and ncol > 1 and re.match(r'[A-ZÀ-ÖØ-Þ0-9]', l[0]['t']) and not re.search(r'[,(\-]$', items[-1][-1]) and not items[-1][-1].startswith(('•', '- ')):
-            items.append([words_text(l)])
+            items.append([ltext(l)])
         elif SPLIT and re.search(r'[.:]$', items[-1][-1]) and re.match(r'[A-ZÀ-ÖØ-Þ]', l[0]['t']):
-            items.append([words_text(l)])
+            items.append([ltext(l)])
         else:
-            items[-1].append(words_text(l))
-    return '<br>'.join(esc_cell(join_lines(i)) for i in items)
+            items[-1].append(ltext(l))
+    return '<br>'.join(esc_cell(join_lines(i)).replace('** **', ' ') for i in items)
 
 md = []
 fn_defs = []

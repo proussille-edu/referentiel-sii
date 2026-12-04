@@ -17,7 +17,7 @@ Le programme de SI de terminale n’a pas d’arrêté propre : il est dans l’
 ## Fichiers
 
 - `annexe_SI_1re_Tle_BO2019.md` : texte intégral de l’annexe SI en Markdown (titres, listes, tableaux), sans reformulation, produit depuis le PDF officiel avec `outils/bo_en_markdown.py` et contrôlé par `outils/verifier_markdown_bo.py`. Chaque compétence et connaissance des tableaux est identique à `_data/lycee/si.yml`.
-- `annexe_physique_complement_SI_Tle_BO2019.md` : texte de l’annexe du complément de sciences physiques en Markdown. Le PDF n’étant pas dans le dépôt, il est tiré du texte extrait : les tableaux « Notions et contenus / Capacités exigibles » restent en blocs de texte à mise en page conservée et la formule du quotient de « Mesure et incertitudes » est mal rendue. La référence reste le PDF.
+- `annexe_physique_complement_SI_Tle_BO2019.md` : texte intégral de l’annexe du complément de sciences physiques en Markdown (titres, listes, tableaux), sans reformulation, produit depuis le PDF officiel (même empreinte SHA-256 que ci-dessus) avec `outils/bo_en_markdown.py` et contrôlé par `outils/verifier_markdown_bo.py`. Seul ajout : la barre « / » du quotient de « Mesure et incertitudes », écrit en fraction dans le BO.
 
 ## Méthode
 
