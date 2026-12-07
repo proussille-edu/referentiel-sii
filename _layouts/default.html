@@ -31,15 +31,18 @@
   </nav>{% endif %}
   {% if est_si %}<nav class="sous">
     <a href="{{ '/lycee/si/' | relative_url }}"{% if page.url == '/lycee/si/' %} aria-current="page"{% endif %}>Accueil SI</a>
-    <a href="{{ '/lycee/si/1re/' | relative_url }}"{% if page.classe == '1e' %} aria-current="page"{% endif %}>1re</a>
-    <a href="{{ '/lycee/si/terminale/' | relative_url }}"{% if page.classe == 'Tale' %} aria-current="page"{% endif %}>Terminale</a>
+    <a href="{{ '/lycee/si/1re/' | relative_url }}"{% if page.classe == '1e' %} aria-current="page"{% endif %}>1<sup>ère</sup></a>
+    <a href="{{ '/lycee/si/terminale/' | relative_url }}"{% if page.classe == 'Tale' %} aria-current="page"{% endif %}>T<sup>ale</sup></a>
     <a href="{{ '/lycee/si/programme/' | relative_url }}"{% if page.complet %} aria-current="page"{% endif %}>Programme</a>
   </nav>{% elsif est_sti2d %}<nav class="sous">
     <a href="{{ '/lycee/' | relative_url }}"{% if page.url == '/lycee/' %} aria-current="page"{% endif %}>Accueil STI2D</a>
+    <span class="niveau">1<sup>ère</sup></span>
     <a href="{{ '/lycee/it/' | relative_url }}"{% if page.enseignement == 'IT' %} aria-current="page"{% endif %}>IT</a>
     <a href="{{ '/lycee/i2d/' | relative_url }}"{% if page.enseignement == 'I2D' %} aria-current="page"{% endif %}>I2D</a>
-    {% for e in site.data.lycee.sti2d.enseignements %}{% if e.specialite_de %}<a href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"{% if page.enseignement == e.code %} aria-current="page"{% endif %}>Tle {{ e.code }}</a>{% endif %}{% endfor %}
-    <a href="{{ '/lycee/programme/' | relative_url }}"{% if page.url == '/lycee/programme/' %} aria-current="page"{% endif %}>Programme</a>
+    <span class="niveau">T<sup>ale</sup></span>
+    <a href="{{ '/lycee/2i2d/' | relative_url }}"{% if page.enseignement == '2I2D' %} aria-current="page"{% endif %}>2I2D</a>
+    {% for e in site.data.lycee.sti2d.enseignements %}{% if e.specialite_de %}<a href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"{% if page.enseignement == e.code %} aria-current="page"{% endif %}>{{ e.code }}</a>{% endif %}{% endfor %}
+    <a class="apres-niveaux" href="{{ '/lycee/programme/' | relative_url }}"{% if page.url == '/lycee/programme/' %} aria-current="page"{% endif %}>Programme</a>
   </nav>{% endif %}
 </header>
 <main>

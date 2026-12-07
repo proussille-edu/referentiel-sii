@@ -5,9 +5,11 @@ recherche: true
 {%- assign ens = page.enseignement -%}
 {%- assign ter = page.terminale -%}
 {%- assign d = site.data.lycee.sti2d -%}
+{%- assign tronc = false -%}{%- if ens == '2I2D' -%}{%- assign tronc = true -%}{%- endif -%}
 {%- if ter -%}{%- assign col = '2I2D' -%}{%- else -%}{%- assign col = ens -%}{%- endif -%}
 <h1>{{ page.libelle }} · {% if ter %}terminale{% else %}1re{% endif %} STI2D</h1>
-{% if ter %}<p>Enseignement spécifique <strong>{{ ens }}</strong> de la spécialité 2I2D : les compétences de 2I2D, avec leurs déclinaisons propres à {{ ens }}, puis les connaissances de terminale communes aux quatre enseignements spécifiques ou propres à {{ ens }}.</p>
+{% if tronc %}<p>Spécialité <strong>2I2D</strong> de terminale : les compétences de 2I2D, avec leurs déclinaisons pour chacun des quatre enseignements spécifiques (AC, EE, ITEC, SIN), puis toutes les connaissances de terminale avec leur niveau commun ou propre à chaque enseignement spécifique.</p>
+{% elsif ter %}<p>Enseignement spécifique <strong>{{ ens }}</strong> de la spécialité 2I2D : les compétences de 2I2D, avec leurs déclinaisons propres à {{ ens }}, puis les connaissances de terminale communes aux quatre enseignements spécifiques ou propres à {{ ens }}.</p>
 {% else %}<p>Les compétences et les connaissances que le programme associe à l’enseignement <strong>{{ ens }}</strong>.</p>{% endif %}
 <p>La clé (par ex. <span class="code">STI2D-CO3.1</span> ou <span class="code">2.4.3-2</span>) sert à relier une séquence ou une évaluation au programme.</p>
 {% include lycee-statut.html %}
@@ -24,7 +26,7 @@ recherche: true
 {% for c in o.competences %}{% if c.intensite[col] %}
 <tr data-filtre id="{{ c.cle }}"><td class="code">{{ c.cle }}</td><td>{{ c.libelle }}{% if c.note %}<br><span class="source">Note : {{ c.note }}</span>{% endif %}</td><td><span class="niv">{{ c.intensite[col] }}</span></td>
 <td>{% for k in c.connaissances %}<a class="code" href="{{ '/lycee/programme/' | relative_url }}#k-{{ k | replace: '-', '.' }}">{{ k }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</td></tr>
-{% if ter %}{% include lycee-declinaisons.html c=c spe=ens cols='<td></td>' %}{% endif %}
+{% if tronc %}{% include lycee-declinaisons.html c=c cols='<td></td>' %}{% elsif ter %}{% include lycee-declinaisons.html c=c spe=ens cols='<td></td>' %}{% endif %}
 {% endif %}{% endfor %}
 </tbody></table>
 </section>
@@ -32,19 +34,26 @@ recherche: true
 
 <h2>Connaissances</h2>
 {% include lycee-taxonomie.html %}
-{% if ter %}<p class="note">« Commun » : niveau commun aux quatre enseignements spécifiques (cellule fusionnée dans le BO).</p>{% endif %}
+{% if tronc %}<p class="note">« Commun » : niveau commun aux quatre enseignements spécifiques (cellule fusionnée dans le BO) ; sinon niveau propre à AC, ITEC, EE ou SIN.</p>
+{% elsif ter %}<p class="note">« Commun » : niveau commun aux quatre enseignements spécifiques (cellule fusionnée dans le BO).</p>{% endif %}
 {% for dom in d.connaissances %}
 <section class="theme lycee" data-groupe>
 <h3><span class="tag">{{ dom.code }}</span> {{ dom.libelle }}</h3>
 <table>
-<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th style="width:9rem">Niveau taxonomique {{ ens }}</th></tr></thead>
-<tbody>
+{% if tronc %}<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th class="nc">Commun</th><th class="nc">AC</th><th class="nc">ITEC</th><th class="nc">EE</th><th class="nc">SIN</th></tr></thead>
+{% else %}<thead><tr><th style="width:6.5rem">Clé</th><th>Connaissance</th><th style="width:9rem">Niveau taxonomique {{ ens }}</th></tr></thead>
+{% endif %}<tbody>
 {% for ch in dom.chapitres %}{% for s in ch.sections %}{% for i in s.items %}
+{%- if tronc -%}
+{%- if i.niveaux['2I2D'] or i.niveaux.AC or i.niveaux.ITEC or i.niveaux.EE or i.niveaux.SIN %}
+<tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td><span class="tag">{{ s.code }}</span> {% if s.libelle %}<em>{{ s.libelle }}</em>{% else %}<em>{{ ch.libelle }}</em>{% endif %}{% include lycee-item.html i=i %}</td>{% for k in d.ordre_niveaux offset:2 %}<td class="nc"><span class="niv">{{ i.niveaux[k] }}</span></td>{% endfor %}</tr>
+{% endif -%}
+{%- else -%}
 {%- assign lv = i.niveaux[ens] -%}{%- assign commun = false -%}
 {%- if ter and lv == nil and i.niveaux['2I2D'] -%}{%- assign lv = i.niveaux['2I2D'] -%}{%- assign commun = true -%}{%- endif -%}
 {% if lv %}
 <tr data-filtre id="{{ i.cle }}"><td class="code">{{ i.cle }}</td><td><span class="tag">{{ s.code }}</span> {% if s.libelle %}<em>{{ s.libelle }}</em>{% else %}<em>{{ ch.libelle }}</em>{% endif %}{% include lycee-item.html i=i %}</td><td><span class="niv">{{ lv }}</span>{% if commun %} <span class="source">commun</span>{% endif %}</td></tr>
-{% endif %}{% endfor %}{% endfor %}{% endfor %}
+{% endif %}{%- endif -%}{% endfor %}{% endfor %}{% endfor %}
 </tbody></table>
 </section>
 {% endfor %}

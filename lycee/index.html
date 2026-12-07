@@ -11,7 +11,8 @@ permalink: /lycee/
 <div class="cartes">
   <a class="carte" href="{{ '/lycee/it/' | relative_url }}"><strong>IT</strong>Innovation technologique</a>
   <a class="carte" href="{{ '/lycee/i2d/' | relative_url }}"><strong>I2D</strong>Ingénierie et développement durable</a>
-{% for e in d.enseignements %}{% if e.specialite_de %}  <a class="carte" href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"><strong>Tle {{ e.code }}</strong>2I2D, {{ e.libelle }}</a>
+  <a class="carte" href="{{ '/lycee/2i2d/' | relative_url }}"><strong>T<sup>ale</sup> 2I2D</strong>Ingénierie, innovation et développement durable</a>
+{% for e in d.enseignements %}{% if e.specialite_de %}  <a class="carte" href="{{ '/lycee/' | append: e.code | downcase | append: '/' | relative_url }}"><strong>T<sup>ale</sup> {{ e.code }}</strong>2I2D, {{ e.libelle }}</a>
 {% endif %}{% endfor %}  <a class="carte" href="{{ '/lycee/programme/' | relative_url }}"><strong>Programme</strong>1re et terminale côte à côte</a>
 </div>
 

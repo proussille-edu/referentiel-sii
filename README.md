@@ -21,7 +21,7 @@ Chaque partie a ses propres dossiers, pour que collège et lycée puissent évol
 | `_data/college/cycle4.yml` | **Source unique** du collège : thèmes, compétences, sous-thèmes T1-T22, 114 repères (libellés exacts du BO), connaissances, liens CRCN et disciplinaires. |
 | `_data/college/niveaux.yml` | Ordre des niveaux (5e, 4e, 3e). |
 | `sources/college/` | Texte intégral de l'annexe du BO, avec statut réglementaire. |
-| `lycee/` | Pages du lycée : `it/`, `i2d/`, `ac/`, `ee/`, `itec/`, `sin/`, `programme/`, `referentiel.json`. |
+| `lycee/` | Pages du lycée : `it/`, `i2d/`, `2i2d/`, `ac/`, `ee/`, `itec/`, `sin/`, `programme/`, `referentiel.json`. |
 | `_data/lycee/sti2d.yml` | **Source unique** STI2D : objectifs O1-O7, compétences (intensité X / XX en IT, I2D, 2I2D, connaissances associées), déclinaisons par enseignement spécifique, connaissances (niveau taxonomique en IT, I2D, commun 2I2D, AC, ITEC, EE, SIN ; commentaires, liens sciences), taxonomie. |
 | `sources/lycee/` | Statut réglementaire et texte extrait de l'annexe du BO. |
 | `lycee/si/` | Pages de sciences de l’ingénieur (voie générale) : `1re/`, `terminale/`, `programme/`, `referentiel.json`. |
