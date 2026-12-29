@@ -65,3 +65,9 @@ Settings → Pages → « Deploy from a branch », branche `main`, dossier `/ (r
 gem install jekyll
 jekyll serve
 ```
+
+## Licence
+
+Le code du site (gabarits, styles, recherche, scripts de `outils/`) est sous [licence MIT](LICENSE).
+
+Cette licence **ne concerne pas le contenu des programmes** : les textes et libellés repris dans `_data/`, `sources/` et `college/preambule.md`, ainsi que dans les pages et fichiers JSON qui en sont générés, viennent du Bulletin officiel de l'Éducation nationale. Les références exactes sont indiquées dans les conventions ci-dessus.
