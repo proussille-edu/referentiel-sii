@@ -5,6 +5,7 @@ baseurl: "/referentiel-sii"
 markdown: kramdown
 exclude:
   - README.md
+  - LICENSE
   - Gemfile
   - Gemfile.lock
   - vendor
